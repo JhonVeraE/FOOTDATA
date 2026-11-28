@@ -1,0 +1,177 @@
+{
+  "run_at": "2026-11-28T22:27:37.086401+00:00",
+  "dates": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28"
+  ],
+  "mode": "online",
+  "football_data_key": true,
+  "apply": true,
+  "frozen": {
+    "2026-11-25": "already_frozen",
+    "2026-11-26": "no_forecasts",
+    "2026-11-27": "already_frozen",
+    "2026-11-28": "frozen_from:20261128T011318656839Z.json"
+  },
+  "healthy": true,
+  "events": 34,
+  "finals": 34,
+  "added_matches": [
+    "Bundesliga_2026/27_espn_401884719",
+    "Bundesliga_2026/27_espn_401884721",
+    "Bundesliga_2026/27_espn_401884722",
+    "Bundesliga_2026/27_espn_401884723",
+    "Bundesliga_2026/27_espn_401884726",
+    "La Liga_2026/27_espn_401882789",
+    "La Liga_2026/27_espn_401882790",
+    "La Liga_2026/27_espn_401882793",
+    "La Liga_2026/27_espn_401882796",
+    "Ligue 1_2026/27_espn_401876387",
+    "Ligue 1_2026/27_espn_401876388",
+    "Ligue 1_2026/27_espn_401876390",
+    "Ligue 1_2026/27_espn_401876391",
+    "Ligue 1_2026/27_espn_401876394",
+    "Premier League_2026/27_espn_401878752",
+    "Premier League_2026/27_espn_401879226",
+    "Premier League_2026/27_espn_401879227",
+    "Serie A_2026/27_espn_401874826",
+    "Serie A_2026/27_espn_401874977",
+    "Serie A_2026/27_espn_401875081"
+  ],
+  "added_rows": 40,
+  "already_present": [
+    {
+      "match_id": "Bundesliga_2026/27_espn_401884720",
+      "fixture_id": "565869"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882791",
+      "fixture_id": "564765"
+    },
+    {
+      "match_id": "Ligue 1_2026/27_espn_401876392",
+      "fixture_id": "559616"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879225",
+      "fixture_id": "560658"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875004",
+      "fixture_id": "558515"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915291",
+      "fixture_id": "575407"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915292",
+      "fixture_id": "575409"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915293",
+      "fixture_id": "575405"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915373",
+      "fixture_id": "575411"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915374",
+      "fixture_id": "575408"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915375",
+      "fixture_id": "575412"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915376",
+      "fixture_id": "575406"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915377",
+      "fixture_id": "575410"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915378",
+      "fixture_id": "575404"
+    }
+  ],
+  "source_differences": [],
+  "pending": [],
+  "source_errors": [],
+  "espn_only": [],
+  "calendar_changed": false,
+  "calendar_issues": [],
+  "reviews": {
+    "2026-11-25": {
+      "ingestion": "sin cambios"
+    },
+    "2026-11-26": {
+      "ingestion": "sin pronósticos congelados"
+    },
+    "2026-11-27": {
+      "ingestion": "sin cambios"
+    },
+    "2026-11-28": {
+      "ingestion": "actualizado",
+      "review": {
+        "tier_summary": {
+          "selections": 60,
+          "settled": 60,
+          "won": 37,
+          "lost": 23,
+          "unverified": 0,
+          "hit_rate": 0.6166666666666667
+        },
+        "unique_summary": {
+          "selections": 134,
+          "settled": 134,
+          "won": 88,
+          "lost": 46,
+          "unverified": 0,
+          "hit_rate": 0.6567164179104478
+        }
+      }
+    }
+  },
+  "prospective": {
+    "scored_matches": 307,
+    "accuracy": 0.5895765472312704,
+    "log_loss": 0.9425102405052779
+  },
+  "standings_refresh": [
+    {
+      "competition": "La Liga",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Premier League",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Bundesliga",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "Serie A",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Ligue 1",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "UEFA Champions League",
+      "status": "refreshed",
+      "teams": 36
+    }
+  ]
+}
