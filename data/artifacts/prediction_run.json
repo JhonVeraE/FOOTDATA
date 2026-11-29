@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T22:29:54.818847+00:00",
-  "dataset_id": "3c69fd688e672812a6136aa73e26a821c964ddaebc9f02b6c5605c1d67e4ee13",
-  "matches_available": 9571,
-  "rows": 19142,
+  "generated_at": "2026-11-29T22:51:54.212937+00:00",
+  "dataset_id": "f9a1351a4917210cf095c0dfe33f3fa3eefd5f3447036e463f5f54eb9b7e719e",
+  "matches_available": 9591,
+  "rows": 19182,
   "sources": [
     {
       "file": "match_stats_4ligas.csv",
@@ -11,8 +11,8 @@
     },
     {
       "file": "match_stats_actualseason.csv",
-      "rows": 1146,
-      "sha256": "02aea03674f6f24ac2dca140d0bfe2d3e58cf9d94de1814f2575efbdfd3abf83"
+      "rows": 1186,
+      "sha256": "1b87bc47ddf0f839cfd2f8bf2e25db1cdf710355a3f90dd842a4c598e4ab0d22"
     },
     {
       "file": "match_stats_champions_actualseason.csv",
@@ -37,18 +37,18 @@
   "warnings": [],
   "model": {
     "version": "attack-defence-v3-shots",
-    "shot_coverage": 0.9997910354194964,
+    "shot_coverage": 0.9997914711708894,
     "config": {
       "half_life_days": 365,
       "regularization": 3,
       "dixon_coles": true,
       "shot_weight": 0.7
     },
-    "training_cutoff": "2026-11-29",
-    "latest_training_result": "2026-11-28",
-    "training_matches": 9571,
-    "rho": -0.029204803377565956,
-    "optimizer_iterations": 123
+    "training_cutoff": "2026-11-30",
+    "latest_training_result": "2026-11-29",
+    "training_matches": 9591,
+    "rho": -0.029409607850685242,
+    "optimizer_iterations": 114
   },
   "forecast_selection": "next_complete_rounds_with_nearby_pending",
   "round_coverage": {

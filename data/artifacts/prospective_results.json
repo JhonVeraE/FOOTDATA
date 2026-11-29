@@ -1,8 +1,8 @@
 {
   "status": "scored",
-  "scored_matches": 307,
-  "accuracy": 0.5895765472312704,
-  "log_loss": 0.9425102405052779,
+  "scored_matches": 327,
+  "accuracy": 0.5718654434250765,
+  "log_loss": 0.951812397857914,
   "rule": "Latest archived prediction generated before kickoff; scores from canonical dated final statistics only.",
   "predictions": [
     {
@@ -4311,6 +4311,66 @@
       "log_loss": 2.319849589099526
     },
     {
+      "fixture_id": "564761",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:11.068539+00:00",
+      "probabilities": [
+        0.4274235072764032,
+        0.2855249255025794,
+        0.2870515672210174
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.2534259489593278
+    },
+    {
+      "fixture_id": "564766",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:11.231123+00:00",
+      "probabilities": [
+        0.1665377715386313,
+        0.19500549451775825,
+        0.6384567339436105
+      ],
+      "outcome": 2,
+      "hit": true,
+      "log_loss": 0.4487013678358605
+    },
+    {
+      "fixture_id": "564758",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:11.395591+00:00",
+      "probabilities": [
+        0.38196125369946027,
+        0.2596974574126446,
+        0.35834128888789524
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.0262694257873197
+    },
+    {
+      "fixture_id": "564764",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:11.574075+00:00",
+      "probabilities": [
+        0.49347933342394845,
+        0.2451862975067703,
+        0.2613343690692813
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.3419545840323814
+    },
+    {
       "fixture_id": "560658",
       "date": "2026-11-27",
       "forecast_original_date": "2026-11-27",
@@ -4369,6 +4429,96 @@
       "outcome": 1,
       "hit": false,
       "log_loss": 1.4754447961878303
+    },
+    {
+      "fixture_id": "560656",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:33.532050+00:00",
+      "probabilities": [
+        0.271209285867874,
+        0.2536458191353579,
+        0.47514489499676815
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.3718163979148301
+    },
+    {
+      "fixture_id": "560657",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:33.801085+00:00",
+      "probabilities": [
+        0.37778788075546843,
+        0.26794487077602175,
+        0.3542672484685098
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.037703711495021
+    },
+    {
+      "fixture_id": "560659",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:34.064897+00:00",
+      "probabilities": [
+        0.5159577682526991,
+        0.23164105481601419,
+        0.25240117693128666
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.3767354853652267
+    },
+    {
+      "fixture_id": "560660",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:34.335540+00:00",
+      "probabilities": [
+        0.352471123936228,
+        0.2835836769363024,
+        0.36394519912746964
+      ],
+      "outcome": 2,
+      "hit": true,
+      "log_loss": 1.0107519745270743
+    },
+    {
+      "fixture_id": "560661",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:34.643970+00:00",
+      "probabilities": [
+        0.3845557081345587,
+        0.2836445940183978,
+        0.3317996978470434
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.1032238118740576
+    },
+    {
+      "fixture_id": "560654",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:34.925687+00:00",
+      "probabilities": [
+        0.46929127859079395,
+        0.26662420603969544,
+        0.2640845153695105
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.321915080011482
     },
     {
       "fixture_id": "565869",
@@ -4461,6 +4611,51 @@
       "log_loss": 1.7356735506252372
     },
     {
+      "fixture_id": "565873",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:38.069760+00:00",
+      "probabilities": [
+        0.367451612112703,
+        0.23810735010400383,
+        0.39444103778329326
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.4350336561463632
+    },
+    {
+      "fixture_id": "565871",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:38.359302+00:00",
+      "probabilities": [
+        0.5257368644922521,
+        0.21676703911663722,
+        0.25749609639111065
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.356750718639427
+    },
+    {
+      "fixture_id": "565872",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:38.669514+00:00",
+      "probabilities": [
+        0.5045512582625945,
+        0.2307218642010591,
+        0.2647268775363464
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.3290566352879127
+    },
+    {
       "fixture_id": "558515",
       "date": "2026-11-27",
       "forecast_original_date": "2026-11-27",
@@ -4519,6 +4714,66 @@
       "outcome": 0,
       "hit": true,
       "log_loss": 0.37666668558972927
+    },
+    {
+      "fixture_id": "558517",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:41.658355+00:00",
+      "probabilities": [
+        0.3571771683388932,
+        0.26307772994037054,
+        0.3797451017207362
+      ],
+      "outcome": 0,
+      "hit": false,
+      "log_loss": 1.0295233504468138
+    },
+    {
+      "fixture_id": "558509",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:41.918021+00:00",
+      "probabilities": [
+        0.22065011939374307,
+        0.23424690607480755,
+        0.5451029745314494
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.4513795657424724
+    },
+    {
+      "fixture_id": "558512",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:42.167867+00:00",
+      "probabilities": [
+        0.7071760999384044,
+        0.17364284816779527,
+        0.11918105189380043
+      ],
+      "outcome": 0,
+      "hit": true,
+      "log_loss": 0.34647556356574527
+    },
+    {
+      "fixture_id": "558511",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:42.435540+00:00",
+      "probabilities": [
+        0.42374506305149867,
+        0.2812527350585075,
+        0.2950022018899938
+      ],
+      "outcome": 0,
+      "hit": true,
+      "log_loss": 0.8586232709712783
     },
     {
       "fixture_id": "559616",
@@ -4609,6 +4864,51 @@
       "outcome": 0,
       "hit": true,
       "log_loss": 0.3022278594067577
+    },
+    {
+      "fixture_id": "559619",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:46.480004+00:00",
+      "probabilities": [
+        0.27761673787057123,
+        0.23718430847761765,
+        0.4851989536518111
+      ],
+      "outcome": 2,
+      "hit": true,
+      "log_loss": 0.723196258444223
+    },
+    {
+      "fixture_id": "559618",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:46.796106+00:00",
+      "probabilities": [
+        0.4130808621550252,
+        0.24593950182999574,
+        0.34097963601497905
+      ],
+      "outcome": 0,
+      "hit": true,
+      "log_loss": 0.8841119130429662
+    },
+    {
+      "fixture_id": "559615",
+      "date": "2026-11-29",
+      "forecast_original_date": "2026-11-29",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-28T22:29:47.089019+00:00",
+      "probabilities": [
+        0.45057633262627184,
+        0.2437880086916828,
+        0.30563565868204545
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.185361544327843
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-11-28T22:28:41.819800+00:00",
+  "updated_at": "2026-11-29T22:50:33.264033+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/FL1/standings",
   "tables": {
@@ -30,8 +30,20 @@
         "goal_difference": 10
       },
       {
-        "team": "Brest",
+        "team": "Marseille",
         "position": 3,
+        "played": 12,
+        "won": 7,
+        "draw": 0,
+        "lost": 5,
+        "points": 21,
+        "goals_for": 26,
+        "goals_against": 17,
+        "goal_difference": 9
+      },
+      {
+        "team": "Brest",
+        "position": 4,
         "played": 12,
         "won": 6,
         "draw": 3,
@@ -43,7 +55,7 @@
       },
       {
         "team": "Lille",
-        "position": 4,
+        "position": 5,
         "played": 12,
         "won": 6,
         "draw": 3,
@@ -52,18 +64,6 @@
         "goals_for": 15,
         "goals_against": 10,
         "goal_difference": 5
-      },
-      {
-        "team": "Lyon",
-        "position": 5,
-        "played": 11,
-        "won": 6,
-        "draw": 2,
-        "lost": 3,
-        "points": 20,
-        "goals_for": 16,
-        "goals_against": 9,
-        "goal_difference": 7
       },
       {
         "team": "Nice",
@@ -78,20 +78,32 @@
         "goal_difference": 5
       },
       {
-        "team": "Marseille",
+        "team": "Lyon",
         "position": 7,
-        "played": 11,
+        "played": 12,
         "won": 6,
-        "draw": 0,
-        "lost": 5,
-        "points": 18,
-        "goals_for": 24,
-        "goals_against": 17,
-        "goal_difference": 7
+        "draw": 2,
+        "lost": 4,
+        "points": 20,
+        "goals_for": 17,
+        "goals_against": 12,
+        "goal_difference": 5
+      },
+      {
+        "team": "Monaco",
+        "position": 8,
+        "played": 12,
+        "won": 5,
+        "draw": 5,
+        "lost": 2,
+        "points": 20,
+        "goals_for": 17,
+        "goals_against": 13,
+        "goal_difference": 4
       },
       {
         "team": "Lens",
-        "position": 8,
+        "position": 9,
         "played": 12,
         "won": 5,
         "draw": 2,
@@ -102,32 +114,32 @@
         "goal_difference": 5
       },
       {
-        "team": "Monaco",
-        "position": 9,
-        "played": 11,
+        "team": "Toulouse",
+        "position": 10,
+        "played": 12,
         "won": 4,
         "draw": 5,
-        "lost": 2,
+        "lost": 3,
         "points": 17,
-        "goals_for": 14,
-        "goals_against": 12,
+        "goals_for": 19,
+        "goals_against": 17,
         "goal_difference": 2
       },
       {
         "team": "Rennes",
-        "position": 10,
-        "played": 11,
+        "position": 11,
+        "played": 12,
         "won": 5,
         "draw": 2,
-        "lost": 4,
+        "lost": 5,
         "points": 17,
-        "goals_for": 22,
-        "goals_against": 22,
-        "goal_difference": 0
+        "goals_for": 24,
+        "goals_against": 25,
+        "goal_difference": -1
       },
       {
         "team": "Lorient",
-        "position": 11,
+        "position": 12,
         "played": 12,
         "won": 4,
         "draw": 4,
@@ -136,18 +148,6 @@
         "goals_for": 10,
         "goals_against": 11,
         "goal_difference": -1
-      },
-      {
-        "team": "Toulouse",
-        "position": 12,
-        "played": 11,
-        "won": 3,
-        "draw": 5,
-        "lost": 3,
-        "points": 14,
-        "goals_for": 16,
-        "goals_against": 15,
-        "goal_difference": 1
       },
       {
         "team": "Le Mans",
@@ -174,20 +174,8 @@
         "goal_difference": -3
       },
       {
-        "team": "Auxerre",
-        "position": 15,
-        "played": 11,
-        "won": 3,
-        "draw": 2,
-        "lost": 6,
-        "points": 11,
-        "goals_for": 14,
-        "goals_against": 25,
-        "goal_difference": -11
-      },
-      {
         "team": "Troyes",
-        "position": 16,
+        "position": 15,
         "played": 12,
         "won": 3,
         "draw": 2,
@@ -196,6 +184,18 @@
         "goals_for": 11,
         "goals_against": 22,
         "goal_difference": -11
+      },
+      {
+        "team": "Auxerre",
+        "position": 16,
+        "played": 12,
+        "won": 3,
+        "draw": 2,
+        "lost": 7,
+        "points": 11,
+        "goals_for": 14,
+        "goals_against": 27,
+        "goal_difference": -13
       },
       {
         "team": "Angers",
@@ -248,20 +248,8 @@
         "goal_difference": 7
       },
       {
-        "team": "Lyon",
-        "position": 3,
-        "played": 5,
-        "won": 4,
-        "draw": 1,
-        "lost": 0,
-        "points": 13,
-        "goals_for": 12,
-        "goals_against": 3,
-        "goal_difference": 9
-      },
-      {
         "team": "Rennes",
-        "position": 4,
+        "position": 3,
         "played": 6,
         "won": 4,
         "draw": 1,
@@ -269,6 +257,18 @@
         "points": 13,
         "goals_for": 14,
         "goals_against": 7,
+        "goal_difference": 7
+      },
+      {
+        "team": "Lyon",
+        "position": 4,
+        "played": 6,
+        "won": 4,
+        "draw": 1,
+        "lost": 1,
+        "points": 13,
+        "goals_for": 13,
+        "goals_against": 6,
         "goal_difference": 7
       },
       {
@@ -320,8 +320,20 @@
         "goal_difference": 3
       },
       {
-        "team": "Marseille",
+        "team": "Toulouse",
         "position": 9,
+        "played": 6,
+        "won": 3,
+        "draw": 1,
+        "lost": 2,
+        "points": 10,
+        "goals_for": 9,
+        "goals_against": 8,
+        "goal_difference": 1
+      },
+      {
+        "team": "Marseille",
+        "position": 10,
         "played": 6,
         "won": 3,
         "draw": 0,
@@ -333,7 +345,7 @@
       },
       {
         "team": "Monaco",
-        "position": 10,
+        "position": 11,
         "played": 5,
         "won": 2,
         "draw": 3,
@@ -345,7 +357,7 @@
       },
       {
         "team": "Le Mans",
-        "position": 11,
+        "position": 12,
         "played": 6,
         "won": 2,
         "draw": 3,
@@ -357,7 +369,7 @@
       },
       {
         "team": "Lorient",
-        "position": 12,
+        "position": 13,
         "played": 6,
         "won": 2,
         "draw": 2,
@@ -369,7 +381,7 @@
       },
       {
         "team": "Strasbourg",
-        "position": 13,
+        "position": 14,
         "played": 5,
         "won": 2,
         "draw": 1,
@@ -380,28 +392,16 @@
         "goal_difference": 2
       },
       {
-        "team": "Toulouse",
-        "position": 14,
-        "played": 5,
-        "won": 2,
-        "draw": 1,
-        "lost": 2,
-        "points": 7,
-        "goals_for": 6,
-        "goals_against": 6,
-        "goal_difference": 0
-      },
-      {
         "team": "Auxerre",
         "position": 15,
-        "played": 5,
+        "played": 6,
         "won": 2,
         "draw": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 7,
         "goals_for": 5,
-        "goals_against": 6,
-        "goal_difference": -1
+        "goals_against": 8,
+        "goal_difference": -3
       },
       {
         "team": "Troyes",
@@ -454,8 +454,20 @@
         "goal_difference": 9
       },
       {
-        "team": "Brest",
+        "team": "Marseille",
         "position": 2,
+        "played": 6,
+        "won": 4,
+        "draw": 0,
+        "lost": 2,
+        "points": 12,
+        "goals_for": 11,
+        "goals_against": 6,
+        "goal_difference": 5
+      },
+      {
+        "team": "Brest",
+        "position": 3,
         "played": 6,
         "won": 3,
         "draw": 2,
@@ -466,8 +478,20 @@
         "goal_difference": 3
       },
       {
+        "team": "Monaco",
+        "position": 4,
+        "played": 7,
+        "won": 3,
+        "draw": 2,
+        "lost": 2,
+        "points": 11,
+        "goals_for": 9,
+        "goals_against": 8,
+        "goal_difference": 1
+      },
+      {
         "team": "Lille",
-        "position": 3,
+        "position": 5,
         "played": 6,
         "won": 3,
         "draw": 1,
@@ -478,20 +502,8 @@
         "goal_difference": 2
       },
       {
-        "team": "Marseille",
-        "position": 4,
-        "played": 5,
-        "won": 3,
-        "draw": 0,
-        "lost": 2,
-        "points": 9,
-        "goals_for": 9,
-        "goals_against": 6,
-        "goal_difference": 3
-      },
-      {
         "team": "Lorient",
-        "position": 5,
+        "position": 6,
         "played": 6,
         "won": 2,
         "draw": 2,
@@ -500,18 +512,6 @@
         "goals_for": 4,
         "goals_against": 4,
         "goal_difference": 0
-      },
-      {
-        "team": "Monaco",
-        "position": 6,
-        "played": 6,
-        "won": 2,
-        "draw": 2,
-        "lost": 2,
-        "points": 8,
-        "goals_for": 6,
-        "goals_against": 7,
-        "goal_difference": -1
       },
       {
         "team": "Lens",
@@ -598,20 +598,8 @@
         "goal_difference": -4
       },
       {
-        "team": "Rennes",
-        "position": 14,
-        "played": 5,
-        "won": 1,
-        "draw": 1,
-        "lost": 3,
-        "points": 4,
-        "goals_for": 8,
-        "goals_against": 15,
-        "goal_difference": -7
-      },
-      {
         "team": "Troyes",
-        "position": 15,
+        "position": 14,
         "played": 6,
         "won": 1,
         "draw": 1,
@@ -620,6 +608,18 @@
         "goals_for": 3,
         "goals_against": 10,
         "goal_difference": -7
+      },
+      {
+        "team": "Rennes",
+        "position": 15,
+        "played": 6,
+        "won": 1,
+        "draw": 1,
+        "lost": 4,
+        "points": 4,
+        "goals_for": 10,
+        "goals_against": 18,
+        "goal_difference": -8
       },
       {
         "team": "Angers",
