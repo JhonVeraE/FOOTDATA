@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-11-29T22:50:27.627953+00:00",
+  "updated_at": "2026-12-01T11:31:44.768505+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/PD/standings",
   "tables": {
@@ -126,8 +126,20 @@
         "goal_difference": 2
       },
       {
-        "team": "Osasuna",
+        "team": "Espanol",
         "position": 11,
+        "played": 14,
+        "won": 4,
+        "draw": 4,
+        "lost": 6,
+        "points": 16,
+        "goals_for": 14,
+        "goals_against": 14,
+        "goal_difference": 0
+      },
+      {
+        "team": "Osasuna",
+        "position": 12,
         "played": 14,
         "won": 4,
         "draw": 4,
@@ -136,18 +148,6 @@
         "goals_for": 14,
         "goals_against": 24,
         "goal_difference": -10
-      },
-      {
-        "team": "Espanol",
-        "position": 12,
-        "played": 13,
-        "won": 4,
-        "draw": 3,
-        "lost": 6,
-        "points": 15,
-        "goals_for": 14,
-        "goals_against": 14,
-        "goal_difference": 0
       },
       {
         "team": "La Coruna",
@@ -198,8 +198,20 @@
         "goal_difference": -11
       },
       {
-        "team": "Levante",
+        "team": "Getafe",
         "position": 17,
+        "played": 14,
+        "won": 3,
+        "draw": 4,
+        "lost": 7,
+        "points": 13,
+        "goals_for": 8,
+        "goals_against": 21,
+        "goal_difference": -13
+      },
+      {
+        "team": "Levante",
+        "position": 18,
         "played": 14,
         "won": 2,
         "draw": 6,
@@ -208,18 +220,6 @@
         "goals_for": 18,
         "goals_against": 25,
         "goal_difference": -7
-      },
-      {
-        "team": "Getafe",
-        "position": 18,
-        "played": 13,
-        "won": 3,
-        "draw": 3,
-        "lost": 7,
-        "points": 12,
-        "goals_for": 8,
-        "goals_against": 21,
-        "goal_difference": -13
       },
       {
         "team": "Elche",
@@ -442,11 +442,11 @@
       {
         "team": "Espanol",
         "position": 17,
-        "played": 6,
+        "played": 7,
         "won": 1,
-        "draw": 2,
+        "draw": 3,
         "lost": 3,
-        "points": 5,
+        "points": 6,
         "goals_for": 6,
         "goals_against": 7,
         "goal_difference": -1
@@ -720,16 +720,16 @@
       {
         "team": "Getafe",
         "position": 20,
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "draw": 0,
+        "draw": 1,
         "lost": 6,
-        "points": 0,
+        "points": 1,
         "goals_for": 0,
         "goals_against": 14,
         "goal_difference": -14
       }
     ]
   },
-  "current_matchday": 14
+  "current_matchday": 23
 }

@@ -1,0 +1,200 @@
+{
+  "date": "2026-11-30",
+  "ingested_at": "2026-12-01T11:31:23.074098+00:00",
+  "provider": "ESPN final boxscores (automatic daily update); scores cross-checked with football-data.org when reachable",
+  "matches": [
+    {
+      "espn_event_id": "401882792",
+      "kickoff_utc": "2026-11-30T20:00Z",
+      "home": "Espanol",
+      "away": "Getafe",
+      "metrics": {
+        "goals": [
+          0,
+          0
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "sot": [
+          3,
+          3
+        ],
+        "fouls": [
+          12,
+          20
+        ],
+        "corners": [
+          4,
+          3
+        ],
+        "cards": [
+          2,
+          3
+        ]
+      },
+      "yellow": [
+        2,
+        3
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol",
+      "match_id": "La Liga_2026/27_espn_401882792",
+      "fixture_id": "564763",
+      "date": "2026-11-30",
+      "league": "La Liga",
+      "round": 14,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "564763",
+        "date": "2026-11-30",
+        "home": "Espanol",
+        "away": "Getafe",
+        "goals": [
+          0,
+          0
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/564763"
+      }
+    },
+    {
+      "espn_event_id": "401875095",
+      "kickoff_utc": "2026-11-30T17:30Z",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "metrics": {
+        "goals": [
+          1,
+          2
+        ],
+        "shots": [
+          20,
+          8
+        ],
+        "sot": [
+          8,
+          4
+        ],
+        "fouls": [
+          13,
+          10
+        ],
+        "corners": [
+          10,
+          2
+        ],
+        "cards": [
+          3,
+          1
+        ]
+      },
+      "yellow": [
+        3,
+        1
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875095/atalanta-lecce",
+      "match_id": "Serie A_2026/27_espn_401875095",
+      "fixture_id": "558516",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "round": 13,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "558516",
+        "date": "2026-11-30",
+        "home": "Lecce",
+        "away": "Atalanta",
+        "goals": [
+          1,
+          2
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/558516"
+      }
+    },
+    {
+      "espn_event_id": "401875019",
+      "kickoff_utc": "2026-11-30T19:45Z",
+      "home": "Cagliari",
+      "away": "Milan",
+      "metrics": {
+        "goals": [
+          0,
+          1
+        ],
+        "shots": [
+          13,
+          14
+        ],
+        "sot": [
+          3,
+          4
+        ],
+        "fouls": [
+          9,
+          11
+        ],
+        "corners": [
+          2,
+          7
+        ],
+        "cards": [
+          2,
+          1
+        ]
+      },
+      "yellow": [
+        2,
+        1
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875019/ac-milan-cagliari",
+      "match_id": "Serie A_2026/27_espn_401875019",
+      "fixture_id": "558510",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "round": 13,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "558510",
+        "date": "2026-11-30",
+        "home": "Cagliari",
+        "away": "Milan",
+        "goals": [
+          0,
+          1
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/558510"
+      }
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "added_rows_this_run": 6,
+  "scope": [
+    "La Liga",
+    "Premier League",
+    "Bundesliga",
+    "Serie A",
+    "Ligue 1",
+    "UEFA Champions League"
+  ],
+  "automation": "daily_update"
+}

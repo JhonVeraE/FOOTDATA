@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 593,
-  "rows": 1186,
+  "matches": 596,
+  "rows": 1192,
   "columns": [
     "match_id",
     "date",
@@ -9204,6 +9204,63 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875031",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882792",
+      "fixture_id": "564763",
+      "espn_event_id": "401882792",
+      "date": "2026-11-30",
+      "league": "La Liga",
+      "round": 14,
+      "home": "Espanol",
+      "away": "Getafe",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882792",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875019",
+      "fixture_id": "558510",
+      "espn_event_id": "401875019",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "round": 13,
+      "home": "Cagliari",
+      "away": "Milan",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875019/ac-milan-cagliari",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875019",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875095",
+      "fixture_id": "558516",
+      "espn_event_id": "401875095",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "round": 13,
+      "home": "Lecce",
+      "away": "Atalanta",
+      "yellow_home": 3,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875095/atalanta-lecce",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875095",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -9235,8 +9292,8 @@
     },
     {
       "league": "La Liga",
-      "matches": 138,
-      "rows": 276,
+      "matches": 139,
+      "rows": 278,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -9251,7 +9308,7 @@
         "11": 10,
         "12": 10,
         "13": 10,
-        "14": 9
+        "14": 10
       }
     },
     {
@@ -9294,8 +9351,8 @@
     },
     {
       "league": "Serie A",
-      "matches": 128,
-      "rows": 256,
+      "matches": 130,
+      "rows": 260,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -9309,12 +9366,12 @@
         "10": 10,
         "11": 10,
         "12": 10,
-        "13": 8
+        "13": 10
       }
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-11-29",
+  "date_max": "2026-11-30",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,

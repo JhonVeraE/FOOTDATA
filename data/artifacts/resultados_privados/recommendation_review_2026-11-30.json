@@ -1,0 +1,610 @@
+{
+  "date": "2026-11-30",
+  "reviewed_at": "2026-12-01T11:31:41.997348+00:00",
+  "frozen_shortlist_sha256": "abd8f6503d93410215204589abe0f58a670f8b9e1082c67fd52bf3a2b52bb4f8",
+  "matches": [
+    {
+      "fixture_id": "564763",
+      "home": "Espanol",
+      "away": "Getafe",
+      "metrics": {
+        "goals": [
+          0,
+          0
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "sot": [
+          3,
+          3
+        ],
+        "fouls": [
+          12,
+          20
+        ],
+        "corners": [
+          4,
+          3
+        ],
+        "cards": [
+          2,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol"
+    },
+    {
+      "fixture_id": "558516",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "metrics": {
+        "goals": [
+          1,
+          2
+        ],
+        "shots": [
+          20,
+          8
+        ],
+        "sot": [
+          8,
+          4
+        ],
+        "fouls": [
+          13,
+          10
+        ],
+        "corners": [
+          10,
+          2
+        ],
+        "cards": [
+          3,
+          1
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875095/atalanta-lecce"
+    },
+    {
+      "fixture_id": "558510",
+      "home": "Cagliari",
+      "away": "Milan",
+      "metrics": {
+        "goals": [
+          0,
+          1
+        ],
+        "shots": [
+          13,
+          14
+        ],
+        "sot": [
+          3,
+          4
+        ],
+        "fouls": [
+          9,
+          11
+        ],
+        "corners": [
+          2,
+          7
+        ],
+        "cards": [
+          2,
+          1
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875019/ac-milan-cagliari"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "564763",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Espanol – Getafe",
+      "market": "Goles",
+      "label": "Getafe: menos de 1,5 goles",
+      "probability": 0.8051876383429517,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 0,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "corners:total:under:11.5:",
+      "match": "Espanol – Getafe",
+      "market": "Córners",
+      "label": "Menos de 11,5 córners",
+      "probability": 0.7694569534514337,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 3,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "shots:total:over:22.5:",
+      "match": "Espanol – Getafe",
+      "market": "Remates",
+      "label": "Más de 22,5 remates totales",
+      "probability": 0.5235040086901199,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 12,
+      "actual_away": 11,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "corners:away:under:7.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Córners",
+      "label": "Atalanta: menos de 7,5 córners",
+      "probability": 0.8449026268358052,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 10,
+      "actual_away": 2,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Hándicap de goles",
+      "label": "Lecce +1,5",
+      "probability": 0.6979771979773679,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "shots:away:under:15.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Remates",
+      "label": "Atalanta: menos de 15,5 remates",
+      "probability": 0.668231772338655,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 20,
+      "actual_away": 8,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "corners:total:over:5.5:",
+      "match": "Cagliari – Milan",
+      "market": "Córners",
+      "label": "Más de 5,5 córners",
+      "probability": 0.9172104164160216,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 2,
+      "actual_away": 7,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Cagliari – Milan",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.7295779952016311,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 1,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "result_goals:total:X2:3.5:under",
+      "match": "Cagliari – Milan",
+      "market": "Resultado y goles",
+      "label": "Milan o empate y menos de 3,5 goles",
+      "probability": 0.5553545170780825,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 1,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "564763",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Espanol – Getafe",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.8634629310209657,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "shots:away:under:10.5:",
+      "match": "Espanol – Getafe",
+      "market": "Remates",
+      "label": "Getafe: menos de 10,5 remates",
+      "probability": 0.5397013703155977,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 12,
+      "actual_away": 11
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "sot:total:over:6.5:",
+      "match": "Espanol – Getafe",
+      "market": "Tiros al arco",
+      "label": "Más de 6,5 tiros al arco totales",
+      "probability": 0.6075628311704875,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "corners:away:over:2.5:",
+      "match": "Espanol – Getafe",
+      "market": "Córners",
+      "label": "Getafe: más de 2,5 córners",
+      "probability": 0.7770989082213187,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Espanol – Getafe",
+      "market": "Goles",
+      "label": "Getafe: menos de 1,5 goles",
+      "probability": 0.8051876383429517,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "corners:total:under:11.5:",
+      "match": "Espanol – Getafe",
+      "market": "Córners",
+      "label": "Menos de 11,5 córners",
+      "probability": 0.7694569534514337,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "564763",
+      "selection_id": "shots:total:over:22.5:",
+      "match": "Espanol – Getafe",
+      "market": "Remates",
+      "label": "Más de 22,5 remates totales",
+      "probability": 0.5235040086901199,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 12,
+      "actual_away": 11
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Hándicap de goles",
+      "label": "Lecce +1,5",
+      "probability": 0.6979771979773679,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7429358359235771,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "shots:away:under:15.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Remates",
+      "label": "Atalanta: menos de 15,5 remates",
+      "probability": 0.668231772338655,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 20,
+      "actual_away": 8
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "sot:total:over:8.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Tiros al arco",
+      "label": "Más de 8,5 tiros al arco totales",
+      "probability": 0.6250547644334159,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 8,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "corners:away:under:6.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Córners",
+      "label": "Atalanta: menos de 6,5 córners",
+      "probability": 0.7697900609407439,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 10,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558516",
+      "selection_id": "corners:away:under:7.5:",
+      "match": "Lecce – Atalanta",
+      "market": "Córners",
+      "label": "Atalanta: menos de 7,5 córners",
+      "probability": 0.8449026268358052,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 10,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Cagliari – Milan",
+      "market": "Doble oportunidad",
+      "label": "Milan o empate",
+      "probability": 0.771508381163674,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Cagliari – Milan",
+      "market": "Hándicap de goles",
+      "label": "Cagliari +1,5",
+      "probability": 0.7203562311162277,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Cagliari – Milan",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.7295779952016311,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "result_goals:total:X2:3.5:under",
+      "match": "Cagliari – Milan",
+      "market": "Resultado y goles",
+      "label": "Milan o empate y menos de 3,5 goles",
+      "probability": 0.5553545170780825,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "shots:home:under:12.5:",
+      "match": "Cagliari – Milan",
+      "market": "Remates",
+      "label": "Cagliari: menos de 12,5 remates",
+      "probability": 0.6062778867134538,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 13,
+      "actual_away": 14
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "sot:away:over:4.5:",
+      "match": "Cagliari – Milan",
+      "market": "Tiros al arco",
+      "label": "Milan: más de 4,5 tiros al arco",
+      "probability": 0.6118546731257535,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "corners:total:over:6.5:",
+      "match": "Cagliari – Milan",
+      "market": "Córners",
+      "label": "Más de 6,5 córners",
+      "probability": 0.8518842988098353,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 2,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "558510",
+      "selection_id": "corners:total:over:5.5:",
+      "match": "Cagliari – Milan",
+      "market": "Córners",
+      "label": "Más de 5,5 córners",
+      "probability": 0.9172104164160216,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 2,
+      "actual_away": 7
+    }
+  ],
+  "tier_summary": {
+    "selections": 9,
+    "settled": 9,
+    "won": 9,
+    "lost": 0,
+    "unverified": 0,
+    "hit_rate": 1.0
+  },
+  "unique_summary": {
+    "selections": 21,
+    "settled": 21,
+    "won": 17,
+    "lost": 4,
+    "unverified": 0,
+    "hit_rate": 0.8095238095238095
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 3,
+      "settled": 3,
+      "won": 3,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Normal": {
+      "selections": 3,
+      "settled": 3,
+      "won": 3,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Arriesgada": {
+      "selections": 3,
+      "settled": 3,
+      "won": 3,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    }
+  },
+  "parlays": [
+    {
+      "size": 3,
+      "status": "won",
+      "probability_before_match": 0.6239829705925669,
+      "legs": [
+        {
+          "fixture_id": "564763",
+          "selection_id": "goals:away:under:1.5:",
+          "match": "Espanol – Getafe",
+          "market": "Goles",
+          "label": "Getafe: menos de 1,5 goles",
+          "probability": 0.8051876383429517,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "goals",
+          "actual_home": 0,
+          "actual_away": 0
+        },
+        {
+          "fixture_id": "558516",
+          "selection_id": "corners:away:under:7.5:",
+          "match": "Lecce – Atalanta",
+          "market": "Córners",
+          "label": "Atalanta: menos de 7,5 córners",
+          "probability": 0.8449026268358052,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "corners",
+          "actual_home": 10,
+          "actual_away": 2
+        },
+        {
+          "fixture_id": "558510",
+          "selection_id": "corners:total:over:5.5:",
+          "match": "Cagliari – Milan",
+          "market": "Córners",
+          "label": "Más de 5,5 córners",
+          "probability": 0.9172104164160216,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "corners",
+          "actual_home": 2,
+          "actual_away": 7
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "status": "unavailable",
+      "probability_before_match": null,
+      "legs": []
+    }
+  ],
+  "analysis": [
+    "Fijas principales: 9/9. Mercados únicos: 17/21. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 3/3 acertadas.",
+    "Normal: 3/3 acertadas.",
+    "Arriesgada: 3/3 acertadas.",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos.",
+    "Combinada de 3: 3/3 selecciones cumplidas."
+  ]
+}

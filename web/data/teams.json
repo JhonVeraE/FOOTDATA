@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "season": "2026/27",
-  "generated_at": "2026-11-29T22:50:45.822935+00:00",
-  "dataset_id": "f9a1351a4917210cf095c0dfe33f3fa3eefd5f3447036e463f5f54eb9b7e719e",
+  "generated_at": "2026-12-01T11:31:51.843624+00:00",
+  "dataset_id": "1c3af7c719a97b4853e0b5706ac6cf00eaab6841702ddbd65986cb616729b65f",
   "competitions": {
     "La Liga": {
       "teams": [
@@ -4115,9 +4115,19 @@
         },
         {
           "team": "Espanol",
-          "last_stats_date": "2026-11-20",
+          "last_stats_date": "2026-11-30",
           "matches": {
             "played": [
+              {
+                "date": "2026-11-30",
+                "home": "Espanol",
+                "away": "Getafe",
+                "home_score": 0,
+                "away_score": 0,
+                "status": "FINISHED",
+                "fixture_id": "564763",
+                "kickoff_utc": "2026-11-30T20:00:00+00:00"
+              },
               {
                 "date": "2026-11-20",
                 "home": "Ath Bilbao",
@@ -4250,14 +4260,6 @@
               }
             ],
             "scheduled": [
-              {
-                "date": "2026-11-30",
-                "home": "Espanol",
-                "away": "Getafe",
-                "fixture_id": "564763",
-                "status": "TIMED",
-                "kickoff_utc": "2026-11-30T20:00:00+00:00"
-              },
               {
                 "date": "2026-12-04",
                 "home": "Alaves",
@@ -4454,163 +4456,163 @@
           },
           "splits": {
             "all": {
-              "played": 13,
+              "played": 14,
               "won": 4,
-              "draw": 3,
+              "draw": 4,
               "lost": 6,
-              "points": 15,
+              "points": 16,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 14,
-                    "average": 1.0769,
-                    "observations": 13
+                    "average": 1.0,
+                    "observations": 14
                   },
                   "against": {
                     "total": 14,
-                    "average": 1.0769,
-                    "observations": 13
+                    "average": 1.0,
+                    "observations": 14
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 147,
-                    "average": 11.3077,
-                    "observations": 13
+                    "total": 159,
+                    "average": 11.3571,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 178,
-                    "average": 13.6923,
-                    "observations": 13
+                    "total": 189,
+                    "average": 13.5,
+                    "observations": 14
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 44,
-                    "average": 3.3846,
-                    "observations": 13
+                    "total": 47,
+                    "average": 3.3571,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 66,
-                    "average": 5.0769,
-                    "observations": 13
+                    "total": 69,
+                    "average": 4.9286,
+                    "observations": 14
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 39,
-                    "average": 3.0,
-                    "observations": 13
+                    "total": 43,
+                    "average": 3.0714,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 79,
-                    "average": 6.0769,
-                    "observations": 13
+                    "total": 82,
+                    "average": 5.8571,
+                    "observations": 14
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 40,
-                    "average": 3.0769,
-                    "observations": 13
+                    "total": 42,
+                    "average": 3.0,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 39,
+                    "total": 42,
                     "average": 3.0,
-                    "observations": 13
+                    "observations": 14
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 205,
-                    "average": 15.7692,
-                    "observations": 13
+                    "total": 217,
+                    "average": 15.5,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 145,
-                    "average": 11.1538,
-                    "observations": 13
+                    "total": 165,
+                    "average": 11.7857,
+                    "observations": 14
                   }
                 }
               }
             },
             "home": {
-              "played": 6,
+              "played": 7,
               "won": 1,
-              "draw": 2,
+              "draw": 3,
               "lost": 3,
-              "points": 5,
+              "points": 6,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 6,
-                    "average": 1.0,
-                    "observations": 6
+                    "average": 0.8571,
+                    "observations": 7
                   },
                   "against": {
                     "total": 7,
-                    "average": 1.1667,
-                    "observations": 6
+                    "average": 1.0,
+                    "observations": 7
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 80,
-                    "average": 13.3333,
-                    "observations": 6
+                    "total": 92,
+                    "average": 13.1429,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 64,
-                    "average": 10.6667,
-                    "observations": 6
+                    "total": 75,
+                    "average": 10.7143,
+                    "observations": 7
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 22,
-                    "average": 3.6667,
-                    "observations": 6
+                    "total": 25,
+                    "average": 3.5714,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 24,
-                    "average": 4.0,
-                    "observations": 6
+                    "total": 27,
+                    "average": 3.8571,
+                    "observations": 7
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 16,
-                    "average": 2.6667,
-                    "observations": 6
+                    "total": 20,
+                    "average": 2.8571,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 33,
-                    "average": 5.5,
-                    "observations": 6
+                    "total": 36,
+                    "average": 5.1429,
+                    "observations": 7
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 18,
-                    "average": 3.0,
-                    "observations": 6
+                    "total": 20,
+                    "average": 2.8571,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 17,
-                    "average": 2.8333,
-                    "observations": 6
+                    "total": 20,
+                    "average": 2.8571,
+                    "observations": 7
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 94,
-                    "average": 15.6667,
-                    "observations": 6
+                    "total": 106,
+                    "average": 15.1429,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 55,
-                    "average": 9.1667,
-                    "observations": 6
+                    "total": 75,
+                    "average": 10.7143,
+                    "observations": 7
                   }
                 }
               }
@@ -4700,9 +4702,19 @@
         },
         {
           "team": "Getafe",
-          "last_stats_date": "2026-11-22",
+          "last_stats_date": "2026-11-30",
           "matches": {
             "played": [
+              {
+                "date": "2026-11-30",
+                "home": "Espanol",
+                "away": "Getafe",
+                "home_score": 0,
+                "away_score": 0,
+                "status": "FINISHED",
+                "fixture_id": "564763",
+                "kickoff_utc": "2026-11-30T20:00:00+00:00"
+              },
               {
                 "date": "2026-11-22",
                 "home": "Getafe",
@@ -4835,14 +4847,6 @@
               }
             ],
             "scheduled": [
-              {
-                "date": "2026-11-30",
-                "home": "Espanol",
-                "away": "Getafe",
-                "fixture_id": "564763",
-                "status": "TIMED",
-                "kickoff_utc": "2026-11-30T20:00:00+00:00"
-              },
               {
                 "date": "2026-12-06",
                 "home": "Getafe",
@@ -5039,82 +5043,82 @@
           },
           "splits": {
             "all": {
-              "played": 13,
+              "played": 14,
               "won": 3,
-              "draw": 3,
+              "draw": 4,
               "lost": 7,
-              "points": 12,
+              "points": 13,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 8,
-                    "average": 0.6154,
-                    "observations": 13
+                    "average": 0.5714,
+                    "observations": 14
                   },
                   "against": {
                     "total": 21,
-                    "average": 1.6154,
-                    "observations": 13
+                    "average": 1.5,
+                    "observations": 14
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 136,
-                    "average": 10.4615,
-                    "observations": 13
+                    "total": 147,
+                    "average": 10.5,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 202,
-                    "average": 15.5385,
-                    "observations": 13
+                    "total": 214,
+                    "average": 15.2857,
+                    "observations": 14
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 32,
-                    "average": 2.4615,
-                    "observations": 13
+                    "total": 35,
+                    "average": 2.5,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 69,
-                    "average": 5.3077,
-                    "observations": 13
+                    "total": 72,
+                    "average": 5.1429,
+                    "observations": 14
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 50,
-                    "average": 3.8462,
-                    "observations": 13
+                    "total": 53,
+                    "average": 3.7857,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 74,
-                    "average": 5.6923,
-                    "observations": 13
+                    "total": 78,
+                    "average": 5.5714,
+                    "observations": 14
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 49,
-                    "average": 3.7692,
-                    "observations": 13
+                    "total": 52,
+                    "average": 3.7143,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 33,
-                    "average": 2.5385,
-                    "observations": 13
+                    "total": 35,
+                    "average": 2.5,
+                    "observations": 14
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 183,
-                    "average": 14.0769,
-                    "observations": 13
+                    "total": 203,
+                    "average": 14.5,
+                    "observations": 14
                   },
                   "against": {
-                    "total": 161,
-                    "average": 12.3846,
-                    "observations": 13
+                    "total": 173,
+                    "average": 12.3571,
+                    "observations": 14
                   }
                 }
               }
@@ -5201,82 +5205,82 @@
               }
             },
             "away": {
-              "played": 6,
+              "played": 7,
               "won": 0,
-              "draw": 0,
+              "draw": 1,
               "lost": 6,
-              "points": 0,
+              "points": 1,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 0,
                     "average": 0.0,
-                    "observations": 6
+                    "observations": 7
                   },
                   "against": {
                     "total": 14,
-                    "average": 2.3333,
-                    "observations": 6
+                    "average": 2.0,
+                    "observations": 7
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 45,
-                    "average": 7.5,
-                    "observations": 6
+                    "total": 56,
+                    "average": 8.0,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 106,
-                    "average": 17.6667,
-                    "observations": 6
+                    "total": 118,
+                    "average": 16.8571,
+                    "observations": 7
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 8,
-                    "average": 1.3333,
-                    "observations": 6
+                    "total": 11,
+                    "average": 1.5714,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 37,
-                    "average": 6.1667,
-                    "observations": 6
+                    "total": 40,
+                    "average": 5.7143,
+                    "observations": 7
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 19,
-                    "average": 3.1667,
-                    "observations": 6
+                    "total": 22,
+                    "average": 3.1429,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 30,
-                    "average": 5.0,
-                    "observations": 6
+                    "total": 34,
+                    "average": 4.8571,
+                    "observations": 7
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 24,
-                    "average": 4.0,
-                    "observations": 6
+                    "total": 27,
+                    "average": 3.8571,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 15,
-                    "average": 2.5,
-                    "observations": 6
+                    "total": 17,
+                    "average": 2.4286,
+                    "observations": 7
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 90,
-                    "average": 15.0,
-                    "observations": 6
+                    "total": 110,
+                    "average": 15.7143,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 72,
+                    "total": 84,
                     "average": 12.0,
-                    "observations": 6
+                    "observations": 7
                   }
                 }
               }
@@ -11739,11 +11743,11 @@
           }
         }
       ],
-      "statistics_through": "2026-11-29",
-      "statistics_matches": 138,
+      "statistics_through": "2026-11-30",
+      "statistics_matches": 139,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-11-29T22:50:27.627953+00:00",
+        "updated_at": "2026-12-01T11:31:44.768505+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/PD/standings",
         "tables": {
@@ -11869,8 +11873,20 @@
               "goal_difference": 2
             },
             {
-              "team": "Osasuna",
+              "team": "Espanol",
               "position": 11,
+              "played": 14,
+              "won": 4,
+              "draw": 4,
+              "lost": 6,
+              "points": 16,
+              "goals_for": 14,
+              "goals_against": 14,
+              "goal_difference": 0
+            },
+            {
+              "team": "Osasuna",
+              "position": 12,
               "played": 14,
               "won": 4,
               "draw": 4,
@@ -11879,18 +11895,6 @@
               "goals_for": 14,
               "goals_against": 24,
               "goal_difference": -10
-            },
-            {
-              "team": "Espanol",
-              "position": 12,
-              "played": 13,
-              "won": 4,
-              "draw": 3,
-              "lost": 6,
-              "points": 15,
-              "goals_for": 14,
-              "goals_against": 14,
-              "goal_difference": 0
             },
             {
               "team": "La Coruna",
@@ -11941,8 +11945,20 @@
               "goal_difference": -11
             },
             {
-              "team": "Levante",
+              "team": "Getafe",
               "position": 17,
+              "played": 14,
+              "won": 3,
+              "draw": 4,
+              "lost": 7,
+              "points": 13,
+              "goals_for": 8,
+              "goals_against": 21,
+              "goal_difference": -13
+            },
+            {
+              "team": "Levante",
+              "position": 18,
               "played": 14,
               "won": 2,
               "draw": 6,
@@ -11951,18 +11967,6 @@
               "goals_for": 18,
               "goals_against": 25,
               "goal_difference": -7
-            },
-            {
-              "team": "Getafe",
-              "position": 18,
-              "played": 13,
-              "won": 3,
-              "draw": 3,
-              "lost": 7,
-              "points": 12,
-              "goals_for": 8,
-              "goals_against": 21,
-              "goal_difference": -13
             },
             {
               "team": "Elche",
@@ -12185,11 +12189,11 @@
             {
               "team": "Espanol",
               "position": 17,
-              "played": 6,
+              "played": 7,
               "won": 1,
-              "draw": 2,
+              "draw": 3,
               "lost": 3,
-              "points": 5,
+              "points": 6,
               "goals_for": 6,
               "goals_against": 7,
               "goal_difference": -1
@@ -12463,18 +12467,18 @@
             {
               "team": "Getafe",
               "position": 20,
-              "played": 6,
+              "played": 7,
               "won": 0,
-              "draw": 0,
+              "draw": 1,
               "lost": 6,
-              "points": 0,
+              "points": 1,
               "goals_for": 0,
               "goals_against": 14,
               "goal_difference": -14
             }
           ]
         },
-        "current_matchday": 14
+        "current_matchday": 23
       },
       "recorded_tables": {
         "all": [
@@ -12599,6 +12603,18 @@
             "position": 10
           },
           {
+            "team": "Espanol",
+            "played": 14,
+            "won": 4,
+            "draw": 4,
+            "lost": 6,
+            "points": 16,
+            "goals_for": 14,
+            "goals_against": 14,
+            "goal_difference": 0,
+            "position": 11
+          },
+          {
             "team": "Osasuna",
             "played": 14,
             "won": 4,
@@ -12608,18 +12624,6 @@
             "goals_for": 14,
             "goals_against": 24,
             "goal_difference": -10,
-            "position": 11
-          },
-          {
-            "team": "Espanol",
-            "played": 13,
-            "won": 4,
-            "draw": 3,
-            "lost": 6,
-            "points": 15,
-            "goals_for": 14,
-            "goals_against": 14,
-            "goal_difference": 0,
             "position": 12
           },
           {
@@ -12671,6 +12675,18 @@
             "position": 16
           },
           {
+            "team": "Getafe",
+            "played": 14,
+            "won": 3,
+            "draw": 4,
+            "lost": 7,
+            "points": 13,
+            "goals_for": 8,
+            "goals_against": 21,
+            "goal_difference": -13,
+            "position": 17
+          },
+          {
             "team": "Levante",
             "played": 14,
             "won": 2,
@@ -12680,18 +12696,6 @@
             "goals_for": 18,
             "goals_against": 25,
             "goal_difference": -7,
-            "position": 17
-          },
-          {
-            "team": "Getafe",
-            "played": 13,
-            "won": 3,
-            "draw": 3,
-            "lost": 7,
-            "points": 12,
-            "goals_for": 8,
-            "goals_against": 21,
-            "goal_difference": -13,
             "position": 18
           },
           {
@@ -12914,11 +12918,11 @@
           },
           {
             "team": "Espanol",
-            "played": 6,
+            "played": 7,
             "won": 1,
-            "draw": 2,
+            "draw": 3,
             "lost": 3,
-            "points": 5,
+            "points": 6,
             "goals_for": 6,
             "goals_against": 7,
             "goal_difference": -1,
@@ -13192,11 +13196,11 @@
           },
           {
             "team": "Getafe",
-            "played": 6,
+            "played": 7,
             "won": 0,
-            "draw": 0,
+            "draw": 1,
             "lost": 6,
-            "points": 0,
+            "points": 1,
             "goals_for": 0,
             "goals_against": 14,
             "goal_difference": -14,
@@ -24872,7 +24876,7 @@
       "statistics_matches": 120,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-11-29T22:50:29.055503+00:00",
+        "updated_at": "2026-12-01T11:31:45.525887+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/PL/standings",
         "tables": {
@@ -25603,7 +25607,7 @@
             }
           ]
         },
-        "current_matchday": 12
+        "current_matchday": 13
       },
       "recorded_tables": {
         "all": [
@@ -36223,7 +36227,7 @@
       "statistics_matches": 99,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-11-29T22:50:30.472644+00:00",
+        "updated_at": "2026-12-01T11:31:46.265478+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/BL1/standings",
         "tables": {
@@ -37545,9 +37549,19 @@
       "teams": [
         {
           "team": "Atalanta",
-          "last_stats_date": "2026-11-22",
+          "last_stats_date": "2026-11-30",
           "matches": {
             "played": [
+              {
+                "date": "2026-11-30",
+                "home": "Lecce",
+                "away": "Atalanta",
+                "home_score": 1,
+                "away_score": 2,
+                "status": "FINISHED",
+                "fixture_id": "558516",
+                "kickoff_utc": "2026-11-30T17:30:00+00:00"
+              },
               {
                 "date": "2026-11-22",
                 "home": "Atalanta",
@@ -37670,14 +37684,6 @@
               }
             ],
             "scheduled": [
-              {
-                "date": "2026-11-30",
-                "home": "Lecce",
-                "away": "Atalanta",
-                "fixture_id": "558516",
-                "status": "TIMED",
-                "kickoff_utc": "2026-11-30T17:30:00+00:00"
-              },
               {
                 "date": "2026-12-06",
                 "home": "Lazio",
@@ -37882,82 +37888,82 @@
           },
           "splits": {
             "all": {
-              "played": 12,
-              "won": 4,
+              "played": 13,
+              "won": 5,
               "draw": 3,
               "lost": 5,
-              "points": 15,
+              "points": 18,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 21,
-                    "average": 1.75,
-                    "observations": 12
+                    "total": 23,
+                    "average": 1.7692,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 24,
-                    "average": 2.0,
-                    "observations": 12
+                    "total": 25,
+                    "average": 1.9231,
+                    "observations": 13
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 173,
-                    "average": 14.4167,
-                    "observations": 12
+                    "total": 181,
+                    "average": 13.9231,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 220,
-                    "average": 18.3333,
-                    "observations": 12
+                    "total": 240,
+                    "average": 18.4615,
+                    "observations": 13
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 69,
-                    "average": 5.75,
-                    "observations": 12
+                    "total": 73,
+                    "average": 5.6154,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 71,
-                    "average": 5.9167,
-                    "observations": 12
+                    "total": 79,
+                    "average": 6.0769,
+                    "observations": 13
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 49,
-                    "average": 4.0833,
-                    "observations": 12
+                    "total": 51,
+                    "average": 3.9231,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 70,
-                    "average": 5.8333,
-                    "observations": 12
+                    "total": 80,
+                    "average": 6.1538,
+                    "observations": 13
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 16,
-                    "average": 1.3333,
-                    "observations": 12
+                    "total": 17,
+                    "average": 1.3077,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 16,
-                    "average": 1.3333,
-                    "observations": 12
+                    "total": 19,
+                    "average": 1.4615,
+                    "observations": 13
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 115,
-                    "average": 9.5833,
-                    "observations": 12
+                    "total": 125,
+                    "average": 9.6154,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 113,
-                    "average": 9.4167,
-                    "observations": 12
+                    "total": 126,
+                    "average": 9.6923,
+                    "observations": 13
                   }
                 }
               }
@@ -38044,82 +38050,82 @@
               }
             },
             "away": {
-              "played": 5,
-              "won": 1,
+              "played": 6,
+              "won": 2,
               "draw": 1,
               "lost": 3,
-              "points": 4,
+              "points": 7,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 6,
-                    "average": 1.2,
-                    "observations": 5
+                    "total": 8,
+                    "average": 1.3333,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 9,
-                    "average": 1.8,
-                    "observations": 5
+                    "total": 10,
+                    "average": 1.6667,
+                    "observations": 6
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 52,
-                    "average": 10.4,
-                    "observations": 5
+                    "total": 60,
+                    "average": 10.0,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 112,
-                    "average": 22.4,
-                    "observations": 5
+                    "total": 132,
+                    "average": 22.0,
+                    "observations": 6
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 20,
+                    "total": 24,
                     "average": 4.0,
-                    "observations": 5
+                    "observations": 6
                   },
                   "against": {
-                    "total": 32,
-                    "average": 6.4,
-                    "observations": 5
+                    "total": 40,
+                    "average": 6.6667,
+                    "observations": 6
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 12,
-                    "average": 2.4,
-                    "observations": 5
+                    "total": 14,
+                    "average": 2.3333,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 35,
-                    "average": 7.0,
-                    "observations": 5
+                    "total": 45,
+                    "average": 7.5,
+                    "observations": 6
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 10,
-                    "average": 2.0,
-                    "observations": 5
+                    "total": 11,
+                    "average": 1.8333,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 9,
-                    "average": 1.8,
-                    "observations": 5
+                    "total": 12,
+                    "average": 2.0,
+                    "observations": 6
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 49,
-                    "average": 9.8,
-                    "observations": 5
+                    "total": 59,
+                    "average": 9.8333,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 43,
-                    "average": 8.6,
-                    "observations": 5
+                    "total": 56,
+                    "average": 9.3333,
+                    "observations": 6
                   }
                 }
               }
@@ -38713,9 +38719,19 @@
         },
         {
           "team": "Cagliari",
-          "last_stats_date": "2026-11-21",
+          "last_stats_date": "2026-11-30",
           "matches": {
             "played": [
+              {
+                "date": "2026-11-30",
+                "home": "Cagliari",
+                "away": "Milan",
+                "home_score": 0,
+                "away_score": 1,
+                "status": "FINISHED",
+                "fixture_id": "558510",
+                "kickoff_utc": "2026-11-30T19:45:00+00:00"
+              },
               {
                 "date": "2026-11-21",
                 "home": "Como",
@@ -38838,14 +38854,6 @@
               }
             ],
             "scheduled": [
-              {
-                "date": "2026-11-30",
-                "home": "Cagliari",
-                "away": "Milan",
-                "fixture_id": "558510",
-                "status": "TIMED",
-                "kickoff_utc": "2026-11-30T19:45:00+00:00"
-              },
               {
                 "date": "2026-12-07",
                 "home": "Fiorentina",
@@ -39050,163 +39058,163 @@
           },
           "splits": {
             "all": {
-              "played": 12,
+              "played": 13,
               "won": 5,
               "draw": 1,
-              "lost": 6,
+              "lost": 7,
               "points": 16,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 10,
-                    "average": 0.8333,
-                    "observations": 12
+                    "average": 0.7692,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 17,
-                    "average": 1.4167,
-                    "observations": 12
+                    "total": 18,
+                    "average": 1.3846,
+                    "observations": 13
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 126,
-                    "average": 10.5,
-                    "observations": 12
+                    "total": 139,
+                    "average": 10.6923,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 218,
-                    "average": 18.1667,
-                    "observations": 12
+                    "total": 232,
+                    "average": 17.8462,
+                    "observations": 13
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 45,
-                    "average": 3.75,
-                    "observations": 12
+                    "total": 48,
+                    "average": 3.6923,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 69,
-                    "average": 5.75,
-                    "observations": 12
+                    "total": 73,
+                    "average": 5.6154,
+                    "observations": 13
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 45,
-                    "average": 3.75,
-                    "observations": 12
+                    "total": 47,
+                    "average": 3.6154,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 75,
-                    "average": 6.25,
-                    "observations": 12
+                    "total": 82,
+                    "average": 6.3077,
+                    "observations": 13
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 19,
-                    "average": 1.5833,
-                    "observations": 12
+                    "total": 21,
+                    "average": 1.6154,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 13,
-                    "average": 1.0833,
-                    "observations": 12
+                    "total": 14,
+                    "average": 1.0769,
+                    "observations": 13
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 150,
-                    "average": 12.5,
-                    "observations": 12
+                    "total": 159,
+                    "average": 12.2308,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 107,
-                    "average": 8.9167,
-                    "observations": 12
+                    "total": 118,
+                    "average": 9.0769,
+                    "observations": 13
                   }
                 }
               }
             },
             "home": {
-              "played": 5,
+              "played": 6,
               "won": 2,
               "draw": 1,
-              "lost": 2,
+              "lost": 3,
               "points": 7,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 3,
-                    "average": 0.6,
-                    "observations": 5
+                    "average": 0.5,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 4,
-                    "average": 0.8,
-                    "observations": 5
+                    "total": 5,
+                    "average": 0.8333,
+                    "observations": 6
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 52,
-                    "average": 10.4,
-                    "observations": 5
+                    "total": 65,
+                    "average": 10.8333,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 102,
-                    "average": 20.4,
-                    "observations": 5
+                    "total": 116,
+                    "average": 19.3333,
+                    "observations": 6
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 16,
-                    "average": 3.2,
-                    "observations": 5
+                    "total": 19,
+                    "average": 3.1667,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 34,
-                    "average": 6.8,
-                    "observations": 5
+                    "total": 38,
+                    "average": 6.3333,
+                    "observations": 6
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 20,
-                    "average": 4.0,
-                    "observations": 5
+                    "total": 22,
+                    "average": 3.6667,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 39,
-                    "average": 7.8,
-                    "observations": 5
+                    "total": 46,
+                    "average": 7.6667,
+                    "observations": 6
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 11,
-                    "average": 2.2,
-                    "observations": 5
+                    "total": 13,
+                    "average": 2.1667,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 9,
-                    "average": 1.8,
-                    "observations": 5
+                    "total": 10,
+                    "average": 1.6667,
+                    "observations": 6
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 62,
-                    "average": 12.4,
-                    "observations": 5
+                    "total": 71,
+                    "average": 11.8333,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 51,
-                    "average": 10.2,
-                    "observations": 5
+                    "total": 62,
+                    "average": 10.3333,
+                    "observations": 6
                   }
                 }
               }
@@ -43391,9 +43399,19 @@
         },
         {
           "team": "Lecce",
-          "last_stats_date": "2026-11-21",
+          "last_stats_date": "2026-11-30",
           "matches": {
             "played": [
+              {
+                "date": "2026-11-30",
+                "home": "Lecce",
+                "away": "Atalanta",
+                "home_score": 1,
+                "away_score": 2,
+                "status": "FINISHED",
+                "fixture_id": "558516",
+                "kickoff_utc": "2026-11-30T17:30:00+00:00"
+              },
               {
                 "date": "2026-11-21",
                 "home": "Lazio",
@@ -43516,14 +43534,6 @@
               }
             ],
             "scheduled": [
-              {
-                "date": "2026-11-30",
-                "home": "Lecce",
-                "away": "Atalanta",
-                "fixture_id": "558516",
-                "status": "TIMED",
-                "kickoff_utc": "2026-11-30T17:30:00+00:00"
-              },
               {
                 "date": "2026-12-05",
                 "home": "Napoli",
@@ -43728,163 +43738,163 @@
           },
           "splits": {
             "all": {
-              "played": 12,
+              "played": 13,
               "won": 3,
               "draw": 1,
-              "lost": 8,
+              "lost": 9,
               "points": 10,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 12,
+                    "total": 13,
                     "average": 1.0,
-                    "observations": 12
+                    "observations": 13
                   },
                   "against": {
-                    "total": 25,
-                    "average": 2.0833,
-                    "observations": 12
+                    "total": 27,
+                    "average": 2.0769,
+                    "observations": 13
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 143,
-                    "average": 11.9167,
-                    "observations": 12
+                    "total": 163,
+                    "average": 12.5385,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 172,
-                    "average": 14.3333,
-                    "observations": 12
+                    "total": 180,
+                    "average": 13.8462,
+                    "observations": 13
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 53,
-                    "average": 4.4167,
-                    "observations": 12
+                    "total": 61,
+                    "average": 4.6923,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 68,
-                    "average": 5.6667,
-                    "observations": 12
+                    "total": 72,
+                    "average": 5.5385,
+                    "observations": 13
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 53,
-                    "average": 4.4167,
-                    "observations": 12
+                    "total": 63,
+                    "average": 4.8462,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 54,
-                    "average": 4.5,
-                    "observations": 12
+                    "total": 56,
+                    "average": 4.3077,
+                    "observations": 13
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 24,
-                    "average": 2.0,
-                    "observations": 12
+                    "total": 27,
+                    "average": 2.0769,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 8,
-                    "average": 0.6667,
-                    "observations": 12
+                    "total": 9,
+                    "average": 0.6923,
+                    "observations": 13
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 166,
-                    "average": 13.8333,
-                    "observations": 12
+                    "total": 179,
+                    "average": 13.7692,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 118,
-                    "average": 9.8333,
-                    "observations": 12
+                    "total": 128,
+                    "average": 9.8462,
+                    "observations": 13
                   }
                 }
               }
             },
             "home": {
-              "played": 5,
+              "played": 6,
               "won": 1,
               "draw": 0,
-              "lost": 4,
+              "lost": 5,
               "points": 3,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 5,
+                    "total": 6,
                     "average": 1.0,
-                    "observations": 5
+                    "observations": 6
                   },
                   "against": {
-                    "total": 12,
-                    "average": 2.4,
-                    "observations": 5
+                    "total": 14,
+                    "average": 2.3333,
+                    "observations": 6
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 67,
-                    "average": 13.4,
-                    "observations": 5
+                    "total": 87,
+                    "average": 14.5,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 64,
-                    "average": 12.8,
-                    "observations": 5
+                    "total": 72,
+                    "average": 12.0,
+                    "observations": 6
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 22,
-                    "average": 4.4,
-                    "observations": 5
+                    "total": 30,
+                    "average": 5.0,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 29,
-                    "average": 5.8,
-                    "observations": 5
+                    "total": 33,
+                    "average": 5.5,
+                    "observations": 6
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 27,
-                    "average": 5.4,
-                    "observations": 5
+                    "total": 37,
+                    "average": 6.1667,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 16,
-                    "average": 3.2,
-                    "observations": 5
+                    "total": 18,
+                    "average": 3.0,
+                    "observations": 6
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 10,
-                    "average": 2.0,
-                    "observations": 5
+                    "total": 13,
+                    "average": 2.1667,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 4,
-                    "average": 0.8,
-                    "observations": 5
+                    "total": 5,
+                    "average": 0.8333,
+                    "observations": 6
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 69,
-                    "average": 13.8,
-                    "observations": 5
+                    "total": 82,
+                    "average": 13.6667,
+                    "observations": 6
                   },
                   "against": {
-                    "total": 50,
+                    "total": 60,
                     "average": 10.0,
-                    "observations": 5
+                    "observations": 6
                   }
                 }
               }
@@ -43974,9 +43984,19 @@
         },
         {
           "team": "Milan",
-          "last_stats_date": "2026-11-22",
+          "last_stats_date": "2026-11-30",
           "matches": {
             "played": [
+              {
+                "date": "2026-11-30",
+                "home": "Cagliari",
+                "away": "Milan",
+                "home_score": 0,
+                "away_score": 1,
+                "status": "FINISHED",
+                "fixture_id": "558510",
+                "kickoff_utc": "2026-11-30T19:45:00+00:00"
+              },
               {
                 "date": "2026-11-22",
                 "home": "Milan",
@@ -44099,14 +44119,6 @@
               }
             ],
             "scheduled": [
-              {
-                "date": "2026-11-30",
-                "home": "Cagliari",
-                "away": "Milan",
-                "fixture_id": "558510",
-                "status": "TIMED",
-                "kickoff_utc": "2026-11-30T19:45:00+00:00"
-              },
               {
                 "date": "2026-12-06",
                 "home": "Milan",
@@ -44311,82 +44323,82 @@
           },
           "splits": {
             "all": {
-              "played": 12,
-              "won": 8,
+              "played": 13,
+              "won": 9,
               "draw": 3,
               "lost": 1,
-              "points": 27,
+              "points": 30,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 28,
-                    "average": 2.3333,
-                    "observations": 12
+                    "total": 29,
+                    "average": 2.2308,
+                    "observations": 13
                   },
                   "against": {
                     "total": 14,
-                    "average": 1.1667,
-                    "observations": 12
+                    "average": 1.0769,
+                    "observations": 13
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 138,
-                    "average": 11.5,
-                    "observations": 12
+                    "total": 152,
+                    "average": 11.6923,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 139,
-                    "average": 11.5833,
-                    "observations": 12
+                    "total": 152,
+                    "average": 11.6923,
+                    "observations": 13
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 57,
-                    "average": 4.75,
-                    "observations": 12
+                    "total": 61,
+                    "average": 4.6923,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 51,
-                    "average": 4.25,
-                    "observations": 12
+                    "total": 54,
+                    "average": 4.1538,
+                    "observations": 13
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 32,
-                    "average": 2.6667,
-                    "observations": 12
+                    "total": 39,
+                    "average": 3.0,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 53,
-                    "average": 4.4167,
-                    "observations": 12
+                    "total": 55,
+                    "average": 4.2308,
+                    "observations": 13
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 22,
-                    "average": 1.8333,
-                    "observations": 12
+                    "total": 23,
+                    "average": 1.7692,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 21,
-                    "average": 1.75,
-                    "observations": 12
+                    "total": 23,
+                    "average": 1.7692,
+                    "observations": 13
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 115,
-                    "average": 9.5833,
-                    "observations": 12
+                    "total": 126,
+                    "average": 9.6923,
+                    "observations": 13
                   },
                   "against": {
-                    "total": 156,
-                    "average": 13.0,
-                    "observations": 12
+                    "total": 165,
+                    "average": 12.6923,
+                    "observations": 13
                   }
                 }
               }
@@ -44473,82 +44485,82 @@
               }
             },
             "away": {
-              "played": 6,
-              "won": 3,
+              "played": 7,
+              "won": 4,
               "draw": 3,
               "lost": 0,
-              "points": 12,
+              "points": 15,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 10,
-                    "average": 1.6667,
-                    "observations": 6
+                    "total": 11,
+                    "average": 1.5714,
+                    "observations": 7
                   },
                   "against": {
                     "total": 6,
-                    "average": 1.0,
-                    "observations": 6
+                    "average": 0.8571,
+                    "observations": 7
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 74,
-                    "average": 12.3333,
-                    "observations": 6
+                    "total": 88,
+                    "average": 12.5714,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 69,
-                    "average": 11.5,
-                    "observations": 6
+                    "total": 82,
+                    "average": 11.7143,
+                    "observations": 7
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 27,
-                    "average": 4.5,
-                    "observations": 6
+                    "total": 31,
+                    "average": 4.4286,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 26,
-                    "average": 4.3333,
-                    "observations": 6
+                    "total": 29,
+                    "average": 4.1429,
+                    "observations": 7
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 19,
-                    "average": 3.1667,
-                    "observations": 6
+                    "total": 26,
+                    "average": 3.7143,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 22,
-                    "average": 3.6667,
-                    "observations": 6
+                    "total": 24,
+                    "average": 3.4286,
+                    "observations": 7
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 17,
-                    "average": 2.8333,
-                    "observations": 6
+                    "total": 18,
+                    "average": 2.5714,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 8,
-                    "average": 1.3333,
-                    "observations": 6
+                    "total": 10,
+                    "average": 1.4286,
+                    "observations": 7
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 71,
-                    "average": 11.8333,
-                    "observations": 6
+                    "total": 82,
+                    "average": 11.7143,
+                    "observations": 7
                   },
                   "against": {
-                    "total": 73,
-                    "average": 12.1667,
-                    "observations": 6
+                    "total": 82,
+                    "average": 11.7143,
+                    "observations": 7
                   }
                 }
               }
@@ -49236,11 +49248,11 @@
           }
         }
       ],
-      "statistics_through": "2026-11-29",
-      "statistics_matches": 128,
+      "statistics_through": "2026-11-30",
+      "statistics_matches": 130,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-11-29T22:50:31.925297+00:00",
+        "updated_at": "2026-12-01T11:31:47.034773+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/SA/standings",
         "tables": {
@@ -49282,8 +49294,20 @@
               "goal_difference": 19
             },
             {
-              "team": "Como",
+              "team": "Milan",
               "position": 4,
+              "played": 13,
+              "won": 9,
+              "draw": 3,
+              "lost": 1,
+              "points": 30,
+              "goals_for": 29,
+              "goals_against": 14,
+              "goal_difference": 15
+            },
+            {
+              "team": "Como",
+              "position": 5,
               "played": 13,
               "won": 9,
               "draw": 2,
@@ -49292,18 +49316,6 @@
               "goals_for": 23,
               "goals_against": 10,
               "goal_difference": 13
-            },
-            {
-              "team": "Milan",
-              "position": 5,
-              "played": 12,
-              "won": 8,
-              "draw": 3,
-              "lost": 1,
-              "points": 27,
-              "goals_for": 28,
-              "goals_against": 14,
-              "goal_difference": 14
             },
             {
               "team": "Frosinone",
@@ -49354,8 +49366,20 @@
               "goal_difference": 2
             },
             {
-              "team": "Genoa",
+              "team": "Atalanta",
               "position": 10,
+              "played": 13,
+              "won": 5,
+              "draw": 3,
+              "lost": 5,
+              "points": 18,
+              "goals_for": 23,
+              "goals_against": 25,
+              "goal_difference": -2
+            },
+            {
+              "team": "Genoa",
+              "position": 11,
               "played": 13,
               "won": 5,
               "draw": 1,
@@ -49367,27 +49391,15 @@
             },
             {
               "team": "Cagliari",
-              "position": 11,
-              "played": 12,
+              "position": 12,
+              "played": 13,
               "won": 5,
               "draw": 1,
-              "lost": 6,
+              "lost": 7,
               "points": 16,
               "goals_for": 10,
-              "goals_against": 17,
-              "goal_difference": -7
-            },
-            {
-              "team": "Atalanta",
-              "position": 12,
-              "played": 12,
-              "won": 4,
-              "draw": 3,
-              "lost": 5,
-              "points": 15,
-              "goals_for": 21,
-              "goals_against": 24,
-              "goal_difference": -3
+              "goals_against": 18,
+              "goal_difference": -8
             },
             {
               "team": "Torino",
@@ -49416,14 +49428,14 @@
             {
               "team": "Lecce",
               "position": 15,
-              "played": 12,
+              "played": 13,
               "won": 3,
               "draw": 1,
-              "lost": 8,
+              "lost": 9,
               "points": 10,
-              "goals_for": 12,
-              "goals_against": 25,
-              "goal_difference": -13
+              "goals_for": 13,
+              "goals_against": 27,
+              "goal_difference": -14
             },
             {
               "team": "Fiorentina",
@@ -49634,14 +49646,14 @@
             {
               "team": "Cagliari",
               "position": 13,
-              "played": 5,
+              "played": 6,
               "won": 2,
               "draw": 1,
-              "lost": 2,
+              "lost": 3,
               "points": 7,
               "goals_for": 3,
-              "goals_against": 4,
-              "goal_difference": -1
+              "goals_against": 5,
+              "goal_difference": -2
             },
             {
               "team": "Torino",
@@ -49718,14 +49730,14 @@
             {
               "team": "Lecce",
               "position": 20,
-              "played": 5,
+              "played": 6,
               "won": 1,
               "draw": 0,
-              "lost": 4,
+              "lost": 5,
               "points": 3,
-              "goals_for": 5,
-              "goals_against": 12,
-              "goal_difference": -7
+              "goals_for": 6,
+              "goals_against": 14,
+              "goal_difference": -8
             }
           ],
           "away": [
@@ -49742,8 +49754,20 @@
               "goal_difference": 12
             },
             {
-              "team": "Roma",
+              "team": "Milan",
               "position": 2,
+              "played": 7,
+              "won": 4,
+              "draw": 3,
+              "lost": 0,
+              "points": 15,
+              "goals_for": 11,
+              "goals_against": 6,
+              "goal_difference": 5
+            },
+            {
+              "team": "Roma",
+              "position": 3,
               "played": 6,
               "won": 4,
               "draw": 2,
@@ -49755,7 +49779,7 @@
             },
             {
               "team": "Como",
-              "position": 3,
+              "position": 4,
               "played": 7,
               "won": 4,
               "draw": 1,
@@ -49767,24 +49791,12 @@
             },
             {
               "team": "Bologna",
-              "position": 4,
+              "position": 5,
               "played": 7,
               "won": 4,
               "draw": 1,
               "lost": 2,
               "points": 13,
-              "goals_for": 10,
-              "goals_against": 6,
-              "goal_difference": 4
-            },
-            {
-              "team": "Milan",
-              "position": 5,
-              "played": 6,
-              "won": 3,
-              "draw": 3,
-              "lost": 0,
-              "points": 12,
               "goals_for": 10,
               "goals_against": 6,
               "goal_difference": 4
@@ -49850,8 +49862,20 @@
               "goal_difference": 0
             },
             {
-              "team": "Lecce",
+              "team": "Atalanta",
               "position": 11,
+              "played": 6,
+              "won": 2,
+              "draw": 1,
+              "lost": 3,
+              "points": 7,
+              "goals_for": 8,
+              "goals_against": 10,
+              "goal_difference": -2
+            },
+            {
+              "team": "Lecce",
+              "position": 12,
               "played": 7,
               "won": 2,
               "draw": 1,
@@ -49863,7 +49887,7 @@
             },
             {
               "team": "Genoa",
-              "position": 12,
+              "position": 13,
               "played": 6,
               "won": 2,
               "draw": 0,
@@ -49875,7 +49899,7 @@
             },
             {
               "team": "Fiorentina",
-              "position": 13,
+              "position": 14,
               "played": 7,
               "won": 2,
               "draw": 0,
@@ -49887,7 +49911,7 @@
             },
             {
               "team": "Udinese",
-              "position": 14,
+              "position": 15,
               "played": 6,
               "won": 1,
               "draw": 2,
@@ -49899,7 +49923,7 @@
             },
             {
               "team": "Frosinone",
-              "position": 15,
+              "position": 16,
               "played": 6,
               "won": 1,
               "draw": 2,
@@ -49908,18 +49932,6 @@
               "goals_for": 9,
               "goals_against": 14,
               "goal_difference": -5
-            },
-            {
-              "team": "Atalanta",
-              "position": 16,
-              "played": 5,
-              "won": 1,
-              "draw": 1,
-              "lost": 3,
-              "points": 4,
-              "goals_for": 6,
-              "goals_against": 9,
-              "goal_difference": -3
             },
             {
               "team": "Parma",
@@ -50012,6 +50024,18 @@
             "position": 3
           },
           {
+            "team": "Milan",
+            "played": 13,
+            "won": 9,
+            "draw": 3,
+            "lost": 1,
+            "points": 30,
+            "goals_for": 29,
+            "goals_against": 14,
+            "goal_difference": 15,
+            "position": 4
+          },
+          {
             "team": "Como",
             "played": 13,
             "won": 9,
@@ -50021,18 +50045,6 @@
             "goals_for": 23,
             "goals_against": 10,
             "goal_difference": 13,
-            "position": 4
-          },
-          {
-            "team": "Milan",
-            "played": 12,
-            "won": 8,
-            "draw": 3,
-            "lost": 1,
-            "points": 27,
-            "goals_for": 28,
-            "goals_against": 14,
-            "goal_difference": 14,
             "position": 5
           },
           {
@@ -50084,6 +50096,18 @@
             "position": 9
           },
           {
+            "team": "Atalanta",
+            "played": 13,
+            "won": 5,
+            "draw": 3,
+            "lost": 5,
+            "points": 18,
+            "goals_for": 23,
+            "goals_against": 25,
+            "goal_difference": -2,
+            "position": 10
+          },
+          {
             "team": "Genoa",
             "played": 13,
             "won": 5,
@@ -50093,30 +50117,18 @@
             "goals_for": 13,
             "goals_against": 20,
             "goal_difference": -7,
-            "position": 10
-          },
-          {
-            "team": "Cagliari",
-            "played": 12,
-            "won": 5,
-            "draw": 1,
-            "lost": 6,
-            "points": 16,
-            "goals_for": 10,
-            "goals_against": 17,
-            "goal_difference": -7,
             "position": 11
           },
           {
-            "team": "Atalanta",
-            "played": 12,
-            "won": 4,
-            "draw": 3,
-            "lost": 5,
-            "points": 15,
-            "goals_for": 21,
-            "goals_against": 24,
-            "goal_difference": -3,
+            "team": "Cagliari",
+            "played": 13,
+            "won": 5,
+            "draw": 1,
+            "lost": 7,
+            "points": 16,
+            "goals_for": 10,
+            "goals_against": 18,
+            "goal_difference": -8,
             "position": 12
           },
           {
@@ -50145,14 +50157,14 @@
           },
           {
             "team": "Lecce",
-            "played": 12,
+            "played": 13,
             "won": 3,
             "draw": 1,
-            "lost": 8,
+            "lost": 9,
             "points": 10,
-            "goals_for": 12,
-            "goals_against": 25,
-            "goal_difference": -13,
+            "goals_for": 13,
+            "goals_against": 27,
+            "goal_difference": -14,
             "position": 15
           },
           {
@@ -50363,14 +50375,14 @@
           },
           {
             "team": "Cagliari",
-            "played": 5,
+            "played": 6,
             "won": 2,
             "draw": 1,
-            "lost": 2,
+            "lost": 3,
             "points": 7,
             "goals_for": 3,
-            "goals_against": 4,
-            "goal_difference": -1,
+            "goals_against": 5,
+            "goal_difference": -2,
             "position": 13
           },
           {
@@ -50447,14 +50459,14 @@
           },
           {
             "team": "Lecce",
-            "played": 5,
+            "played": 6,
             "won": 1,
             "draw": 0,
-            "lost": 4,
+            "lost": 5,
             "points": 3,
-            "goals_for": 5,
-            "goals_against": 12,
-            "goal_difference": -7,
+            "goals_for": 6,
+            "goals_against": 14,
+            "goal_difference": -8,
             "position": 20
           }
         ],
@@ -50472,6 +50484,18 @@
             "position": 1
           },
           {
+            "team": "Milan",
+            "played": 7,
+            "won": 4,
+            "draw": 3,
+            "lost": 0,
+            "points": 15,
+            "goals_for": 11,
+            "goals_against": 6,
+            "goal_difference": 5,
+            "position": 2
+          },
+          {
             "team": "Roma",
             "played": 6,
             "won": 4,
@@ -50481,7 +50505,7 @@
             "goals_for": 19,
             "goals_against": 6,
             "goal_difference": 13,
-            "position": 2
+            "position": 3
           },
           {
             "team": "Como",
@@ -50493,7 +50517,7 @@
             "goals_for": 13,
             "goals_against": 9,
             "goal_difference": 4,
-            "position": 3
+            "position": 4
           },
           {
             "team": "Bologna",
@@ -50502,18 +50526,6 @@
             "draw": 1,
             "lost": 2,
             "points": 13,
-            "goals_for": 10,
-            "goals_against": 6,
-            "goal_difference": 4,
-            "position": 4
-          },
-          {
-            "team": "Milan",
-            "played": 6,
-            "won": 3,
-            "draw": 3,
-            "lost": 0,
-            "points": 12,
             "goals_for": 10,
             "goals_against": 6,
             "goal_difference": 4,
@@ -50580,6 +50592,18 @@
             "position": 10
           },
           {
+            "team": "Atalanta",
+            "played": 6,
+            "won": 2,
+            "draw": 1,
+            "lost": 3,
+            "points": 7,
+            "goals_for": 8,
+            "goals_against": 10,
+            "goal_difference": -2,
+            "position": 11
+          },
+          {
             "team": "Lecce",
             "played": 7,
             "won": 2,
@@ -50589,7 +50613,7 @@
             "goals_for": 7,
             "goals_against": 13,
             "goal_difference": -6,
-            "position": 11
+            "position": 12
           },
           {
             "team": "Genoa",
@@ -50601,7 +50625,7 @@
             "goals_for": 5,
             "goals_against": 10,
             "goal_difference": -5,
-            "position": 12
+            "position": 13
           },
           {
             "team": "Fiorentina",
@@ -50613,7 +50637,7 @@
             "goals_for": 10,
             "goals_against": 16,
             "goal_difference": -6,
-            "position": 13
+            "position": 14
           },
           {
             "team": "Udinese",
@@ -50625,7 +50649,7 @@
             "goals_for": 9,
             "goals_against": 12,
             "goal_difference": -3,
-            "position": 14
+            "position": 15
           },
           {
             "team": "Frosinone",
@@ -50637,18 +50661,6 @@
             "goals_for": 9,
             "goals_against": 14,
             "goal_difference": -5,
-            "position": 15
-          },
-          {
-            "team": "Atalanta",
-            "played": 5,
-            "won": 1,
-            "draw": 1,
-            "lost": 3,
-            "points": 4,
-            "goals_for": 6,
-            "goals_against": 9,
-            "goal_difference": -3,
             "position": 16
           },
           {
@@ -60627,7 +60639,7 @@
       "statistics_matches": 108,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-11-29T22:50:33.264033+00:00",
+        "updated_at": "2026-12-01T11:31:47.775129+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/FL1/standings",
         "tables": {
@@ -73796,7 +73808,7 @@
       "statistics_matches": 90,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-11-29T22:50:34.726550+00:00",
+        "updated_at": "2026-12-01T11:31:48.574161+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/CL/standings",
         "tables": {
