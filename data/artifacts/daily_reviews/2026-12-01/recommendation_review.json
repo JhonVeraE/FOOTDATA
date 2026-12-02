@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-01",
+  "reviewed_at": "2026-12-02T11:31:38.543829+00:00",
+  "frozen_shortlist_sha256": "abd8f6503d93410215204589abe0f58a670f8b9e1082c67fd52bf3a2b52bb4f8",
+  "matches": [
+    {
+      "fixture_id": "560668",
+      "home": "Coventry",
+      "away": "Ipswich",
+      "metrics": {
+        "goals": [
+          2,
+          0
+        ],
+        "shots": [
+          21,
+          13
+        ],
+        "sot": [
+          8,
+          2
+        ],
+        "fouls": [
+          8,
+          13
+        ],
+        "corners": [
+          4,
+          7
+        ],
+        "cards": [
+          0,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "560668",
+      "selection_id": "corners:home:under:7.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Córners",
+      "label": "Coventry: menos de 7,5 córners",
+      "probability": 0.7626590728653417,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 7,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "fouls:total:under:26.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Faltas",
+      "label": "Menos de 26,5 faltas totales",
+      "probability": 0.6883440922764035,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 8,
+      "actual_away": 13,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "shots:away:over:10.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Remates",
+      "label": "Ipswich: más de 10,5 remates",
+      "probability": 0.6191728307075939,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 21,
+      "actual_away": 13,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "560668",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Coventry – Ipswich",
+      "market": "Doble oportunidad",
+      "label": "Coventry o empate",
+      "probability": 0.7055517403089432,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Hándicap de goles",
+      "label": "Ipswich +1,5",
+      "probability": 0.7322029131477783,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.8475246553614929,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "result_goals:total:1X:1.5:over",
+      "match": "Coventry – Ipswich",
+      "market": "Resultado y goles",
+      "label": "Coventry o empate y más de 1,5 goles",
+      "probability": 0.6028881854902007,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "shots:away:over:10.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Remates",
+      "label": "Ipswich: más de 10,5 remates",
+      "probability": 0.6191728307075939,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 21,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "sot:away:over:2.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Tiros al arco",
+      "label": "Ipswich: más de 2,5 tiros al arco",
+      "probability": 0.6875222778964456,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 8,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "fouls:total:under:26.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Faltas",
+      "label": "Menos de 26,5 faltas totales",
+      "probability": 0.6883440922764035,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 8,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "corners:away:over:2.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Córners",
+      "label": "Ipswich: más de 2,5 córners",
+      "probability": 0.6852007600292306,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "560668",
+      "selection_id": "corners:home:under:7.5:",
+      "match": "Coventry – Ipswich",
+      "market": "Córners",
+      "label": "Coventry: menos de 7,5 córners",
+      "probability": 0.7626590728653417,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 7
+    }
+  ],
+  "tier_summary": {
+    "selections": 3,
+    "settled": 3,
+    "won": 3,
+    "lost": 0,
+    "unverified": 0,
+    "hit_rate": 1.0
+  },
+  "unique_summary": {
+    "selections": 9,
+    "settled": 9,
+    "won": 7,
+    "lost": 2,
+    "unverified": 0,
+    "hit_rate": 0.7777777777777778
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 1,
+      "settled": 1,
+      "won": 1,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Normal": {
+      "selections": 1,
+      "settled": 1,
+      "won": 1,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Arriesgada": {
+      "selections": 1,
+      "settled": 1,
+      "won": 1,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    }
+  },
+  "parlays": [
+    {
+      "size": 3,
+      "status": "unavailable",
+      "probability_before_match": null,
+      "legs": []
+    },
+    {
+      "size": 4,
+      "status": "unavailable",
+      "probability_before_match": null,
+      "legs": []
+    }
+  ],
+  "analysis": [
+    "Fijas principales: 3/3. Mercados únicos: 7/9. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 1/1 acertadas.",
+    "Normal: 1/1 acertadas.",
+    "Arriesgada: 1/1 acertadas.",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos."
+  ]
+}

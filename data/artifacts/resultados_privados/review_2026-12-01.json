@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-01",
+  "reviewed_at": "2026-12-02T11:31:38.381046+00:00",
+  "summary": {
+    "matches": 1,
+    "hits_1x2": 1,
+    "hits_exact": 0,
+    "hits_btts": 0,
+    "mean_absolute_errors": {
+      "goals": 1.3269672069592966,
+      "shots": 6.7744338354409095,
+      "sot": 0.8289543615462769,
+      "fouls": 1.572733831506298,
+      "corners": 1.2102712801186382,
+      "cards": 2.0577067597869227
+    }
+  },
+  "matches": [
+    {
+      "fixture_id": "560668",
+      "date": "2026-12-01",
+      "league": "Premier League",
+      "home": "Coventry",
+      "away": "Ipswich",
+      "generated_at": "2026-11-29T22:51:38.287082+00:00",
+      "kickoff_utc": "2026-12-01T20:00Z",
+      "forecast_original_date": "2026-12-01",
+      "forecast_original_kickoff_utc": "2026-12-01T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.4744838730423106,
+        0.23106786726663256,
+        0.2944482596910568
+      ],
+      "actual_goals": [
+        2,
+        0
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "1-1",
+      "actual_score": "2-0",
+      "hit_exact": false,
+      "btts_probability": 0.6506130224451866,
+      "hit_btts": false,
+      "brier": 0.4162593366108524,
+      "log_loss": 0.7455276487756766,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.8834379905733882,
+            1.4435292163859084
+          ],
+          "actual": [
+            2,
+            0
+          ],
+          "predicted_total": 3.3269672069592966,
+          "actual_total": 2,
+          "absolute_error_total": 1.3269672069592966,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.408459535838688,
+            11.817106628720401
+          ],
+          "actual": [
+            21,
+            13
+          ],
+          "predicted_total": 27.22556616455909,
+          "actual_total": 34,
+          "absolute_error_total": 6.7744338354409095,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.594353128796759,
+            3.576692509656965
+          ],
+          "actual": [
+            8,
+            2
+          ],
+          "predicted_total": 9.171045638453723,
+          "actual_total": 10,
+          "absolute_error_total": 0.8289543615462769,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.318854565877555,
+            12.253879265628742
+          ],
+          "actual": [
+            8,
+            13
+          ],
+          "predicted_total": 22.572733831506298,
+          "actual_total": 21,
+          "absolute_error_total": 1.572733831506298,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.828884212990074,
+            3.960844506891288
+          ],
+          "actual": [
+            4,
+            7
+          ],
+          "predicted_total": 9.789728719881362,
+          "actual_total": 11,
+          "absolute_error_total": 1.2102712801186382,
+          "interval_90": [
+            5,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.7378811865082158,
+            2.3198255732787074
+          ],
+          "actual": [
+            0,
+            2
+          ],
+          "predicted_total": 4.057706759786923,
+          "actual_total": 2,
+          "absolute_error_total": 2.0577067597869227,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city"
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "original_predictions_sha256": "083f8040086f9a49c0d219c1fd34be1e210145c271bc33acf10b32606838cf94"
+}

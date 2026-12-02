@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 596,
-  "rows": 1192,
+  "matches": 597,
+  "rows": 1194,
   "columns": [
     "match_id",
     "date",
@@ -9261,6 +9261,25 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875095",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879221",
+      "fixture_id": "560668",
+      "espn_event_id": "401879221",
+      "date": "2026-12-01",
+      "league": "Premier League",
+      "round": 13,
+      "home": "Coventry",
+      "away": "Ipswich",
+      "yellow_home": 0,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -9332,8 +9351,8 @@
     },
     {
       "league": "Premier League",
-      "matches": 120,
-      "rows": 240,
+      "matches": 121,
+      "rows": 242,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -9346,7 +9365,8 @@
         "9": 10,
         "10": 10,
         "11": 10,
-        "12": 10
+        "12": 10,
+        "13": 1
       }
     },
     {
@@ -9371,7 +9391,7 @@
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-11-30",
+  "date_max": "2026-12-01",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-01",
+  "ingested_at": "2026-12-02T11:31:14.797666+00:00",
+  "provider": "ESPN final boxscores (automatic daily update); scores cross-checked with football-data.org when reachable",
+  "matches": [
+    {
+      "espn_event_id": "401879221",
+      "kickoff_utc": "2026-12-01T20:00Z",
+      "home": "Coventry",
+      "away": "Ipswich",
+      "metrics": {
+        "goals": [
+          2,
+          0
+        ],
+        "shots": [
+          21,
+          13
+        ],
+        "sot": [
+          8,
+          2
+        ],
+        "fouls": [
+          8,
+          13
+        ],
+        "corners": [
+          4,
+          7
+        ],
+        "cards": [
+          0,
+          2
+        ]
+      },
+      "yellow": [
+        0,
+        2
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city",
+      "match_id": "Premier League_2026/27_espn_401879221",
+      "fixture_id": "560668",
+      "date": "2026-12-01",
+      "league": "Premier League",
+      "round": 13,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "560668",
+        "date": "2026-12-01",
+        "home": "Coventry",
+        "away": "Ipswich",
+        "goals": [
+          2,
+          0
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/560668"
+      }
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "added_rows_this_run": 2,
+  "scope": [
+    "La Liga",
+    "Premier League",
+    "Bundesliga",
+    "Serie A",
+    "Ligue 1",
+    "UEFA Champions League"
+  ],
+  "automation": "daily_update"
+}
