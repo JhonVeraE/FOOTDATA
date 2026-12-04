@@ -1,0 +1,183 @@
+{
+  "run_at": "2026-12-04T11:30:22.806049+00:00",
+  "dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "mode": "online",
+  "football_data_key": true,
+  "apply": true,
+  "frozen": {
+    "2026-12-01": "already_frozen",
+    "2026-12-02": "already_frozen",
+    "2026-12-03": "already_frozen",
+    "2026-12-04": "frozen_from:20261204T045839713733Z.json"
+  },
+  "healthy": true,
+  "events": 16,
+  "finals": 12,
+  "added_matches": [],
+  "added_rows": 0,
+  "already_present": [
+    {
+      "match_id": "Premier League_2026/27_espn_401879221",
+      "fixture_id": "560668"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882698",
+      "fixture_id": "564855"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882700",
+      "fixture_id": "564857"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401878750",
+      "fixture_id": "560667"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401878751",
+      "fixture_id": "560666"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879217",
+      "fixture_id": "560670"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879218",
+      "fixture_id": "560669"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879219",
+      "fixture_id": "560663"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879220",
+      "fixture_id": "560664"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879222",
+      "fixture_id": "560665"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879223",
+      "fixture_id": "560671"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401878749",
+      "fixture_id": "560662"
+    }
+  ],
+  "source_differences": [],
+  "pending": [
+    {
+      "espn_event_id": "401884718",
+      "date": "2026-12-04",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-04T19:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884718/sc-paderborn-07-bayern-munich",
+      "home": "Bayern Munich",
+      "away": "Paderborn",
+      "fixture_id": "565882",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401882786",
+      "date": "2026-12-04",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-04T20:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves",
+      "home": "Alaves",
+      "away": "Espanol",
+      "fixture_id": "564770",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401876378",
+      "date": "2026-12-04",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-04T19:45Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse",
+      "home": "Toulouse",
+      "away": "Paris SG",
+      "fixture_id": "559609",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401874984",
+      "date": "2026-12-04",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-04T19:45Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874984/as-roma-bologna",
+      "home": "Bologna",
+      "away": "Roma",
+      "fixture_id": "558502",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    }
+  ],
+  "source_errors": [],
+  "espn_only": [],
+  "calendar_changed": false,
+  "calendar_issues": [],
+  "reviews": {
+    "2026-12-01": {
+      "ingestion": "sin cambios"
+    },
+    "2026-12-02": {
+      "ingestion": "sin cambios"
+    },
+    "2026-12-03": {
+      "ingestion": "sin cambios"
+    },
+    "2026-12-04": {
+      "ingestion": "sin finales todavía"
+    }
+  },
+  "prospective": {
+    "scored_matches": 342,
+    "accuracy": 0.5760233918128655,
+    "log_loss": 0.9470114946586082
+  },
+  "standings_refresh": [
+    {
+      "competition": "La Liga",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Premier League",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Bundesliga",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "Serie A",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Ligue 1",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "UEFA Champions League",
+      "status": "refreshed",
+      "teams": 36
+    }
+  ]
+}
