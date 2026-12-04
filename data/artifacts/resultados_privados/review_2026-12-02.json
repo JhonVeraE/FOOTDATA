@@ -1,0 +1,1564 @@
+{
+  "date": "2026-12-02",
+  "reviewed_at": "2026-12-04T04:57:40.277098+00:00",
+  "summary": {
+    "matches": 10,
+    "hits_1x2": 7,
+    "hits_exact": 4,
+    "hits_btts": 6,
+    "mean_absolute_errors": {
+      "goals": 0.7040991600488566,
+      "shots": 4.187585135183123,
+      "sot": 2.32494181376413,
+      "fouls": 4.5523808074912875,
+      "corners": 2.6221600085740633,
+      "cards": 1.422328544227919
+    }
+  },
+  "matches": [
+    {
+      "fixture_id": "564855",
+      "date": "2026-12-02",
+      "league": "La Liga",
+      "home": "Sociedad",
+      "away": "Real Madrid",
+      "generated_at": "2026-11-29T22:51:09.283846+00:00",
+      "kickoff_utc": "2026-12-02T18:00Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T18:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.21970892243969356,
+        0.21625530057859424,
+        0.5640357769817123
+      ],
+      "actual_goals": [
+        0,
+        4
+      ],
+      "actual_outcome": 2,
+      "predicted_outcome": 2,
+      "hit_1x2": true,
+      "predicted_score": "1-2",
+      "actual_score": "0-4",
+      "hit_exact": false,
+      "btts_probability": 0.6245850219953206,
+      "hit_btts": false,
+      "brier": 0.2851031693798887,
+      "log_loss": 0.5726375951312144,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.2356527363320133,
+            2.092758234133582
+          ],
+          "actual": [
+            0,
+            4
+          ],
+          "predicted_total": 3.3284109704655958,
+          "actual_total": 4,
+          "absolute_error_total": 0.6715890295344042,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            10.929216734853922,
+            14.211714830293461
+          ],
+          "actual": [
+            8,
+            16
+          ],
+          "predicted_total": 25.140931565147383,
+          "actual_total": 24,
+          "absolute_error_total": 1.1409315651473833,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            3.7215667767693836,
+            5.465340345491203
+          ],
+          "actual": [
+            3,
+            9
+          ],
+          "predicted_total": 9.186907122260587,
+          "actual_total": 12,
+          "absolute_error_total": 2.813092877739413,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            15.473282033567427,
+            10.503644524666948
+          ],
+          "actual": [
+            10,
+            9
+          ],
+          "predicted_total": 25.976926558234375,
+          "actual_total": 19,
+          "absolute_error_total": 6.976926558234375,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            4.898897685086419,
+            5.108809635679523
+          ],
+          "actual": [
+            4,
+            12
+          ],
+          "predicted_total": 10.007707320765942,
+          "actual_total": 16,
+          "absolute_error_total": 5.992292679234058,
+          "interval_90": [
+            5,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            2.52743326119522,
+            2.3826265884644933
+          ],
+          "actual": [
+            3,
+            1
+          ],
+          "predicted_total": 4.910059849659714,
+          "actual_total": 4,
+          "absolute_error_total": 0.9100598496597136,
+          "interval_90": [
+            1,
+            10
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-sociedad"
+    },
+    {
+      "fixture_id": "564857",
+      "date": "2026-12-02",
+      "league": "La Liga",
+      "home": "Barcelona",
+      "away": "Ath Madrid",
+      "generated_at": "2026-11-29T22:51:09.576712+00:00",
+      "kickoff_utc": "2026-12-02T20:30Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T20:30:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.6022291012169695,
+        0.20635011578441584,
+        0.1914207829986146
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "2-1",
+      "actual_score": "2-1",
+      "hit_exact": true,
+      "btts_probability": 0.6129618686425906,
+      "hit_btts": true,
+      "brier": 0.23744397436670442,
+      "log_loss": 0.5071173392648982,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.198644099039144,
+            1.1600367704857055
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 3.358680869524849,
+          "actual_total": 3,
+          "absolute_error_total": 0.3586808695248491,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            16.99368148651834,
+            8.127120395042853
+          ],
+          "actual": [
+            13,
+            10
+          ],
+          "predicted_total": 25.120801881561192,
+          "actual_total": 23,
+          "absolute_error_total": 2.120801881561192,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.789331746040135,
+            3.175323745182256
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "predicted_total": 8.964655491222391,
+          "actual_total": 12,
+          "absolute_error_total": 3.0353445087776088,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.304879126031054,
+            11.283208080334404
+          ],
+          "actual": [
+            10,
+            11
+          ],
+          "predicted_total": 21.588087206365458,
+          "actual_total": 21,
+          "absolute_error_total": 0.5880872063654579,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            6.53447269127135,
+            4.003478299952066
+          ],
+          "actual": [
+            5,
+            7
+          ],
+          "predicted_total": 10.537950991223417,
+          "actual_total": 12,
+          "absolute_error_total": 1.4620490087765834,
+          "interval_90": [
+            5,
+            17
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.81073733007116,
+            2.4113784584857885
+          ],
+          "actual": [
+            3,
+            1
+          ],
+          "predicted_total": 4.222115788556948,
+          "actual_total": 4,
+          "absolute_error_total": 0.22211578855694825,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882700/atletico-madrid-barcelona"
+    },
+    {
+      "fixture_id": "560663",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "generated_at": "2026-11-29T22:51:38.581737+00:00",
+      "kickoff_utc": "2026-12-02T19:30Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.6356714780498532,
+        0.215838052227112,
+        0.14849046972303473
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "2-0",
+      "actual_score": "2-1",
+      "hit_exact": false,
+      "btts_probability": 0.489425032588164,
+      "hit_btts": false,
+      "brier": 0.20137075629413959,
+      "log_loss": 0.4530733930435698,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.9833017634488752,
+            0.8304696373347478
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 2.813771400783623,
+          "actual_total": 3,
+          "absolute_error_total": 0.1862285992163768,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            19.80086343300417,
+            9.02896454929501
+          ],
+          "actual": [
+            27,
+            10
+          ],
+          "predicted_total": 28.82982798229918,
+          "actual_total": 37,
+          "absolute_error_total": 8.170172017700821,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            6.138529748003438,
+            3.012647006338173
+          ],
+          "actual": [
+            7,
+            2
+          ],
+          "predicted_total": 9.151176754341611,
+          "actual_total": 9,
+          "absolute_error_total": 0.15117675434161093,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            12.94382379338641,
+            10.951183216180448
+          ],
+          "actual": [
+            6,
+            8
+          ],
+          "predicted_total": 23.89500700956686,
+          "actual_total": 14,
+          "absolute_error_total": 9.89500700956686,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            6.571214102078268,
+            3.6933588071401733
+          ],
+          "actual": [
+            10,
+            2
+          ],
+          "predicted_total": 10.26457290921844,
+          "actual_total": 12,
+          "absolute_error_total": 1.7354270907815597,
+          "interval_90": [
+            5,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.6749820600556493,
+            2.199514636977822
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "predicted_total": 3.874496697033471,
+          "actual_total": 2,
+          "absolute_error_total": 1.874496697033471,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool"
+    },
+    {
+      "fixture_id": "560664",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Hull",
+      "away": "Nott'm Forest",
+      "generated_at": "2026-11-29T22:51:38.869809+00:00",
+      "kickoff_utc": "2026-12-02T19:30Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.4103110937113015,
+        0.2792539115267396,
+        0.3104349947619588
+      ],
+      "actual_goals": [
+        1,
+        1
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 0,
+      "hit_1x2": false,
+      "predicted_score": "1-1",
+      "actual_score": "1-1",
+      "hit_exact": true,
+      "btts_probability": 0.5010943391021702,
+      "hit_btts": true,
+      "brier": 0.7842000036449267,
+      "log_loss": 1.2756338338731315,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.3355518818969783,
+            1.123321994576229
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "predicted_total": 2.4588738764732074,
+          "actual_total": 2,
+          "absolute_error_total": 0.45887387647320743,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            11.962872088036498,
+            14.097687686184901
+          ],
+          "actual": [
+            17,
+            12
+          ],
+          "predicted_total": 26.0605597742214,
+          "actual_total": 29,
+          "absolute_error_total": 2.9394402257786005,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            4.392334540666365,
+            4.636611088449626
+          ],
+          "actual": [
+            6,
+            4
+          ],
+          "predicted_total": 9.028945629115992,
+          "actual_total": 10,
+          "absolute_error_total": 0.9710543708840085,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.067330258513394,
+            11.170301795132445
+          ],
+          "actual": [
+            11,
+            13
+          ],
+          "predicted_total": 22.23763205364584,
+          "actual_total": 24,
+          "absolute_error_total": 1.7623679463541606,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.362817322832207,
+            4.463806598178538
+          ],
+          "actual": [
+            8,
+            2
+          ],
+          "predicted_total": 9.826623921010745,
+          "actual_total": 10,
+          "absolute_error_total": 0.17337607898925533,
+          "interval_90": [
+            5,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.8815618452969185,
+            2.148403202549972
+          ],
+          "actual": [
+            3,
+            1
+          ],
+          "predicted_total": 4.029965047846891,
+          "actual_total": 4,
+          "absolute_error_total": 0.02996504784689069,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city"
+    },
+    {
+      "fixture_id": "560665",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "generated_at": "2026-11-29T22:51:39.176972+00:00",
+      "kickoff_utc": "2026-12-02T19:30Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.5505682713542214,
+        0.22337561848355758,
+        0.22605611016222105
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "1-1",
+      "actual_score": "2-1",
+      "hit_exact": false,
+      "btts_probability": 0.6087736158213185,
+      "hit_btts": true,
+      "brier": 0.3029869105881189,
+      "log_loss": 0.5968043135166461,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.9985421514955937,
+            1.2069489474391255
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 3.2054910989347194,
+          "actual_total": 3,
+          "absolute_error_total": 0.2054910989347194,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.265337094817689,
+            10.064750756960873
+          ],
+          "actual": [
+            24,
+            9
+          ],
+          "predicted_total": 25.33008785177856,
+          "actual_total": 33,
+          "absolute_error_total": 7.669912148221439,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.438705479551489,
+            3.981436666339435
+          ],
+          "actual": [
+            10,
+            2
+          ],
+          "predicted_total": 9.420142145890924,
+          "actual_total": 12,
+          "absolute_error_total": 2.5798578541090755,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            9.33413004715718,
+            12.241552172621548
+          ],
+          "actual": [
+            4,
+            12
+          ],
+          "predicted_total": 21.575682219778727,
+          "actual_total": 16,
+          "absolute_error_total": 5.575682219778727,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            6.91644615899115,
+            3.7861740641991557
+          ],
+          "actual": [
+            12,
+            1
+          ],
+          "predicted_total": 10.702620223190305,
+          "actual_total": 13,
+          "absolute_error_total": 2.297379776809695,
+          "interval_90": [
+            5,
+            17
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.622512183206156,
+            2.4150460797585254
+          ],
+          "actual": [
+            1,
+            4
+          ],
+          "predicted_total": 4.037558262964682,
+          "actual_total": 5,
+          "absolute_error_total": 0.9624417370353182,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea"
+    },
+    {
+      "fixture_id": "560669",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Leeds",
+      "generated_at": "2026-11-29T22:51:39.493005+00:00",
+      "kickoff_utc": "2026-12-02T19:30Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T19:30:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.6196319277905056,
+        0.21268030309296357,
+        0.1676877691165309
+      ],
+      "actual_goals": [
+        2,
+        0
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "2-0",
+      "actual_score": "2-0",
+      "hit_exact": true,
+      "btts_probability": 0.5434349614286619,
+      "hit_btts": false,
+      "brier": 0.218031969591361,
+      "log_loss": 0.47862964208577696,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.0636556805073973,
+            0.9655799721962954
+          ],
+          "actual": [
+            2,
+            0
+          ],
+          "predicted_total": 3.0292356527036928,
+          "actual_total": 2,
+          "absolute_error_total": 1.0292356527036928,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            16.954921954723716,
+            8.212337825910689
+          ],
+          "actual": [
+            11,
+            9
+          ],
+          "predicted_total": 25.167259780634403,
+          "actual_total": 20,
+          "absolute_error_total": 5.167259780634403,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            6.598659246868954,
+            3.0660457330863657
+          ],
+          "actual": [
+            3,
+            1
+          ],
+          "predicted_total": 9.66470497995532,
+          "actual_total": 4,
+          "absolute_error_total": 5.664704979955321,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            9.667314135261178,
+            12.639377501353076
+          ],
+          "actual": [
+            9,
+            13
+          ],
+          "predicted_total": 22.306691636614254,
+          "actual_total": 22,
+          "absolute_error_total": 0.3066916366142536,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            6.848556801827916,
+            3.0133126696440358
+          ],
+          "actual": [
+            5,
+            5
+          ],
+          "predicted_total": 9.861869471471952,
+          "actual_total": 10,
+          "absolute_error_total": 0.1381305285280483,
+          "interval_90": [
+            5,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.4887932202521688,
+            2.2466224885832267
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "predicted_total": 3.7354157088353954,
+          "actual_total": 0,
+          "absolute_error_total": 3.7354157088353954,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": false
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city"
+    },
+    {
+      "fixture_id": "560666",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "generated_at": "2026-11-29T22:51:39.828764+00:00",
+      "kickoff_utc": "2026-12-02T20:15Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.4853786407587496,
+        0.26002535054182474,
+        0.2545960086994258
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "1-1",
+      "actual_score": "2-1",
+      "hit_exact": false,
+      "btts_probability": 0.5230949805796857,
+      "hit_btts": true,
+      "brier": 0.39726745395738905,
+      "log_loss": 0.722825990039046,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.5749703846134497,
+            1.0648271395757762
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 2.639797524189226,
+          "actual_total": 3,
+          "absolute_error_total": 0.360202475810774,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.643064833416844,
+            10.289360305625857
+          ],
+          "actual": [
+            14,
+            14
+          ],
+          "predicted_total": 25.9324251390427,
+          "actual_total": 28,
+          "absolute_error_total": 2.0675748609573006,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.009992339093904,
+            3.7306736681401444
+          ],
+          "actual": [
+            4,
+            3
+          ],
+          "predicted_total": 8.740666007234047,
+          "actual_total": 7,
+          "absolute_error_total": 1.7406660072340472,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.088374039119802,
+            12.426331667814944
+          ],
+          "actual": [
+            9,
+            9
+          ],
+          "predicted_total": 23.51470570693475,
+          "actual_total": 18,
+          "absolute_error_total": 5.514705706934748,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            6.593284061208144,
+            4.03597340196332
+          ],
+          "actual": [
+            9,
+            6
+          ],
+          "predicted_total": 10.629257463171463,
+          "actual_total": 15,
+          "absolute_error_total": 4.370742536828537,
+          "interval_90": [
+            5,
+            17
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.59850227577357,
+            2.483831967304249
+          ],
+          "actual": [
+            3,
+            4
+          ],
+          "predicted_total": 4.082334243077819,
+          "actual_total": 7,
+          "absolute_error_total": 2.9176657569221813,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa"
+    },
+    {
+      "fixture_id": "560667",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "generated_at": "2026-11-29T22:51:40.138990+00:00",
+      "kickoff_utc": "2026-12-02T20:15Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.24230069705791327,
+        0.26107193085916314,
+        0.49662737208292357
+      ],
+      "actual_goals": [
+        1,
+        1
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 2,
+      "hit_1x2": false,
+      "predicted_score": "1-1",
+      "actual_score": "1-1",
+      "hit_exact": true,
+      "btts_probability": 0.5081543954572306,
+      "hit_btts": true,
+      "brier": 0.8513630658609466,
+      "log_loss": 1.3429593124678207,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.013216315326363,
+            1.5714087293970613
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "predicted_total": 2.584625044723424,
+          "actual_total": 2,
+          "absolute_error_total": 0.584625044723424,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            9.797398428264405,
+            14.234688749163698
+          ],
+          "actual": [
+            13,
+            17
+          ],
+          "predicted_total": 24.032087177428103,
+          "actual_total": 30,
+          "absolute_error_total": 5.967912822571897,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            2.9964187180829516,
+            4.522100903574913
+          ],
+          "actual": [
+            4,
+            6
+          ],
+          "predicted_total": 7.518519621657864,
+          "actual_total": 10,
+          "absolute_error_total": 2.4814803783421358,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.054895949288182,
+            9.962551927964435
+          ],
+          "actual": [
+            8,
+            11
+          ],
+          "predicted_total": 21.017447877252618,
+          "actual_total": 19,
+          "absolute_error_total": 2.017447877252618,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            3.950642471830596,
+            5.5853514652861564
+          ],
+          "actual": [
+            3,
+            3
+          ],
+          "predicted_total": 9.535993937116753,
+          "actual_total": 6,
+          "absolute_error_total": 3.5359939371167535,
+          "interval_90": [
+            5,
+            15
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            2.041878749702581,
+            1.9303006687829343
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "predicted_total": 3.9721794184855153,
+          "actual_total": 3,
+          "absolute_error_total": 0.9721794184855153,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford"
+    },
+    {
+      "fixture_id": "560670",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Newcastle",
+      "away": "Man United",
+      "generated_at": "2026-11-29T22:51:40.401656+00:00",
+      "kickoff_utc": "2026-12-02T20:15Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.44438394558156885,
+        0.23669444498924186,
+        0.31892160942918923
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "1-1",
+      "actual_score": "2-1",
+      "hit_exact": false,
+      "btts_probability": 0.644662237225479,
+      "hit_btts": true,
+      "brier": 0.4664444531771747,
+      "log_loss": 0.8110663479232992,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.7802095454873286,
+            1.4776047871438798
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 3.2578143326312086,
+          "actual_total": 3,
+          "absolute_error_total": 0.25781433263120856,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            14.701030383194176,
+            14.986207623796378
+          ],
+          "actual": [
+            12,
+            13
+          ],
+          "predicted_total": 29.687238006990555,
+          "actual_total": 25,
+          "absolute_error_total": 4.687238006990555,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.26111479420075,
+            4.7939533703000174
+          ],
+          "actual": [
+            5,
+            3
+          ],
+          "predicted_total": 10.055068164500767,
+          "actual_total": 8,
+          "absolute_error_total": 2.055068164500767,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.486229057199315,
+            11.086941298843598
+          ],
+          "actual": [
+            15,
+            11
+          ],
+          "predicted_total": 22.573170356042915,
+          "actual_total": 26,
+          "absolute_error_total": 3.4268296439570847,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            6.3566429108965865,
+            4.911637385545442
+          ],
+          "actual": [
+            4,
+            3
+          ],
+          "predicted_total": 11.268280296442029,
+          "actual_total": 7,
+          "absolute_error_total": 4.268280296442029,
+          "interval_90": [
+            6,
+            17
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.9588775360368227,
+            2.5025895050049325
+          ],
+          "actual": [
+            3,
+            3
+          ],
+          "predicted_total": 4.461467041041756,
+          "actual_total": 6,
+          "absolute_error_total": 1.5385329589582444,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united"
+    },
+    {
+      "fixture_id": "560671",
+      "date": "2026-12-02",
+      "league": "Premier League",
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "generated_at": "2026-11-29T22:51:40.699950+00:00",
+      "kickoff_utc": "2026-12-02T20:15Z",
+      "forecast_original_date": "2026-12-02",
+      "forecast_original_kickoff_utc": "2026-12-02T20:15:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.3840078244718433,
+        0.25427361613475313,
+        0.3617185593934037
+      ],
+      "actual_goals": [
+        0,
+        0
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 0,
+      "hit_1x2": false,
+      "predicted_score": "1-1",
+      "actual_score": "0-0",
+      "hit_exact": false,
+      "btts_probability": 0.5941505321086177,
+      "hit_btts": false,
+      "brier": 0.8344101650579747,
+      "log_loss": 1.3693443628813027,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": false
+        },
+        {
+          "line": 1.5,
+          "hit": false
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.489663002180823,
+            1.4385876187550872
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "predicted_total": 2.92825062093591,
+          "actual_total": 0,
+          "absolute_error_total": 2.92825062093591,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            14.02960889057272,
+            12.025783067159642
+          ],
+          "actual": [
+            13,
+            15
+          ],
+          "predicted_total": 26.05539195773236,
+          "actual_total": 28,
+          "absolute_error_total": 1.9446080422676388,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            4.760144625261412,
+            3.9968276164959016
+          ],
+          "actual": [
+            4,
+            3
+          ],
+          "predicted_total": 8.756972241757314,
+          "actual_total": 7,
+          "absolute_error_total": 1.756972241757314,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.594540048913853,
+            11.945397681231551
+          ],
+          "actual": [
+            13,
+            19
+          ],
+          "predicted_total": 22.539937730145404,
+          "actual_total": 32,
+          "absolute_error_total": 9.460062269854596,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.746008131076439,
+            4.501920021157672
+          ],
+          "actual": [
+            1,
+            7
+          ],
+          "predicted_total": 10.247928152234111,
+          "actual_total": 8,
+          "absolute_error_total": 2.2479281522341115,
+          "interval_90": [
+            5,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.8811311247936775,
+            2.179281354151835
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "predicted_total": 4.060412478945512,
+          "actual_total": 3,
+          "absolute_error_total": 1.060412478945512,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth"
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "original_predictions_sha256": "083f8040086f9a49c0d219c1fd34be1e210145c271bc33acf10b32606838cf94"
+}

@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-03",
+  "reviewed_at": "2026-12-04T04:57:40.800152+00:00",
+  "summary": {
+    "matches": 1,
+    "hits_1x2": 0,
+    "hits_exact": 1,
+    "hits_btts": 1,
+    "mean_absolute_errors": {
+      "goals": 0.6592659326664347,
+      "shots": 4.778740111068593,
+      "sot": 3.759595695358474,
+      "fouls": 0.9357022490399061,
+      "corners": 5.648922900271385,
+      "cards": 0.8034252443323036
+    }
+  },
+  "matches": [
+    {
+      "fixture_id": "560662",
+      "date": "2026-12-03",
+      "league": "Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "generated_at": "2026-11-29T22:51:40.981565+00:00",
+      "kickoff_utc": "2026-12-03T20:00Z",
+      "forecast_original_date": "2026-12-03",
+      "forecast_original_kickoff_utc": "2026-12-03T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.438059733589884,
+        0.2651066532768388,
+        0.2968336131332772
+      ],
+      "actual_goals": [
+        1,
+        1
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 0,
+      "hit_1x2": false,
+      "predicted_score": "1-1",
+      "actual_score": "1-1",
+      "hit_exact": true,
+      "btts_probability": 0.5380225829958664,
+      "hit_btts": true,
+      "brier": 0.8200747551365646,
+      "log_loss": 1.32762306876769,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.4852254548454265,
+            1.1740404778210083
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "predicted_total": 2.6592659326664347,
+          "actual_total": 2,
+          "absolute_error_total": 0.6592659326664347,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            13.895438527012958,
+            11.883301584055635
+          ],
+          "actual": [
+            12,
+            9
+          ],
+          "predicted_total": 25.778740111068593,
+          "actual_total": 21,
+          "absolute_error_total": 4.778740111068593,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            4.900785221631608,
+            3.858810473726866
+          ],
+          "actual": [
+            1,
+            4
+          ],
+          "predicted_total": 8.759595695358474,
+          "actual_total": 5,
+          "absolute_error_total": 3.759595695358474,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.774515154385519,
+            11.289782596574577
+          ],
+          "actual": [
+            15,
+            8
+          ],
+          "predicted_total": 22.064297750960094,
+          "actual_total": 23,
+          "absolute_error_total": 0.9357022490399061,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            6.494086560977475,
+            5.15483633929391
+          ],
+          "actual": [
+            5,
+            1
+          ],
+          "predicted_total": 11.648922900271385,
+          "actual_total": 6,
+          "absolute_error_total": 5.648922900271385,
+          "interval_90": [
+            6,
+            18
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.6475379400275432,
+            2.1558873043047604
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "predicted_total": 3.8034252443323036,
+          "actual_total": 3,
+          "absolute_error_total": 0.8034252443323036,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878749/fulham-tottenham-hotspur"
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "original_predictions_sha256": "083f8040086f9a49c0d219c1fd34be1e210145c271bc33acf10b32606838cf94"
+}

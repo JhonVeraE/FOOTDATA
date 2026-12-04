@@ -1,0 +1,146 @@
+{
+  "run_at": "2026-12-04T04:57:00.401762+00:00",
+  "dates": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+  ],
+  "mode": "online",
+  "football_data_key": true,
+  "apply": true,
+  "frozen": {
+    "2026-11-30": "already_frozen",
+    "2026-12-01": "already_frozen",
+    "2026-12-02": "already_frozen",
+    "2026-12-03": "frozen_from:20261129T225154299826Z.json"
+  },
+  "healthy": true,
+  "events": 15,
+  "finals": 15,
+  "added_matches": [
+    "La Liga_2026/27_espn_401882698",
+    "La Liga_2026/27_espn_401882700",
+    "Premier League_2026/27_espn_401878750",
+    "Premier League_2026/27_espn_401878751",
+    "Premier League_2026/27_espn_401879217",
+    "Premier League_2026/27_espn_401879218",
+    "Premier League_2026/27_espn_401879219",
+    "Premier League_2026/27_espn_401879220",
+    "Premier League_2026/27_espn_401879222",
+    "Premier League_2026/27_espn_401879223",
+    "Premier League_2026/27_espn_401878749"
+  ],
+  "added_rows": 22,
+  "already_present": [
+    {
+      "match_id": "La Liga_2026/27_espn_401882792",
+      "fixture_id": "564763"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875019",
+      "fixture_id": "558510"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875095",
+      "fixture_id": "558516"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879221",
+      "fixture_id": "560668"
+    }
+  ],
+  "source_differences": [],
+  "pending": [],
+  "source_errors": [],
+  "espn_only": [],
+  "calendar_changed": false,
+  "calendar_issues": [],
+  "reviews": {
+    "2026-11-30": {
+      "ingestion": "sin cambios"
+    },
+    "2026-12-01": {
+      "ingestion": "sin cambios"
+    },
+    "2026-12-02": {
+      "ingestion": "actualizado",
+      "review": {
+        "tier_summary": {
+          "selections": 30,
+          "settled": 30,
+          "won": 21,
+          "lost": 9,
+          "unverified": 0,
+          "hit_rate": 0.7
+        },
+        "unique_summary": {
+          "selections": 82,
+          "settled": 82,
+          "won": 60,
+          "lost": 22,
+          "unverified": 0,
+          "hit_rate": 0.7317073170731707
+        }
+      }
+    },
+    "2026-12-03": {
+      "ingestion": "actualizado",
+      "review": {
+        "tier_summary": {
+          "selections": 3,
+          "settled": 3,
+          "won": 3,
+          "lost": 0,
+          "unverified": 0,
+          "hit_rate": 1.0
+        },
+        "unique_summary": {
+          "selections": 8,
+          "settled": 8,
+          "won": 7,
+          "lost": 1,
+          "unverified": 0,
+          "hit_rate": 0.875
+        }
+      }
+    }
+  },
+  "prospective": {
+    "scored_matches": 342,
+    "accuracy": 0.5760233918128655,
+    "log_loss": 0.9470114946586082
+  },
+  "standings_refresh": [
+    {
+      "competition": "La Liga",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Premier League",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Bundesliga",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "Serie A",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Ligue 1",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "UEFA Champions League",
+      "status": "refreshed",
+      "teams": 36
+    }
+  ]
+}

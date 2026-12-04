@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-03",
+  "reviewed_at": "2026-12-04T04:57:40.969543+00:00",
+  "frozen_shortlist_sha256": "abd8f6503d93410215204589abe0f58a670f8b9e1082c67fd52bf3a2b52bb4f8",
+  "matches": [
+    {
+      "fixture_id": "560662",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "metrics": {
+        "goals": [
+          1,
+          1
+        ],
+        "shots": [
+          12,
+          9
+        ],
+        "sot": [
+          1,
+          4
+        ],
+        "fouls": [
+          15,
+          8
+        ],
+        "corners": [
+          5,
+          1
+        ],
+        "cards": [
+          1,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878749/fulham-tottenham-hotspur"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "560662",
+      "selection_id": "shots:home:over:10.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Remates",
+      "label": "Tottenham: más de 10,5 remates",
+      "probability": 0.7773065960620076,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 12,
+      "actual_away": 9,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Goles",
+      "label": "Fulham: menos de 1,5 goles",
+      "probability": 0.6720294800881568,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "result_goals:total:1X:3.5:under",
+      "match": "Tottenham – Fulham",
+      "market": "Resultado y goles",
+      "label": "Tottenham o empate y menos de 3,5 goles",
+      "probability": 0.5056851506446648,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "560662",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Tottenham – Fulham",
+      "market": "Doble oportunidad",
+      "label": "Tottenham o empate",
+      "probability": 0.7031663868667228,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Goles",
+      "label": "Fulham: menos de 1,5 goles",
+      "probability": 0.6720294800881568,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "result_goals:total:1X:3.5:under",
+      "match": "Tottenham – Fulham",
+      "market": "Resultado y goles",
+      "label": "Tottenham o empate y menos de 3,5 goles",
+      "probability": 0.5056851506446648,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "shots:away:under:15.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Remates",
+      "label": "Fulham: menos de 15,5 remates",
+      "probability": 0.752857469187337,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 12,
+      "actual_away": 9
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "sot:away:under:5.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Tiros al arco",
+      "label": "Fulham: menos de 5,5 tiros al arco",
+      "probability": 0.7850455900051195,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 1,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "fouls:away:under:14.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Faltas",
+      "label": "Fulham: menos de 14,5 faltas",
+      "probability": 0.7587660909400351,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 15,
+      "actual_away": 8
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "corners:total:over:9.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Córners",
+      "label": "Más de 9,5 córners",
+      "probability": 0.674242797681721,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560662",
+      "selection_id": "shots:home:over:10.5:",
+      "match": "Tottenham – Fulham",
+      "market": "Remates",
+      "label": "Tottenham: más de 10,5 remates",
+      "probability": 0.7773065960620076,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 12,
+      "actual_away": 9
+    }
+  ],
+  "tier_summary": {
+    "selections": 3,
+    "settled": 3,
+    "won": 3,
+    "lost": 0,
+    "unverified": 0,
+    "hit_rate": 1.0
+  },
+  "unique_summary": {
+    "selections": 8,
+    "settled": 8,
+    "won": 7,
+    "lost": 1,
+    "unverified": 0,
+    "hit_rate": 0.875
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 1,
+      "settled": 1,
+      "won": 1,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Normal": {
+      "selections": 1,
+      "settled": 1,
+      "won": 1,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Arriesgada": {
+      "selections": 1,
+      "settled": 1,
+      "won": 1,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    }
+  },
+  "parlays": [
+    {
+      "size": 3,
+      "status": "unavailable",
+      "probability_before_match": null,
+      "legs": []
+    },
+    {
+      "size": 4,
+      "status": "unavailable",
+      "probability_before_match": null,
+      "legs": []
+    }
+  ],
+  "analysis": [
+    "Fijas principales: 3/3. Mercados únicos: 7/8. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 1/1 acertadas.",
+    "Normal: 1/1 acertadas.",
+    "Arriesgada: 1/1 acertadas.",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos."
+  ]
+}

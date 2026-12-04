@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:57:40.672742+00:00",
+  "provider": "ESPN final boxscores (automatic daily update); scores cross-checked with football-data.org when reachable",
+  "matches": [
+    {
+      "espn_event_id": "401878749",
+      "kickoff_utc": "2026-12-03T20:00Z",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "metrics": {
+        "goals": [
+          1,
+          1
+        ],
+        "shots": [
+          12,
+          9
+        ],
+        "sot": [
+          1,
+          4
+        ],
+        "fouls": [
+          15,
+          8
+        ],
+        "corners": [
+          5,
+          1
+        ],
+        "cards": [
+          1,
+          2
+        ]
+      },
+      "yellow": [
+        1,
+        2
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878749/fulham-tottenham-hotspur",
+      "match_id": "Premier League_2026/27_espn_401878749",
+      "fixture_id": "560662",
+      "date": "2026-12-03",
+      "league": "Premier League",
+      "round": 13,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "560662",
+        "date": "2026-12-03",
+        "home": "Tottenham",
+        "away": "Fulham",
+        "goals": [
+          1,
+          1
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/560662"
+      }
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "added_rows_this_run": 2,
+  "scope": [
+    "La Liga",
+    "Premier League",
+    "Bundesliga",
+    "Serie A",
+    "Ligue 1",
+    "UEFA Champions League"
+  ],
+  "automation": "daily_update"
+}
