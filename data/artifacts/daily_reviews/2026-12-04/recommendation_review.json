@@ -1,0 +1,861 @@
+{
+  "date": "2026-12-04",
+  "reviewed_at": "2026-12-05T11:31:23.218317+00:00",
+  "frozen_shortlist_sha256": "a8e30e6cf5c494d7609f82c5359a8967bb1954d816229eccbff3c98c88031e37",
+  "matches": [
+    {
+      "fixture_id": "564770",
+      "home": "Alaves",
+      "away": "Espanol",
+      "metrics": {
+        "goals": [
+          2,
+          2
+        ],
+        "shots": [
+          19,
+          15
+        ],
+        "sot": [
+          5,
+          4
+        ],
+        "fouls": [
+          15,
+          12
+        ],
+        "corners": [
+          9,
+          7
+        ],
+        "cards": [
+          4,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves"
+    },
+    {
+      "fixture_id": "565882",
+      "home": "Bayern Munich",
+      "away": "Paderborn",
+      "metrics": {
+        "goals": [
+          1,
+          0
+        ],
+        "shots": [
+          23,
+          18
+        ],
+        "sot": [
+          8,
+          6
+        ],
+        "fouls": [
+          6,
+          7
+        ],
+        "corners": [
+          7,
+          4
+        ],
+        "cards": [
+          2,
+          1
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884718/sc-paderborn-07-bayern-munich"
+    },
+    {
+      "fixture_id": "558502",
+      "home": "Bologna",
+      "away": "Roma",
+      "metrics": {
+        "goals": [
+          1,
+          0
+        ],
+        "shots": [
+          13,
+          21
+        ],
+        "sot": [
+          7,
+          4
+        ],
+        "fouls": [
+          14,
+          19
+        ],
+        "corners": [
+          3,
+          10
+        ],
+        "cards": [
+          1,
+          5
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874984/as-roma-bologna"
+    },
+    {
+      "fixture_id": "559609",
+      "home": "Toulouse",
+      "away": "Paris SG",
+      "metrics": {
+        "goals": [
+          0,
+          2
+        ],
+        "shots": [
+          8,
+          18
+        ],
+        "sot": [
+          2,
+          5
+        ],
+        "fouls": [
+          12,
+          8
+        ],
+        "corners": [
+          5,
+          8
+        ],
+        "cards": [
+          2,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "564770",
+      "selection_id": "fouls:away:over:10.5:",
+      "match": "Alaves – Espanol",
+      "market": "Faltas",
+      "label": "Espanol: más de 10,5 faltas",
+      "probability": 0.7964649882313358,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 15,
+      "actual_away": 12,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "corners:total:under:11.5:",
+      "match": "Alaves – Espanol",
+      "market": "Córners",
+      "label": "Menos de 11,5 córners",
+      "probability": 0.6621518750826322,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 9,
+      "actual_away": 7,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "sot:away:over:2.5:",
+      "match": "Alaves – Espanol",
+      "market": "Tiros al arco",
+      "label": "Espanol: más de 2,5 tiros al arco",
+      "probability": 0.5889343548708297,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 5,
+      "actual_away": 4,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Goles",
+      "label": "Paderborn: menos de 1,5 goles",
+      "probability": 0.7694946019930287,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "fouls:total:over:16.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Faltas",
+      "label": "Más de 16,5 faltas totales",
+      "probability": 0.6882041744935765,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 6,
+      "actual_away": 7,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "corners:away:under:3.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Córners",
+      "label": "Paderborn: menos de 3,5 córners",
+      "probability": 0.6194594438295616,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 7,
+      "actual_away": 4,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "corners:total:over:6.5:",
+      "match": "Bologna – Roma",
+      "market": "Córners",
+      "label": "Más de 6,5 córners",
+      "probability": 0.8331336646135612,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 3,
+      "actual_away": 10,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Bologna – Roma",
+      "market": "Doble oportunidad",
+      "label": "Roma o empate",
+      "probability": 0.7123614395105023,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "shots:away:over:10.5:",
+      "match": "Bologna – Roma",
+      "market": "Remates",
+      "label": "Roma: más de 10,5 remates",
+      "probability": 0.526732081603993,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 13,
+      "actual_away": 21,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "sot:home:over:2.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Tiros al arco",
+      "label": "Toulouse: más de 2,5 tiros al arco",
+      "probability": 0.7722306519358306,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 2,
+      "actual_away": 5,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "fouls:home:over:10.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Faltas",
+      "label": "Toulouse: más de 10,5 faltas",
+      "probability": 0.7018725647105071,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 12,
+      "actual_away": 8,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "shots:total:over:26.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Remates",
+      "label": "Más de 26,5 remates totales",
+      "probability": 0.538939526339272,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 8,
+      "actual_away": 18,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "564770",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Alaves – Espanol",
+      "market": "Doble oportunidad",
+      "label": "Espanol o empate",
+      "probability": 0.5272065770082344,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Alaves – Espanol",
+      "market": "Hándicap de goles",
+      "label": "Espanol +1,5",
+      "probability": 0.7650352525461503,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Alaves – Espanol",
+      "market": "Goles",
+      "label": "Espanol: menos de 1,5 goles",
+      "probability": 0.7520149969063031,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "result_goals:total:1X:1.5:over",
+      "match": "Alaves – Espanol",
+      "market": "Resultado y goles",
+      "label": "Alaves o empate y más de 1,5 goles",
+      "probability": 0.5276786543272972,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "shots:away:under:11.5:",
+      "match": "Alaves – Espanol",
+      "market": "Remates",
+      "label": "Espanol: menos de 11,5 remates",
+      "probability": 0.6241656206832109,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 19,
+      "actual_away": 15
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "sot:away:over:2.5:",
+      "match": "Alaves – Espanol",
+      "market": "Tiros al arco",
+      "label": "Espanol: más de 2,5 tiros al arco",
+      "probability": 0.5889343548708297,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 5,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "fouls:away:over:11.5:",
+      "match": "Alaves – Espanol",
+      "market": "Faltas",
+      "label": "Espanol: más de 11,5 faltas",
+      "probability": 0.7155656943497464,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 15,
+      "actual_away": 12
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "corners:total:under:13.5:",
+      "match": "Alaves – Espanol",
+      "market": "Córners",
+      "label": "Menos de 13,5 córners",
+      "probability": 0.8291425199395,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 9,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "fouls:away:over:10.5:",
+      "match": "Alaves – Espanol",
+      "market": "Faltas",
+      "label": "Espanol: más de 10,5 faltas",
+      "probability": 0.7964649882313358,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 15,
+      "actual_away": 12
+    },
+    {
+      "fixture_id": "564770",
+      "selection_id": "corners:total:under:11.5:",
+      "match": "Alaves – Espanol",
+      "market": "Córners",
+      "label": "Menos de 11,5 córners",
+      "probability": 0.6621518750826322,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 9,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Goles",
+      "label": "Paderborn: menos de 1,5 goles",
+      "probability": 0.7694946019930287,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "result_goals:total:1X:2.5:over",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Resultado y goles",
+      "label": "Bayern Munich o empate y más de 2,5 goles",
+      "probability": 0.752799594492119,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "shots:home:under:29.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Remates",
+      "label": "Bayern Munich: menos de 29,5 remates",
+      "probability": 0.770608661619664,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 23,
+      "actual_away": 18
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "sot:home:under:11.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Tiros al arco",
+      "label": "Bayern Munich: menos de 11,5 tiros al arco",
+      "probability": 0.6367590442244856,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 8,
+      "actual_away": 6
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "fouls:total:over:16.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Faltas",
+      "label": "Más de 16,5 faltas totales",
+      "probability": 0.6882041744935765,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 6,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "565882",
+      "selection_id": "corners:away:under:3.5:",
+      "match": "Bayern Munich – Paderborn",
+      "market": "Córners",
+      "label": "Paderborn: menos de 3,5 córners",
+      "probability": 0.6194594438295616,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 7,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Bologna – Roma",
+      "market": "Doble oportunidad",
+      "label": "Roma o empate",
+      "probability": 0.7123614395105023,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Bologna – Roma",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.73735571957295,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "result_goals:total:X2:1.5:over",
+      "match": "Bologna – Roma",
+      "market": "Resultado y goles",
+      "label": "Roma o empate y más de 1,5 goles",
+      "probability": 0.5302361910565654,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "shots:away:over:10.5:",
+      "match": "Bologna – Roma",
+      "market": "Remates",
+      "label": "Roma: más de 10,5 remates",
+      "probability": 0.526732081603993,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 13,
+      "actual_away": 21
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "sot:home:over:3.5:",
+      "match": "Bologna – Roma",
+      "market": "Tiros al arco",
+      "label": "Bologna: más de 3,5 tiros al arco",
+      "probability": 0.6580221504101372,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 7,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "fouls:away:under:13.5:",
+      "match": "Bologna – Roma",
+      "market": "Faltas",
+      "label": "Roma: menos de 13,5 faltas",
+      "probability": 0.5820190139881598,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 14,
+      "actual_away": 19
+    },
+    {
+      "fixture_id": "558502",
+      "selection_id": "corners:total:over:6.5:",
+      "match": "Bologna – Roma",
+      "market": "Córners",
+      "label": "Más de 6,5 córners",
+      "probability": 0.8331336646135612,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 3,
+      "actual_away": 10
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Hándicap de goles",
+      "label": "Toulouse +1,5",
+      "probability": 0.6473616935251326,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "goals:total:over:2.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Goles",
+      "label": "Más de 2,5 goles",
+      "probability": 0.608872824299779,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "shots:away:under:18.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Remates",
+      "label": "Paris SG: menos de 18,5 remates",
+      "probability": 0.7028230932203886,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 8,
+      "actual_away": 18
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "sot:home:over:2.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Tiros al arco",
+      "label": "Toulouse: más de 2,5 tiros al arco",
+      "probability": 0.7722306519358306,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 2,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "fouls:home:over:10.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Faltas",
+      "label": "Toulouse: más de 10,5 faltas",
+      "probability": 0.7018725647105071,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 12,
+      "actual_away": 8
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "corners:home:over:2.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Córners",
+      "label": "Toulouse: más de 2,5 córners",
+      "probability": 0.6788691741394307,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 8
+    },
+    {
+      "fixture_id": "559609",
+      "selection_id": "shots:total:over:26.5:",
+      "match": "Toulouse – Paris SG",
+      "market": "Remates",
+      "label": "Más de 26,5 remates totales",
+      "probability": 0.538939526339272,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 8,
+      "actual_away": 18
+    }
+  ],
+  "tier_summary": {
+    "selections": 12,
+    "settled": 12,
+    "won": 6,
+    "lost": 6,
+    "unverified": 0,
+    "hit_rate": 0.5
+  },
+  "unique_summary": {
+    "selections": 30,
+    "settled": 30,
+    "won": 15,
+    "lost": 15,
+    "unverified": 0,
+    "hit_rate": 0.5
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 4,
+      "settled": 4,
+      "won": 3,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.75
+    },
+    "Normal": {
+      "selections": 4,
+      "settled": 4,
+      "won": 1,
+      "lost": 3,
+      "unverified": 0,
+      "hit_rate": 0.25
+    },
+    "Arriesgada": {
+      "selections": 4,
+      "settled": 4,
+      "won": 2,
+      "lost": 2,
+      "unverified": 0,
+      "hit_rate": 0.5
+    }
+  },
+  "parlays": [
+    {
+      "size": 3,
+      "status": "lost",
+      "probability_before_match": 0.5124227570749892,
+      "legs": [
+        {
+          "fixture_id": "564770",
+          "selection_id": "fouls:away:over:10.5:",
+          "match": "Alaves – Espanol",
+          "market": "Faltas",
+          "label": "Espanol: más de 10,5 faltas",
+          "probability": 0.7964649882313358,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "fouls",
+          "actual_home": 15,
+          "actual_away": 12
+        },
+        {
+          "fixture_id": "558502",
+          "selection_id": "corners:total:over:6.5:",
+          "match": "Bologna – Roma",
+          "market": "Córners",
+          "label": "Más de 6,5 córners",
+          "probability": 0.8331336646135612,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "corners",
+          "actual_home": 3,
+          "actual_away": 10
+        },
+        {
+          "fixture_id": "559609",
+          "selection_id": "sot:home:over:2.5:",
+          "match": "Toulouse – Paris SG",
+          "market": "Tiros al arco",
+          "label": "Toulouse: más de 2,5 tiros al arco",
+          "probability": 0.7722306519358306,
+          "status": "lost",
+          "hit": false,
+          "actual_metric": "sot",
+          "actual_home": 2,
+          "actual_away": 5
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "status": "lost",
+      "probability_before_match": 0.39430654550758915,
+      "legs": [
+        {
+          "fixture_id": "564770",
+          "selection_id": "fouls:away:over:10.5:",
+          "match": "Alaves – Espanol",
+          "market": "Faltas",
+          "label": "Espanol: más de 10,5 faltas",
+          "probability": 0.7964649882313358,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "fouls",
+          "actual_home": 15,
+          "actual_away": 12
+        },
+        {
+          "fixture_id": "565882",
+          "selection_id": "goals:away:under:1.5:",
+          "match": "Bayern Munich – Paderborn",
+          "market": "Goles",
+          "label": "Paderborn: menos de 1,5 goles",
+          "probability": 0.7694946019930287,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "goals",
+          "actual_home": 1,
+          "actual_away": 0
+        },
+        {
+          "fixture_id": "558502",
+          "selection_id": "corners:total:over:6.5:",
+          "match": "Bologna – Roma",
+          "market": "Córners",
+          "label": "Más de 6,5 córners",
+          "probability": 0.8331336646135612,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "corners",
+          "actual_home": 3,
+          "actual_away": 10
+        },
+        {
+          "fixture_id": "559609",
+          "selection_id": "sot:home:over:2.5:",
+          "match": "Toulouse – Paris SG",
+          "market": "Tiros al arco",
+          "label": "Toulouse: más de 2,5 tiros al arco",
+          "probability": 0.7722306519358306,
+          "status": "lost",
+          "hit": false,
+          "actual_metric": "sot",
+          "actual_home": 2,
+          "actual_away": 5
+        }
+      ]
+    }
+  ],
+  "analysis": [
+    "Fijas principales: 6/12. Mercados únicos: 15/30. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 3/4 acertadas.",
+    "Normal: 1/4 acertadas.",
+    "Arriesgada: 2/4 acertadas.",
+    "Falló Menos de 11,5 córners en Alaves – Espanol: resultado final 9–7 (corners).",
+    "Falló Más de 16,5 faltas totales en Bayern Munich – Paderborn: resultado final 6–7 (fouls).",
+    "Falló Paderborn: menos de 3,5 córners en Bayern Munich – Paderborn: resultado final 7–4 (corners).",
+    "Falló Roma o empate en Bologna – Roma: resultado final 1–0 (goals).",
+    "Falló Toulouse: más de 2,5 tiros al arco en Toulouse – Paris SG: resultado final 2–5 (sot).",
+    "Falló Más de 26,5 remates totales en Toulouse – Paris SG: resultado final 8–18 (shots).",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos.",
+    "Combinada de 3: 2/3 selecciones cumplidas.",
+    "Combinada de 4: 3/4 selecciones cumplidas."
+  ]
+}
