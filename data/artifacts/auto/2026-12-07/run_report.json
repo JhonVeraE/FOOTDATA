@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07T11:30:24.153901+00:00",
+  "run_at": "2026-12-07T15:29:53.842304+00:00",
   "dates": [
     "2026-12-04",
     "2026-12-05",
@@ -13,30 +13,13 @@
     "2026-12-04": "already_frozen",
     "2026-12-05": "already_frozen",
     "2026-12-06": "already_frozen",
-    "2026-12-07": "frozen_from:20261204T045839713733Z.json"
+    "2026-12-07": "already_frozen"
   },
   "healthy": true,
   "events": 48,
   "finals": 45,
-  "added_matches": [
-    "Bundesliga_2026/27_espn_401884710",
-    "Bundesliga_2026/27_espn_401884711",
-    "La Liga_2026/27_espn_401882781",
-    "La Liga_2026/27_espn_401882782",
-    "La Liga_2026/27_espn_401882784",
-    "La Liga_2026/27_espn_401882785",
-    "Ligue 1_2026/27_espn_401876377",
-    "Ligue 1_2026/27_espn_401876380",
-    "Ligue 1_2026/27_espn_401876383",
-    "Premier League_2026/27_espn_401878748",
-    "Premier League_2026/27_espn_401879209",
-    "Premier League_2026/27_espn_401879212",
-    "Serie A_2026/27_espn_401874995",
-    "Serie A_2026/27_espn_401875006",
-    "Serie A_2026/27_espn_401875017",
-    "Serie A_2026/27_espn_401875029"
-  ],
-  "added_rows": 32,
+  "added_matches": [],
+  "added_rows": 0,
   "already_present": [
     {
       "match_id": "Bundesliga_2026/27_espn_401884718",
@@ -153,6 +136,70 @@
     {
       "match_id": "Serie A_2026/27_espn_401875023",
       "fixture_id": "558501"
+    },
+    {
+      "match_id": "Bundesliga_2026/27_espn_401884710",
+      "fixture_id": "565880"
+    },
+    {
+      "match_id": "Bundesliga_2026/27_espn_401884711",
+      "fixture_id": "565876"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882781",
+      "fixture_id": "564768"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882782",
+      "fixture_id": "564774"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882784",
+      "fixture_id": "564771"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882785",
+      "fixture_id": "564775"
+    },
+    {
+      "match_id": "Ligue 1_2026/27_espn_401876377",
+      "fixture_id": "559603"
+    },
+    {
+      "match_id": "Ligue 1_2026/27_espn_401876380",
+      "fixture_id": "559608"
+    },
+    {
+      "match_id": "Ligue 1_2026/27_espn_401876383",
+      "fixture_id": "559607"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401878748",
+      "fixture_id": "560675"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879209",
+      "fixture_id": "560672"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879212",
+      "fixture_id": "560681"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401874995",
+      "fixture_id": "558505"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875006",
+      "fixture_id": "558500"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875017",
+      "fixture_id": "558499"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875029",
+      "fixture_id": "558504"
     }
   ],
   "source_differences": [],
@@ -199,7 +246,7 @@
   ],
   "source_errors": [],
   "espn_only": [],
-  "calendar_changed": true,
+  "calendar_changed": false,
   "calendar_issues": [],
   "reviews": {
     "2026-12-04": {
@@ -209,25 +256,7 @@
       "ingestion": "sin cambios"
     },
     "2026-12-06": {
-      "ingestion": "actualizado",
-      "review": {
-        "tier_summary": {
-          "selections": 48,
-          "settled": 48,
-          "won": 38,
-          "lost": 10,
-          "unverified": 0,
-          "hit_rate": 0.7916666666666666
-        },
-        "unique_summary": {
-          "selections": 127,
-          "settled": 127,
-          "won": 102,
-          "lost": 25,
-          "unverified": 0,
-          "hit_rate": 0.8031496062992126
-        }
-      }
+      "ingestion": "sin cambios"
     },
     "2026-12-07": {
       "ingestion": "sin finales todavía"
