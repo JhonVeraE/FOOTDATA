@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-06T11:31:45.318951+00:00",
+  "updated_at": "2026-12-07T11:31:55.007720+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/PL/standings",
   "tables": {
@@ -8,13 +8,13 @@
       {
         "team": "Arsenal",
         "position": 1,
-        "played": 13,
+        "played": 14,
         "won": 9,
-        "draw": 3,
+        "draw": 4,
         "lost": 1,
-        "points": 30,
-        "goals_for": 20,
-        "goals_against": 10,
+        "points": 31,
+        "goals_for": 21,
+        "goals_against": 11,
         "goal_difference": 10
       },
       {
@@ -116,30 +116,18 @@
       {
         "team": "Tottenham",
         "position": 10,
-        "played": 13,
+        "played": 14,
         "won": 5,
-        "draw": 4,
+        "draw": 5,
         "lost": 4,
-        "points": 19,
-        "goals_for": 15,
-        "goals_against": 12,
+        "points": 20,
+        "goals_for": 16,
+        "goals_against": 13,
         "goal_difference": 3
       },
       {
-        "team": "Newcastle",
-        "position": 11,
-        "played": 13,
-        "won": 5,
-        "draw": 4,
-        "lost": 4,
-        "points": 19,
-        "goals_for": 18,
-        "goals_against": 19,
-        "goal_difference": -1
-      },
-      {
         "team": "Aston Villa",
-        "position": 12,
+        "position": 11,
         "played": 14,
         "won": 4,
         "draw": 7,
@@ -150,15 +138,27 @@
         "goal_difference": -2
       },
       {
+        "team": "Newcastle",
+        "position": 12,
+        "played": 14,
+        "won": 5,
+        "draw": 4,
+        "lost": 5,
+        "points": 19,
+        "goals_for": 18,
+        "goals_against": 20,
+        "goal_difference": -2
+      },
+      {
         "team": "Everton",
         "position": 13,
-        "played": 13,
+        "played": 14,
         "won": 4,
-        "draw": 5,
+        "draw": 6,
         "lost": 4,
-        "points": 17,
-        "goals_for": 14,
-        "goals_against": 17,
+        "points": 18,
+        "goals_for": 16,
+        "goals_against": 19,
         "goal_difference": -3
       },
       {
@@ -188,13 +188,13 @@
       {
         "team": "Fulham",
         "position": 16,
-        "played": 13,
+        "played": 14,
         "won": 2,
-        "draw": 6,
+        "draw": 7,
         "lost": 5,
-        "points": 12,
-        "goals_for": 13,
-        "goals_against": 16,
+        "points": 13,
+        "goals_for": 15,
+        "goals_against": 18,
         "goal_difference": -3
       },
       {
@@ -210,8 +210,20 @@
         "goal_difference": -10
       },
       {
-        "team": "Man United",
+        "team": "Sunderland",
         "position": 18,
+        "played": 14,
+        "won": 3,
+        "draw": 3,
+        "lost": 8,
+        "points": 12,
+        "goals_for": 10,
+        "goals_against": 21,
+        "goal_difference": -11
+      },
+      {
+        "team": "Man United",
+        "position": 19,
         "played": 14,
         "won": 2,
         "draw": 5,
@@ -219,18 +231,6 @@
         "points": 11,
         "goals_for": 18,
         "goals_against": 30,
-        "goal_difference": -12
-      },
-      {
-        "team": "Sunderland",
-        "position": 19,
-        "played": 13,
-        "won": 2,
-        "draw": 3,
-        "lost": 8,
-        "points": 9,
-        "goals_for": 9,
-        "goals_against": 21,
         "goal_difference": -12
       },
       {
@@ -320,8 +320,32 @@
         "goal_difference": 13
       },
       {
-        "team": "Bournemouth",
+        "team": "Everton",
         "position": 7,
+        "played": 7,
+        "won": 3,
+        "draw": 3,
+        "lost": 1,
+        "points": 12,
+        "goals_for": 11,
+        "goals_against": 8,
+        "goal_difference": 3
+      },
+      {
+        "team": "Tottenham",
+        "position": 8,
+        "played": 8,
+        "won": 3,
+        "draw": 3,
+        "lost": 2,
+        "points": 12,
+        "goals_for": 11,
+        "goals_against": 8,
+        "goal_difference": 3
+      },
+      {
+        "team": "Bournemouth",
+        "position": 9,
         "played": 8,
         "won": 3,
         "draw": 3,
@@ -333,7 +357,7 @@
       },
       {
         "team": "Coventry",
-        "position": 8,
+        "position": 10,
         "played": 7,
         "won": 4,
         "draw": 0,
@@ -345,7 +369,7 @@
       },
       {
         "team": "Hull",
-        "position": 9,
+        "position": 11,
         "played": 7,
         "won": 2,
         "draw": 5,
@@ -356,20 +380,8 @@
         "goal_difference": 4
       },
       {
-        "team": "Tottenham",
-        "position": 10,
-        "played": 7,
-        "won": 3,
-        "draw": 2,
-        "lost": 2,
-        "points": 11,
-        "goals_for": 10,
-        "goals_against": 7,
-        "goal_difference": 3
-      },
-      {
         "team": "Liverpool",
-        "position": 11,
+        "position": 12,
         "played": 7,
         "won": 3,
         "draw": 2,
@@ -377,18 +389,6 @@
         "points": 11,
         "goals_for": 10,
         "goals_against": 7,
-        "goal_difference": 3
-      },
-      {
-        "team": "Everton",
-        "position": 12,
-        "played": 6,
-        "won": 3,
-        "draw": 2,
-        "lost": 1,
-        "points": 11,
-        "goals_for": 9,
-        "goals_against": 6,
         "goal_difference": 3
       },
       {
@@ -406,14 +406,14 @@
       {
         "team": "Newcastle",
         "position": 14,
-        "played": 7,
+        "played": 8,
         "won": 2,
         "draw": 3,
-        "lost": 2,
+        "lost": 3,
         "points": 9,
         "goals_for": 10,
-        "goals_against": 10,
-        "goal_difference": 0
+        "goals_against": 11,
+        "goal_difference": -1
       },
       {
         "team": "Nott'm Forest",
@@ -490,8 +490,20 @@
     ],
     "away": [
       {
-        "team": "Liverpool",
+        "team": "Arsenal",
         "position": 1,
+        "played": 8,
+        "won": 4,
+        "draw": 3,
+        "lost": 1,
+        "points": 15,
+        "goals_for": 9,
+        "goals_against": 7,
+        "goal_difference": 2
+      },
+      {
+        "team": "Liverpool",
+        "position": 2,
         "played": 7,
         "won": 4,
         "draw": 2,
@@ -500,18 +512,6 @@
         "goals_for": 11,
         "goals_against": 8,
         "goal_difference": 3
-      },
-      {
-        "team": "Arsenal",
-        "position": 2,
-        "played": 7,
-        "won": 4,
-        "draw": 2,
-        "lost": 1,
-        "points": 14,
-        "goals_for": 8,
-        "goals_against": 6,
-        "goal_difference": 2
       },
       {
         "team": "Man City",
@@ -610,8 +610,20 @@
         "goal_difference": -1
       },
       {
-        "team": "Brentford",
+        "team": "Fulham",
         "position": 11,
+        "played": 8,
+        "won": 1,
+        "draw": 5,
+        "lost": 2,
+        "points": 8,
+        "goals_for": 7,
+        "goals_against": 8,
+        "goal_difference": -1
+      },
+      {
+        "team": "Brentford",
+        "position": 12,
         "played": 6,
         "won": 1,
         "draw": 4,
@@ -620,18 +632,6 @@
         "goals_for": 10,
         "goals_against": 8,
         "goal_difference": 2
-      },
-      {
-        "team": "Fulham",
-        "position": 12,
-        "played": 7,
-        "won": 1,
-        "draw": 4,
-        "lost": 2,
-        "points": 7,
-        "goals_for": 5,
-        "goals_against": 6,
-        "goal_difference": -1
       },
       {
         "team": "Chelsea",
@@ -670,8 +670,20 @@
         "goal_difference": -6
       },
       {
-        "team": "Crystal Palace",
+        "team": "Sunderland",
         "position": 16,
+        "played": 8,
+        "won": 1,
+        "draw": 2,
+        "lost": 5,
+        "points": 5,
+        "goals_for": 8,
+        "goals_against": 15,
+        "goal_difference": -7
+      },
+      {
+        "team": "Crystal Palace",
+        "position": 17,
         "played": 8,
         "won": 1,
         "draw": 2,
@@ -683,7 +695,7 @@
       },
       {
         "team": "Ipswich",
-        "position": 17,
+        "position": 18,
         "played": 8,
         "won": 1,
         "draw": 1,
@@ -695,7 +707,7 @@
       },
       {
         "team": "Man United",
-        "position": 18,
+        "position": 19,
         "played": 7,
         "won": 0,
         "draw": 3,
@@ -707,7 +719,7 @@
       },
       {
         "team": "Coventry",
-        "position": 19,
+        "position": 20,
         "played": 7,
         "won": 1,
         "draw": 0,
@@ -716,18 +728,6 @@
         "goals_for": 4,
         "goals_against": 16,
         "goal_difference": -12
-      },
-      {
-        "team": "Sunderland",
-        "position": 20,
-        "played": 7,
-        "won": 0,
-        "draw": 2,
-        "lost": 5,
-        "points": 2,
-        "goals_for": 7,
-        "goals_against": 15,
-        "goal_difference": -8
       }
     ]
   },
