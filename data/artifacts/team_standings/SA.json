@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-07T15:30:58.922371+00:00",
+  "updated_at": "2026-12-08T11:32:03.550732+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/SA/standings",
   "tables": {
@@ -140,14 +140,14 @@
       {
         "team": "Cagliari",
         "position": 12,
-        "played": 13,
+        "played": 14,
         "won": 5,
         "draw": 1,
-        "lost": 7,
+        "lost": 8,
         "points": 16,
-        "goals_for": 10,
-        "goals_against": 18,
-        "goal_difference": -8
+        "goals_for": 11,
+        "goals_against": 21,
+        "goal_difference": -10
       },
       {
         "team": "Torino",
@@ -188,30 +188,42 @@
       {
         "team": "Fiorentina",
         "position": 16,
-        "played": 13,
-        "won": 2,
+        "played": 14,
+        "won": 3,
         "draw": 3,
         "lost": 8,
-        "points": 9,
-        "goals_for": 17,
-        "goals_against": 29,
-        "goal_difference": -12
+        "points": 12,
+        "goals_for": 20,
+        "goals_against": 30,
+        "goal_difference": -10
+      },
+      {
+        "team": "Venezia",
+        "position": 17,
+        "played": 14,
+        "won": 3,
+        "draw": 1,
+        "lost": 10,
+        "points": 10,
+        "goals_for": 10,
+        "goals_against": 26,
+        "goal_difference": -16
       },
       {
         "team": "Sassuolo",
-        "position": 17,
-        "played": 13,
+        "position": 18,
+        "played": 14,
         "won": 2,
         "draw": 3,
-        "lost": 8,
+        "lost": 9,
         "points": 9,
-        "goals_for": 16,
-        "goals_against": 31,
-        "goal_difference": -15
+        "goals_for": 17,
+        "goals_against": 33,
+        "goal_difference": -16
       },
       {
         "team": "Udinese",
-        "position": 18,
+        "position": 19,
         "played": 14,
         "won": 2,
         "draw": 3,
@@ -223,7 +235,7 @@
       },
       {
         "team": "Parma",
-        "position": 19,
+        "position": 20,
         "played": 14,
         "won": 2,
         "draw": 2,
@@ -232,18 +244,6 @@
         "goals_for": 10,
         "goals_against": 26,
         "goal_difference": -16
-      },
-      {
-        "team": "Venezia",
-        "position": 20,
-        "played": 13,
-        "won": 2,
-        "draw": 1,
-        "lost": 10,
-        "points": 7,
-        "goals_for": 8,
-        "goals_against": 25,
-        "goal_difference": -17
       }
     ],
     "home": [
@@ -380,8 +380,20 @@
         "goal_difference": -2
       },
       {
-        "team": "Bologna",
+        "team": "Venezia",
         "position": 12,
+        "played": 8,
+        "won": 3,
+        "draw": 1,
+        "lost": 4,
+        "points": 10,
+        "goals_for": 7,
+        "goals_against": 12,
+        "goal_difference": -5
+      },
+      {
+        "team": "Bologna",
+        "position": 13,
         "played": 7,
         "won": 2,
         "draw": 3,
@@ -393,7 +405,7 @@
       },
       {
         "team": "Sassuolo",
-        "position": 13,
+        "position": 14,
         "played": 7,
         "won": 2,
         "draw": 2,
@@ -405,7 +417,7 @@
       },
       {
         "team": "Cagliari",
-        "position": 14,
+        "position": 15,
         "played": 6,
         "won": 2,
         "draw": 1,
@@ -417,7 +429,7 @@
       },
       {
         "team": "Torino",
-        "position": 15,
+        "position": 16,
         "played": 7,
         "won": 2,
         "draw": 1,
@@ -428,20 +440,20 @@
         "goal_difference": -4
       },
       {
-        "team": "Venezia",
-        "position": 16,
+        "team": "Fiorentina",
+        "position": 17,
         "played": 7,
-        "won": 2,
-        "draw": 1,
-        "lost": 4,
-        "points": 7,
-        "goals_for": 5,
-        "goals_against": 11,
-        "goal_difference": -6
+        "won": 1,
+        "draw": 3,
+        "lost": 3,
+        "points": 6,
+        "goals_for": 10,
+        "goals_against": 14,
+        "goal_difference": -4
       },
       {
         "team": "Parma",
-        "position": 17,
+        "position": 18,
         "played": 7,
         "won": 1,
         "draw": 2,
@@ -453,7 +465,7 @@
       },
       {
         "team": "Udinese",
-        "position": 18,
+        "position": 19,
         "played": 7,
         "won": 1,
         "draw": 1,
@@ -462,18 +474,6 @@
         "goals_for": 5,
         "goals_against": 14,
         "goal_difference": -9
-      },
-      {
-        "team": "Fiorentina",
-        "position": 19,
-        "played": 6,
-        "won": 0,
-        "draw": 3,
-        "lost": 3,
-        "points": 3,
-        "goals_for": 7,
-        "goals_against": 13,
-        "goal_difference": -6
       },
       {
         "team": "Lecce",
@@ -576,14 +576,14 @@
       {
         "team": "Cagliari",
         "position": 8,
-        "played": 7,
+        "played": 8,
         "won": 3,
         "draw": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 9,
-        "goals_for": 7,
-        "goals_against": 13,
-        "goal_difference": -6
+        "goals_for": 8,
+        "goals_against": 16,
+        "goal_difference": -8
       },
       {
         "team": "Napoli",
@@ -696,14 +696,14 @@
       {
         "team": "Sassuolo",
         "position": 18,
-        "played": 6,
+        "played": 7,
         "won": 0,
         "draw": 1,
-        "lost": 5,
+        "lost": 6,
         "points": 1,
-        "goals_for": 6,
-        "goals_against": 15,
-        "goal_difference": -9
+        "goals_for": 7,
+        "goals_against": 17,
+        "goal_difference": -10
       },
       {
         "team": "Monza",

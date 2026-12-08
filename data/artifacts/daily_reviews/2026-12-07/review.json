@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-07",
+  "reviewed_at": "2026-12-08T11:31:57.569274+00:00",
+  "summary": {
+    "matches": 3,
+    "hits_1x2": 2,
+    "hits_exact": 0,
+    "hits_btts": 3,
+    "mean_absolute_errors": {
+      "goals": 1.9328452141023957,
+      "shots": 6.610682342746807,
+      "sot": 3.23434779743652,
+      "fouls": 1.9469418928154265,
+      "corners": 0.93299681223604,
+      "cards": 1.5420293650614836
+    }
+  },
+  "matches": [
+    {
+      "fixture_id": "564769",
+      "date": "2026-12-07",
+      "league": "La Liga",
+      "home": "Sevilla",
+      "away": "Malaga",
+      "generated_at": "2026-12-04T04:58:24.677848+00:00",
+      "kickoff_utc": "2026-12-07T20:00Z",
+      "forecast_original_date": "2026-12-07",
+      "forecast_original_kickoff_utc": "2026-12-07T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.6268021406011162,
+        0.2141224075369329,
+        0.15907545186195102
+      ],
+      "actual_goals": [
+        6,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "2-0",
+      "actual_score": "6-1",
+      "hit_exact": false,
+      "btts_probability": 0.522683439010589,
+      "hit_btts": true,
+      "brier": 0.21043004705440535,
+      "log_loss": 0.46712435337988045,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.0357464088971344,
+            0.910135436342186
+          ],
+          "actual": [
+            6,
+            1
+          ],
+          "predicted_total": 2.9458818452393203,
+          "actual_total": 7,
+          "absolute_error_total": 4.05411815476068,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.34953397670493,
+            9.271820123029762
+          ],
+          "actual": [
+            17,
+            9
+          ],
+          "predicted_total": 24.621354099734692,
+          "actual_total": 26,
+          "absolute_error_total": 1.3786459002653082,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            4.458460487387636,
+            2.6285408152537175
+          ],
+          "actual": [
+            9,
+            1
+          ],
+          "predicted_total": 7.087001302641353,
+          "actual_total": 10,
+          "absolute_error_total": 2.9129986973586472,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            13.953953291937342,
+            12.917867636251946
+          ],
+          "actual": [
+            18,
+            11
+          ],
+          "predicted_total": 26.871820928189287,
+          "actual_total": 29,
+          "absolute_error_total": 2.128179071810713,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.0907213954247394,
+            3.6988212346303317
+          ],
+          "actual": [
+            5,
+            4
+          ],
+          "predicted_total": 8.78954263005507,
+          "actual_total": 9,
+          "absolute_error_total": 0.2104573699449297,
+          "interval_90": [
+            4,
+            14
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            2.549927925750797,
+            2.3138849198069704
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "predicted_total": 4.863812845557767,
+          "actual_total": 5,
+          "absolute_error_total": 0.13618715444223284,
+          "interval_90": [
+            1,
+            9
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882778/malaga-sevilla"
+    },
+    {
+      "fixture_id": "558506",
+      "date": "2026-12-07",
+      "league": "Serie A",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "generated_at": "2026-12-04T04:58:32.906530+00:00",
+      "kickoff_utc": "2026-12-07T17:30Z",
+      "forecast_original_date": "2026-12-07",
+      "forecast_original_kickoff_utc": "2026-12-07T17:30:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.33000682495162253,
+        0.26770807873483204,
+        0.4022850963135454
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 2,
+      "hit_1x2": false,
+      "predicted_score": "1-1",
+      "actual_score": "2-1",
+      "hit_exact": false,
+      "btts_probability": 0.5462289991516006,
+      "hit_btts": true,
+      "brier": 0.6823917687472992,
+      "log_loss": 1.1086419430638905,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.2578283459975628,
+            1.4170536476472695
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 2.6748819936448323,
+          "actual_total": 3,
+          "absolute_error_total": 0.32511800635516774,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            12.924121650703858,
+            14.660585278396512
+          ],
+          "actual": [
+            30,
+            10
+          ],
+          "predicted_total": 27.58470692910037,
+          "actual_total": 40,
+          "absolute_error_total": 12.41529307089963,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            4.671281291759492,
+            5.22372483438631
+          ],
+          "actual": [
+            8,
+            3
+          ],
+          "predicted_total": 9.895006126145802,
+          "actual_total": 11,
+          "absolute_error_total": 1.1049938738541982,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            12.252860049277043,
+            11.244413372341274
+          ],
+          "actual": [
+            15,
+            10
+          ],
+          "predicted_total": 23.497273421618317,
+          "actual_total": 25,
+          "absolute_error_total": 1.502726578381683,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            4.528261502973621,
+            5.661163507328241
+          ],
+          "actual": [
+            8,
+            3
+          ],
+          "predicted_total": 10.18942501030186,
+          "actual_total": 11,
+          "absolute_error_total": 0.8105749896981393,
+          "interval_90": [
+            5,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.9848424862181817,
+            1.8687539404645441
+          ],
+          "actual": [
+            5,
+            3
+          ],
+          "predicted_total": 3.853596426682726,
+          "actual_total": 8,
+          "absolute_error_total": 4.146403573317274,
+          "interval_90": [
+            1,
+            8
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia"
+    },
+    {
+      "fixture_id": "558503",
+      "date": "2026-12-07",
+      "league": "Serie A",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "generated_at": "2026-12-04T04:58:33.164377+00:00",
+      "kickoff_utc": "2026-12-07T19:45Z",
+      "forecast_original_date": "2026-12-07",
+      "forecast_original_kickoff_utc": "2026-12-07T19:45:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.47876362418643564,
+        0.26495667112924387,
+        0.25627970468432054
+      ],
+      "actual_goals": [
+        3,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "1-1",
+      "actual_score": "3-1",
+      "hit_exact": false,
+      "btts_probability": 0.5129791694541223,
+      "hit_btts": true,
+      "brier": 0.40756868408023206,
+      "log_loss": 0.7365482810615227,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.5336136542382715,
+            1.0470868645703888
+          ],
+          "actual": [
+            3,
+            1
+          ],
+          "predicted_total": 2.5807005188086602,
+          "actual_total": 4,
+          "absolute_error_total": 1.4192994811913398,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            16.133045389082092,
+            9.828846553842427
+          ],
+          "actual": [
+            27,
+            5
+          ],
+          "predicted_total": 25.961891942924517,
+          "actual_total": 32,
+          "absolute_error_total": 6.038108057075483,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            4.838728313888685,
+            3.4762208650146
+          ],
+          "actual": [
+            11,
+            3
+          ],
+          "predicted_total": 8.314949178903285,
+          "actual_total": 14,
+          "absolute_error_total": 5.685050821096715,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.593755582116959,
+            14.616164446136922
+          ],
+          "actual": [
+            13,
+            11
+          ],
+          "predicted_total": 26.209920028253883,
+          "actual_total": 24,
+          "absolute_error_total": 2.209920028253883,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.532801753399564,
+            3.6892401695353843
+          ],
+          "actual": [
+            8,
+            3
+          ],
+          "predicted_total": 9.222041922934949,
+          "actual_total": 11,
+          "absolute_error_total": 1.7779580770650512,
+          "interval_90": [
+            4,
+            15
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.584180031044173,
+            2.072322601530883
+          ],
+          "actual": [
+            1,
+            3
+          ],
+          "predicted_total": 3.656502632575056,
+          "actual_total": 4,
+          "absolute_error_total": 0.34349736742494397,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina"
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "original_predictions_sha256": "ca84a1be99e2b58793b7980d8c998f2ec000054f2504c234264d245f0070d7e8"
+}

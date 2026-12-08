@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 653,
-  "rows": 1306,
+  "matches": 656,
+  "rows": 1312,
   "columns": [
     "match_id",
     "date",
@@ -10344,6 +10344,63 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875029",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882778",
+      "fixture_id": "564769",
+      "espn_event_id": "401882778",
+      "date": "2026-12-07",
+      "league": "La Liga",
+      "round": 15,
+      "home": "Sevilla",
+      "away": "Malaga",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882778/malaga-sevilla",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882778",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875011",
+      "fixture_id": "558506",
+      "espn_event_id": "401875011",
+      "date": "2026-12-07",
+      "league": "Serie A",
+      "round": 14,
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "yellow_home": 5,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 1,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875011",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875107",
+      "fixture_id": "558503",
+      "espn_event_id": "401875107",
+      "date": "2026-12-07",
+      "league": "Serie A",
+      "round": 14,
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 1,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875107",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -10376,8 +10433,8 @@
     },
     {
       "league": "La Liga",
-      "matches": 150,
-      "rows": 300,
+      "matches": 151,
+      "rows": 302,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -10393,7 +10450,7 @@
         "12": 10,
         "13": 10,
         "14": 10,
-        "15": 9,
+        "15": 10,
         "23": 2
       }
     },
@@ -10440,8 +10497,8 @@
     },
     {
       "league": "Serie A",
-      "matches": 138,
-      "rows": 276,
+      "matches": 140,
+      "rows": 280,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -10456,12 +10513,12 @@
         "11": 10,
         "12": 10,
         "13": 10,
-        "14": 8
+        "14": 10
       }
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-06",
+  "date_max": "2026-12-07",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,
