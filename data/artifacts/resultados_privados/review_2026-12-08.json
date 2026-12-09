@@ -1,0 +1,1410 @@
+{
+  "date": "2026-12-08",
+  "reviewed_at": "2026-12-09T11:31:30.724788+00:00",
+  "summary": {
+    "matches": 9,
+    "hits_1x2": 4,
+    "hits_exact": 2,
+    "hits_btts": 8,
+    "mean_absolute_errors": {
+      "goals": 2.277573726327747,
+      "shots": 5.952731922398588,
+      "sot": 2.769306878306879,
+      "fouls": 7.116587301587302,
+      "corners": 1.3132433862433859,
+      "cards": 2.2670511463844796
+    }
+  },
+  "matches": [
+    {
+      "fixture_id": "575413",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "generated_at": "2026-12-07T15:31:50.434000+00:00",
+      "kickoff_utc": "2026-12-08T17:45Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T17:45:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.8201237200614689,
+        0.10521579568340095,
+        0.07466048425513
+      ],
+      "actual_goals": [
+        4,
+        2
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "3-1",
+      "actual_score": "4-2",
+      "hit_exact": false,
+      "btts_probability": 0.6607034679081655,
+      "hit_btts": true,
+      "brier": 0.04900002765502648,
+      "log_loss": 0.198300071981055,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            3.5970995055703656,
+            1.1339050695860766
+          ],
+          "actual": [
+            4,
+            2
+          ],
+          "predicted_total": 4.731004575156442,
+          "actual_total": 6,
+          "absolute_error_total": 1.268995424843558,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.474269841269841,
+            14.706126984126985
+          ],
+          "actual": [
+            25,
+            14
+          ],
+          "predicted_total": 30.180396825396826,
+          "actual_total": 39,
+          "absolute_error_total": 8.819603174603174,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.468380952380953,
+            5.195095238095238
+          ],
+          "actual": [
+            10,
+            6
+          ],
+          "predicted_total": 10.66347619047619,
+          "actual_total": 16,
+          "absolute_error_total": 5.3365238095238094,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.06747619047619,
+            10.759190476190476
+          ],
+          "actual": [
+            12,
+            11
+          ],
+          "predicted_total": 21.826666666666668,
+          "actual_total": 23,
+          "absolute_error_total": 1.173333333333332,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.149777777777778,
+            4.81720634920635
+          ],
+          "actual": [
+            7,
+            3
+          ],
+          "predicted_total": 9.966984126984126,
+          "actual_total": 10,
+          "absolute_error_total": 0.03301587301587361,
+          "interval_90": [
+            4,
+            17
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.9116825396825399,
+            1.8253968253968256
+          ],
+          "actual": [
+            3,
+            1
+          ],
+          "predicted_total": 3.7370793650793654,
+          "actual_total": 4,
+          "absolute_error_total": 0.26292063492063455,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915372/sabah-fk-villarreal"
+    },
+    {
+      "fixture_id": "575414",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Viking FK",
+      "away": "Feyenoord",
+      "generated_at": "2026-12-07T15:31:50.671443+00:00",
+      "kickoff_utc": "2026-12-08T17:45Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T17:45:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.5514838287140128,
+        0.2205921326546418,
+        0.2279240386313454
+      ],
+      "actual_goals": [
+        3,
+        2
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "1-1",
+      "actual_score": "3-2",
+      "hit_exact": false,
+      "btts_probability": 0.6169308209510193,
+      "hit_btts": true,
+      "brier": 0.3017770122801871,
+      "log_loss": 0.5951427630865528,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.0131119615748747,
+            1.2335505758731258
+          ],
+          "actual": [
+            3,
+            2
+          ],
+          "predicted_total": 3.2466625374480005,
+          "actual_total": 5,
+          "absolute_error_total": 1.7533374625519995,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.829126984126983,
+            14.40784126984127
+          ],
+          "actual": [
+            22,
+            21
+          ],
+          "predicted_total": 30.236968253968254,
+          "actual_total": 43,
+          "absolute_error_total": 12.763031746031746,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            6.079380952380951,
+            4.8969523809523805
+          ],
+          "actual": [
+            8,
+            6
+          ],
+          "predicted_total": 10.976333333333333,
+          "actual_total": 14,
+          "absolute_error_total": 3.023666666666667,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.360333333333333,
+            10.685619047619047
+          ],
+          "actual": [
+            15,
+            14
+          ],
+          "predicted_total": 21.04595238095238,
+          "actual_total": 29,
+          "absolute_error_total": 7.954047619047621,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.149777777777778,
+            5.176777777777778
+          ],
+          "actual": [
+            4,
+            5
+          ],
+          "predicted_total": 10.326555555555554,
+          "actual_total": 9,
+          "absolute_error_total": 1.3265555555555544,
+          "interval_90": [
+            4,
+            17
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.6825396825396828,
+            2.034825396825397
+          ],
+          "actual": [
+            1,
+            3
+          ],
+          "predicted_total": 3.71736507936508,
+          "actual_total": 4,
+          "absolute_error_total": 0.28263492063492013,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915290/feyenoord-rotterdam-viking-fk"
+    },
+    {
+      "fixture_id": "575420",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Man United",
+      "away": "RB Leipzig",
+      "generated_at": "2026-12-07T15:31:50.909914+00:00",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.4517467157218607,
+        0.20208954777121618,
+        0.346163736506923
+      ],
+      "actual_goals": [
+        1,
+        1
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 0,
+      "hit_1x2": false,
+      "predicted_score": "2-1",
+      "actual_score": "1-1",
+      "hit_exact": false,
+      "btts_probability": 0.7762813719708013,
+      "hit_btts": true,
+      "brier": 0.9605655174138644,
+      "log_loss": 1.5990443740138178,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.272858846500097,
+            1.9902398009847109
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "predicted_total": 4.263098647484808,
+          "actual_total": 2,
+          "absolute_error_total": 2.2630986474848083,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.1884126984127,
+            13.378126984126984
+          ],
+          "actual": [
+            8,
+            28
+          ],
+          "predicted_total": 28.566539682539684,
+          "actual_total": 36,
+          "absolute_error_total": 7.433460317460316,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            6.13595238095238,
+            4.803380952380952
+          ],
+          "actual": [
+            5,
+            7
+          ],
+          "predicted_total": 10.939333333333332,
+          "actual_total": 12,
+          "absolute_error_total": 1.060666666666668,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.133761904761904,
+            11.419619047619047
+          ],
+          "actual": [
+            17,
+            16
+          ],
+          "predicted_total": 22.55338095238095,
+          "actual_total": 33,
+          "absolute_error_total": 10.446619047619048,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            4.644920634920635,
+            3.9673492063492066
+          ],
+          "actual": [
+            2,
+            5
+          ],
+          "predicted_total": 8.612269841269843,
+          "actual_total": 7,
+          "absolute_error_total": 1.6122698412698426,
+          "interval_90": [
+            3,
+            15
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.8352539682539684,
+            1.8253968253968256
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "predicted_total": 3.660650793650794,
+          "actual_total": 5,
+          "absolute_error_total": 1.339349206349206,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manchester-united"
+    },
+    {
+      "fixture_id": "575419",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "generated_at": "2026-12-07T15:31:51.131842+00:00",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.6054571286435467,
+        0.19404830020469924,
+        0.20049457115175418
+      ],
+      "actual_goals": [
+        0,
+        0
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 0,
+      "hit_1x2": false,
+      "predicted_score": "2-1",
+      "actual_score": "0-0",
+      "hit_exact": false,
+      "btts_probability": 0.6700764667333471,
+      "hit_btts": false,
+      "brier": 1.0563345500895487,
+      "log_loss": 1.639648180779412,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": false
+        },
+        {
+          "line": 1.5,
+          "hit": false
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.383301811702551,
+            1.3304855696339384
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "predicted_total": 3.7137873813364894,
+          "actual_total": 0,
+          "absolute_error_total": 3.7137873813364894,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.723126984126981,
+            13.05284126984127
+          ],
+          "actual": [
+            13,
+            13
+          ],
+          "predicted_total": 28.77596825396825,
+          "actual_total": 26,
+          "absolute_error_total": 2.7759682539682515,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.707380952380952,
+            4.867238095238095
+          ],
+          "actual": [
+            3,
+            4
+          ],
+          "predicted_total": 10.574619047619048,
+          "actual_total": 7,
+          "absolute_error_total": 3.5746190476190485,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.961333333333332,
+            11.372904761904762
+          ],
+          "actual": [
+            21,
+            15
+          ],
+          "predicted_total": 22.334238095238092,
+          "actual_total": 36,
+          "absolute_error_total": 13.665761904761908,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.22620634920635,
+            4.376063492063492
+          ],
+          "actual": [
+            6,
+            4
+          ],
+          "predicted_total": 9.602269841269843,
+          "actual_total": 10,
+          "absolute_error_total": 0.39773015873015716,
+          "interval_90": [
+            4,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.6626825396825398,
+            1.625968253968254
+          ],
+          "actual": [
+            4,
+            5
+          ],
+          "predicted_total": 3.2886507936507936,
+          "actual_total": 9,
+          "absolute_error_total": 5.711349206349206,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": false
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915288/sporting-cp-as-roma"
+    },
+    {
+      "fixture_id": "575418",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Napoli",
+      "away": "Club Brugge KV",
+      "generated_at": "2026-12-07T15:31:51.398024+00:00",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.5993043996763006,
+        0.18510441274177103,
+        0.2155911875819285
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "2-1",
+      "actual_score": "2-1",
+      "hit_exact": true,
+      "btts_probability": 0.7280481847984145,
+      "hit_btts": true,
+      "brier": 0.24130016789823208,
+      "log_loss": 0.5119856301861924,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.5828511701043473,
+            1.5394159401751377
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 4.122267110279485,
+          "actual_total": 3,
+          "absolute_error_total": 1.122267110279485,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            16.028555555555556,
+            15.17584126984127
+          ],
+          "actual": [
+            18,
+            19
+          ],
+          "predicted_total": 31.204396825396827,
+          "actual_total": 37,
+          "absolute_error_total": 5.795603174603173,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            6.069380952380952,
+            5.5249523809523815
+          ],
+          "actual": [
+            7,
+            7
+          ],
+          "predicted_total": 11.594333333333333,
+          "actual_total": 14,
+          "absolute_error_total": 2.405666666666667,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.247047619047617,
+            10.645904761904761
+          ],
+          "actual": [
+            9,
+            7
+          ],
+          "predicted_total": 20.89295238095238,
+          "actual_total": 16,
+          "absolute_error_total": 4.89295238095238,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            4.3787777777777785,
+            4.777777777777779
+          ],
+          "actual": [
+            4,
+            6
+          ],
+          "predicted_total": 9.156555555555556,
+          "actual_total": 10,
+          "absolute_error_total": 0.8434444444444438,
+          "interval_90": [
+            4,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.7491111111111113,
+            1.8153968253968256
+          ],
+          "actual": [
+            3,
+            3
+          ],
+          "predicted_total": 3.564507936507937,
+          "actual_total": 6,
+          "absolute_error_total": 2.435492063492063,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915287/club-brugge-napoli"
+    },
+    {
+      "fixture_id": "575421",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "generated_at": "2026-12-07T15:31:51.618693+00:00",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.35914855684198727,
+        0.2442056814533693,
+        0.3966457617046434
+      ],
+      "actual_goals": [
+        3,
+        3
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 2,
+      "hit_1x2": false,
+      "predicted_score": "1-1",
+      "actual_score": "3-3",
+      "hit_exact": false,
+      "btts_probability": 0.6250412064959269,
+      "hit_btts": true,
+      "brier": 0.8575405981073048,
+      "log_loss": 1.4097444520013591,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.5117554427137496,
+            1.5984256730652582
+          ],
+          "actual": [
+            3,
+            3
+          ],
+          "predicted_total": 3.1101811157790076,
+          "actual_total": 6,
+          "absolute_error_total": 2.8898188842209924,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            13.902841269841272,
+            14.334126984126984
+          ],
+          "actual": [
+            14,
+            23
+          ],
+          "predicted_total": 28.236968253968257,
+          "actual_total": 37,
+          "absolute_error_total": 8.763031746031743,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.13595238095238,
+            5.089238095238095
+          ],
+          "actual": [
+            5,
+            6
+          ],
+          "predicted_total": 10.225190476190475,
+          "actual_total": 11,
+          "absolute_error_total": 0.774809523809525,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            10.609190476190477,
+            11.619047619047619
+          ],
+          "actual": [
+            9,
+            14
+          ],
+          "predicted_total": 22.228238095238098,
+          "actual_total": 23,
+          "absolute_error_total": 0.7717619047619024,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            4.11020634920635,
+            4.578206349206349
+          ],
+          "actual": [
+            5,
+            5
+          ],
+          "predicted_total": 8.688412698412698,
+          "actual_total": 10,
+          "absolute_error_total": 1.311587301587302,
+          "interval_90": [
+            3,
+            15
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.8353968253968256,
+            1.7391111111111113
+          ],
+          "actual": [
+            3,
+            5
+          ],
+          "predicted_total": 3.5745079365079366,
+          "actual_total": 8,
+          "absolute_error_total": 4.425492063492063,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": false
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915289/galatasaray-aek-athens"
+    },
+    {
+      "fixture_id": "575416",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Aston Villa",
+      "away": "Paris SG",
+      "generated_at": "2026-12-07T15:31:51.871324+00:00",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.28351307991367475,
+        0.19102578264544662,
+        0.5254611374408786
+      ],
+      "actual_goals": [
+        1,
+        1
+      ],
+      "actual_outcome": 1,
+      "predicted_outcome": 2,
+      "hit_1x2": false,
+      "predicted_score": "1-2",
+      "actual_score": "1-1",
+      "hit_exact": false,
+      "btts_probability": 0.7819495739497805,
+      "hit_btts": true,
+      "brier": 1.0109283577872117,
+      "log_loss": 1.6553468723730278,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": false
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            1.8766034198021597,
+            2.5422617278750947
+          ],
+          "actual": [
+            1,
+            1
+          ],
+          "predicted_total": 4.418865147677255,
+          "actual_total": 2,
+          "absolute_error_total": 2.4188651476772547,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            16.13912698412698,
+            14.779698412698412
+          ],
+          "actual": [
+            20,
+            13
+          ],
+          "predicted_total": 30.918825396825394,
+          "actual_total": 33,
+          "absolute_error_total": 2.081174603174606,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            6.019952380952381,
+            5.850095238095237
+          ],
+          "actual": [
+            7,
+            1
+          ],
+          "predicted_total": 11.870047619047618,
+          "actual_total": 8,
+          "absolute_error_total": 3.870047619047618,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.353047619047619,
+            10.409761904761904
+          ],
+          "actual": [
+            10,
+            10
+          ],
+          "predicted_total": 21.762809523809523,
+          "actual_total": 20,
+          "absolute_error_total": 1.7628095238095227,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            5.595349206349207,
+            5.016777777777778
+          ],
+          "actual": [
+            7,
+            5
+          ],
+          "predicted_total": 10.612126984126984,
+          "actual_total": 12,
+          "absolute_error_total": 1.3878730158730157,
+          "interval_90": [
+            5,
+            18
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.6259682539682543,
+            1.529825396825397
+          ],
+          "actual": [
+            2,
+            2
+          ],
+          "predicted_total": 3.155793650793651,
+          "actual_total": 4,
+          "absolute_error_total": 0.844206349206349,
+          "interval_90": [
+            1,
+            6
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germain-aston-villa"
+    },
+    {
+      "fixture_id": "575415",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Barcelona",
+      "away": "Man City",
+      "generated_at": "2026-12-07T15:31:52.090831+00:00",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.5988977066228884,
+        0.17174551225996657,
+        0.22935678111714497
+      ],
+      "actual_goals": [
+        2,
+        1
+      ],
+      "actual_outcome": 0,
+      "predicted_outcome": 0,
+      "hit_1x2": true,
+      "predicted_score": "2-1",
+      "actual_score": "2-1",
+      "hit_exact": true,
+      "btts_probability": 0.7976686517488606,
+      "hit_btts": true,
+      "brier": 0.24298410377823473,
+      "log_loss": 0.51266446903465,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": false
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            2.917209586073203,
+            1.8441391048427611
+          ],
+          "actual": [
+            2,
+            1
+          ],
+          "predicted_total": 4.761348690915964,
+          "actual_total": 3,
+          "absolute_error_total": 1.7613486909159644,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            14.560412698412698,
+            13.540698412698411
+          ],
+          "actual": [
+            16,
+            8
+          ],
+          "predicted_total": 28.10111111111111,
+          "actual_total": 24,
+          "absolute_error_total": 4.101111111111109,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.441380952380952,
+            5.029809523809524
+          ],
+          "actual": [
+            6,
+            6
+          ],
+          "predicted_total": 10.471190476190475,
+          "actual_total": 12,
+          "absolute_error_total": 1.5288095238095245,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.831047619047617,
+            11.054761904761904
+          ],
+          "actual": [
+            14,
+            18
+          ],
+          "predicted_total": 22.88580952380952,
+          "actual_total": 32,
+          "absolute_error_total": 9.11419047619048,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            4.435492063492063,
+            4.588206349206349
+          ],
+          "actual": [
+            5,
+            4
+          ],
+          "predicted_total": 9.023698412698412,
+          "actual_total": 9,
+          "absolute_error_total": 0.023698412698411886,
+          "interval_90": [
+            4,
+            15
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.768825396825397,
+            1.9016825396825396
+          ],
+          "actual": [
+            0,
+            2
+          ],
+          "predicted_total": 3.6705079365079367,
+          "actual_total": 2,
+          "absolute_error_total": 1.6705079365079367,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": true
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona"
+    },
+    {
+      "fixture_id": "575417",
+      "date": "2026-12-08",
+      "league": "UEFA Champions League",
+      "home": "Bayern Munich",
+      "away": "Slavia Praha",
+      "generated_at": "2026-12-07T15:31:52.304206+00:00",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "forecast_original_date": "2026-12-08",
+      "forecast_original_kickoff_utc": "2026-12-08T20:00:00+00:00",
+      "schedule_change": null,
+      "probabilities": [
+        0.8877309427282899,
+        0.07422347085000769,
+        0.03804558642170262
+      ],
+      "actual_goals": [
+        3,
+        5
+      ],
+      "actual_outcome": 2,
+      "predicted_outcome": 0,
+      "hit_1x2": false,
+      "predicted_score": "3-0",
+      "actual_score": "3-5",
+      "hit_exact": false,
+      "btts_probability": 0.5535089519208858,
+      "hit_btts": true,
+      "brier": 1.7189316441050462,
+      "log_loss": 3.268970195575674,
+      "goal_lines": [
+        {
+          "line": 0.5,
+          "hit": true
+        },
+        {
+          "line": 1.5,
+          "hit": true
+        },
+        {
+          "line": 2.5,
+          "hit": true
+        },
+        {
+          "line": 3.5,
+          "hit": true
+        }
+      ],
+      "statistics": [
+        {
+          "metric": "goals",
+          "forecast": [
+            3.8620754685782894,
+            0.8312797437825346
+          ],
+          "actual": [
+            3,
+            5
+          ],
+          "predicted_total": 4.693355212360824,
+          "actual_total": 8,
+          "absolute_error_total": 3.3066447876391756,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "shots",
+          "forecast": [
+            15.006126984126983,
+            13.95226984126984
+          ],
+          "actual": [
+            23,
+            7
+          ],
+          "predicted_total": 28.958396825396825,
+          "actual_total": 30,
+          "absolute_error_total": 1.0416031746031749,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "sot",
+          "forecast": [
+            5.657952380952381,
+            4.993095238095238
+          ],
+          "actual": [
+            9,
+            5
+          ],
+          "predicted_total": 10.651047619047619,
+          "actual_total": 14,
+          "absolute_error_total": 3.3489523809523813,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "fouls",
+          "forecast": [
+            11.29647619047619,
+            10.971333333333332
+          ],
+          "actual": [
+            6,
+            2
+          ],
+          "predicted_total": 22.26780952380952,
+          "actual_total": 8,
+          "absolute_error_total": 14.267809523809522,
+          "interval_90": null,
+          "inside_interval": null
+        },
+        {
+          "metric": "corners",
+          "forecast": [
+            4.405777777777778,
+            4.71120634920635
+          ],
+          "actual": [
+            13,
+            1
+          ],
+          "predicted_total": 9.116984126984129,
+          "actual_total": 14,
+          "absolute_error_total": 4.8830158730158715,
+          "interval_90": [
+            4,
+            16
+          ],
+          "inside_interval": true
+        },
+        {
+          "metric": "cards",
+          "forecast": [
+            1.6825396825396828,
+            1.748968253968254
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "predicted_total": 3.431507936507937,
+          "actual_total": 0,
+          "absolute_error_total": 3.431507936507937,
+          "interval_90": [
+            1,
+            7
+          ],
+          "inside_interval": false
+        }
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich"
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "original_predictions_sha256": "aeb52fcd97cc43495f96b287f214e8dddcd6e810a902dd216286e3a1f5aa8b50"
+}

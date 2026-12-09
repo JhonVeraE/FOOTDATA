@@ -1,13 +1,25 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-08T11:32:05.231651+00:00",
+  "updated_at": "2026-12-09T11:31:38.643858+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/CL/standings",
   "tables": {
     "all": [
       {
-        "team": "Real Madrid",
+        "team": "Barcelona",
         "position": 1,
+        "played": 6,
+        "won": 5,
+        "draw": 0,
+        "lost": 1,
+        "points": 15,
+        "goals_for": 20,
+        "goals_against": 8,
+        "goal_difference": 12
+      },
+      {
+        "team": "Real Madrid",
+        "position": 2,
         "played": 5,
         "won": 5,
         "draw": 0,
@@ -19,19 +31,19 @@
       },
       {
         "team": "Paris SG",
-        "position": 2,
-        "played": 5,
+        "position": 3,
+        "played": 6,
         "won": 4,
-        "draw": 1,
+        "draw": 2,
         "lost": 0,
-        "points": 13,
-        "goals_for": 22,
-        "goals_against": 7,
+        "points": 14,
+        "goals_for": 23,
+        "goals_against": 8,
         "goal_difference": 15
       },
       {
         "team": "Como",
-        "position": 3,
+        "position": 4,
         "played": 5,
         "won": 4,
         "draw": 0,
@@ -40,18 +52,6 @@
         "goals_for": 20,
         "goals_against": 6,
         "goal_difference": 14
-      },
-      {
-        "team": "Barcelona",
-        "position": 4,
-        "played": 5,
-        "won": 4,
-        "draw": 0,
-        "lost": 1,
-        "points": 12,
-        "goals_for": 18,
-        "goals_against": 7,
-        "goal_difference": 11
       },
       {
         "team": "Liverpool",
@@ -90,32 +90,44 @@
         "goal_difference": 5
       },
       {
-        "team": "Man City",
-        "position": 8,
-        "played": 5,
-        "won": 3,
-        "draw": 1,
-        "lost": 1,
-        "points": 10,
-        "goals_for": 14,
-        "goals_against": 9,
-        "goal_difference": 5
-      },
-      {
         "team": "Sporting CP",
-        "position": 9,
-        "played": 5,
+        "position": 8,
+        "played": 6,
         "won": 3,
-        "draw": 1,
+        "draw": 2,
         "lost": 1,
-        "points": 10,
+        "points": 11,
         "goals_for": 10,
         "goals_against": 6,
         "goal_difference": 4
       },
       {
-        "team": "Dortmund",
+        "team": "Aston Villa",
+        "position": 9,
+        "played": 6,
+        "won": 3,
+        "draw": 1,
+        "lost": 2,
+        "points": 10,
+        "goals_for": 13,
+        "goals_against": 8,
+        "goal_difference": 5
+      },
+      {
+        "team": "Man City",
         "position": 10,
+        "played": 6,
+        "won": 3,
+        "draw": 1,
+        "lost": 2,
+        "points": 10,
+        "goals_for": 15,
+        "goals_against": 11,
+        "goal_difference": 4
+      },
+      {
+        "team": "Dortmund",
+        "position": 11,
         "played": 5,
         "won": 3,
         "draw": 1,
@@ -126,20 +138,20 @@
         "goal_difference": 2
       },
       {
-        "team": "Aston Villa",
-        "position": 11,
-        "played": 5,
+        "team": "Galatasaray",
+        "position": 12,
+        "played": 6,
         "won": 3,
-        "draw": 0,
+        "draw": 1,
         "lost": 2,
-        "points": 9,
+        "points": 10,
         "goals_for": 12,
-        "goals_against": 7,
-        "goal_difference": 5
+        "goals_against": 12,
+        "goal_difference": 0
       },
       {
         "team": "Inter",
-        "position": 12,
+        "position": 13,
         "played": 5,
         "won": 3,
         "draw": 0,
@@ -151,43 +163,55 @@
       },
       {
         "team": "Club Brugge KV",
-        "position": 13,
-        "played": 5,
-        "won": 3,
-        "draw": 0,
-        "lost": 2,
-        "points": 9,
-        "goals_for": 11,
-        "goals_against": 10,
-        "goal_difference": 1
-      },
-      {
-        "team": "Galatasaray",
         "position": 14,
-        "played": 5,
+        "played": 6,
         "won": 3,
         "draw": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 9,
-        "goals_for": 9,
-        "goals_against": 9,
+        "goals_for": 12,
+        "goals_against": 12,
         "goal_difference": 0
       },
       {
-        "team": "Bayern Munich",
+        "team": "Villarreal",
         "position": 15,
-        "played": 5,
+        "played": 6,
+        "won": 3,
+        "draw": 0,
+        "lost": 3,
+        "points": 9,
+        "goals_for": 13,
+        "goals_against": 16,
+        "goal_difference": -3
+      },
+      {
+        "team": "Bayern Munich",
+        "position": 16,
+        "played": 6,
         "won": 2,
         "draw": 2,
-        "lost": 1,
+        "lost": 2,
         "points": 8,
-        "goals_for": 13,
-        "goals_against": 7,
-        "goal_difference": 6
+        "goals_for": 16,
+        "goals_against": 12,
+        "goal_difference": 4
+      },
+      {
+        "team": "Man United",
+        "position": 17,
+        "played": 6,
+        "won": 2,
+        "draw": 2,
+        "lost": 2,
+        "points": 8,
+        "goals_for": 11,
+        "goals_against": 11,
+        "goal_difference": 0
       },
       {
         "team": "Fenerbahçe",
-        "position": 16,
+        "position": 18,
         "played": 5,
         "won": 2,
         "draw": 2,
@@ -199,7 +223,7 @@
       },
       {
         "team": "Stuttgart",
-        "position": 17,
+        "position": 19,
         "played": 5,
         "won": 2,
         "draw": 1,
@@ -211,7 +235,7 @@
       },
       {
         "team": "Ath Madrid",
-        "position": 18,
+        "position": 20,
         "played": 5,
         "won": 2,
         "draw": 1,
@@ -222,20 +246,44 @@
         "goal_difference": 1
       },
       {
-        "team": "Man United",
-        "position": 19,
-        "played": 5,
+        "team": "Viking FK",
+        "position": 21,
+        "played": 6,
         "won": 2,
         "draw": 1,
-        "lost": 2,
+        "lost": 3,
+        "points": 7,
+        "goals_for": 12,
+        "goals_against": 14,
+        "goal_difference": -2
+      },
+      {
+        "team": "Napoli",
+        "position": 22,
+        "played": 6,
+        "won": 2,
+        "draw": 1,
+        "lost": 3,
         "points": 7,
         "goals_for": 10,
-        "goals_against": 10,
-        "goal_difference": 0
+        "goals_against": 14,
+        "goal_difference": -4
+      },
+      {
+        "team": "RB Leipzig",
+        "position": 23,
+        "played": 6,
+        "won": 2,
+        "draw": 1,
+        "lost": 3,
+        "points": 7,
+        "goals_for": 9,
+        "goals_against": 13,
+        "goal_difference": -4
       },
       {
         "team": "Bodo/Glimt",
-        "position": 20,
+        "position": 24,
         "played": 5,
         "won": 2,
         "draw": 1,
@@ -246,8 +294,20 @@
         "goal_difference": -4
       },
       {
+        "team": "Roma",
+        "position": 25,
+        "played": 6,
+        "won": 1,
+        "draw": 3,
+        "lost": 2,
+        "points": 6,
+        "goals_for": 12,
+        "goals_against": 10,
+        "goal_difference": 2
+      },
+      {
         "team": "LASK",
-        "position": 21,
+        "position": 26,
         "played": 5,
         "won": 2,
         "draw": 0,
@@ -259,7 +319,7 @@
       },
       {
         "team": "FC Porto",
-        "position": 22,
+        "position": 27,
         "played": 5,
         "won": 2,
         "draw": 0,
@@ -270,44 +330,8 @@
         "goal_difference": 0
       },
       {
-        "team": "RB Leipzig",
-        "position": 23,
-        "played": 5,
-        "won": 2,
-        "draw": 0,
-        "lost": 3,
-        "points": 6,
-        "goals_for": 8,
-        "goals_against": 12,
-        "goal_difference": -4
-      },
-      {
-        "team": "Villarreal",
-        "position": 24,
-        "played": 5,
-        "won": 2,
-        "draw": 0,
-        "lost": 3,
-        "points": 6,
-        "goals_for": 9,
-        "goals_against": 14,
-        "goal_difference": -5
-      },
-      {
-        "team": "Roma",
-        "position": 25,
-        "played": 5,
-        "won": 1,
-        "draw": 2,
-        "lost": 2,
-        "points": 5,
-        "goals_for": 12,
-        "goals_against": 10,
-        "goal_difference": 2
-      },
-      {
         "team": "Shakhtar Donetsk",
-        "position": 26,
+        "position": 28,
         "played": 5,
         "won": 1,
         "draw": 1,
@@ -318,32 +342,20 @@
         "goal_difference": -1
       },
       {
-        "team": "Viking FK",
-        "position": 27,
-        "played": 5,
+        "team": "Slavia Praha",
+        "position": 29,
+        "played": 6,
         "won": 1,
         "draw": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 4,
-        "goals_for": 9,
-        "goals_against": 12,
+        "goals_for": 10,
+        "goals_against": 13,
         "goal_difference": -3
       },
       {
-        "team": "Napoli",
-        "position": 28,
-        "played": 5,
-        "won": 1,
-        "draw": 1,
-        "lost": 3,
-        "points": 4,
-        "goals_for": 8,
-        "goals_against": 13,
-        "goal_difference": -5
-      },
-      {
         "team": "Lille",
-        "position": 29,
+        "position": 30,
         "played": 5,
         "won": 1,
         "draw": 1,
@@ -355,7 +367,7 @@
       },
       {
         "team": "PSV",
-        "position": 30,
+        "position": 31,
         "played": 5,
         "won": 1,
         "draw": 1,
@@ -367,43 +379,43 @@
       },
       {
         "team": "AEK Athens",
-        "position": 31,
-        "played": 5,
+        "position": 32,
+        "played": 6,
         "won": 1,
-        "draw": 0,
+        "draw": 1,
         "lost": 4,
-        "points": 3,
-        "goals_for": 5,
-        "goals_against": 12,
+        "points": 4,
+        "goals_for": 8,
+        "goals_against": 15,
         "goal_difference": -7
       },
       {
         "team": "Feyenoord",
-        "position": 32,
-        "played": 5,
-        "won": 1,
-        "draw": 0,
-        "lost": 4,
-        "points": 3,
-        "goals_for": 4,
-        "goals_against": 12,
-        "goal_difference": -8
-      },
-      {
-        "team": "Sabah FK",
         "position": 33,
-        "played": 5,
+        "played": 6,
         "won": 1,
         "draw": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 3,
-        "goals_for": 5,
-        "goals_against": 14,
+        "goals_for": 6,
+        "goals_against": 15,
         "goal_difference": -9
       },
       {
-        "team": "Lens",
+        "team": "Sabah FK",
         "position": 34,
+        "played": 6,
+        "won": 1,
+        "draw": 0,
+        "lost": 5,
+        "points": 3,
+        "goals_for": 7,
+        "goals_against": 18,
+        "goal_difference": -11
+      },
+      {
+        "team": "Lens",
+        "position": 35,
         "played": 5,
         "won": 1,
         "draw": 0,
@@ -412,18 +424,6 @@
         "goals_for": 5,
         "goals_against": 19,
         "goal_difference": -14
-      },
-      {
-        "team": "Slavia Praha",
-        "position": 35,
-        "played": 5,
-        "won": 0,
-        "draw": 1,
-        "lost": 4,
-        "points": 1,
-        "goals_for": 5,
-        "goals_against": 10,
-        "goal_difference": -5
       },
       {
         "team": "Slovan Bratislava",
@@ -452,8 +452,20 @@
         "goal_difference": 8
       },
       {
-        "team": "Como",
+        "team": "Barcelona",
         "position": 2,
+        "played": 3,
+        "won": 3,
+        "draw": 0,
+        "lost": 0,
+        "points": 9,
+        "goals_for": 10,
+        "goals_against": 2,
+        "goal_difference": 8
+      },
+      {
+        "team": "Como",
+        "position": 3,
         "played": 3,
         "won": 3,
         "draw": 0,
@@ -464,8 +476,20 @@
         "goal_difference": 7
       },
       {
+        "team": "Aston Villa",
+        "position": 4,
+        "played": 3,
+        "won": 2,
+        "draw": 1,
+        "lost": 0,
+        "points": 7,
+        "goals_for": 10,
+        "goals_against": 2,
+        "goal_difference": 8
+      },
+      {
         "team": "Paris SG",
-        "position": 3,
+        "position": 5,
         "played": 3,
         "won": 2,
         "draw": 1,
@@ -476,8 +500,32 @@
         "goal_difference": 7
       },
       {
+        "team": "Man United",
+        "position": 6,
+        "played": 3,
+        "won": 2,
+        "draw": 1,
+        "lost": 0,
+        "points": 7,
+        "goals_for": 8,
+        "goals_against": 3,
+        "goal_difference": 5
+      },
+      {
+        "team": "Viking FK",
+        "position": 7,
+        "played": 3,
+        "won": 2,
+        "draw": 1,
+        "lost": 0,
+        "points": 7,
+        "goals_for": 10,
+        "goals_against": 6,
+        "goal_difference": 4
+      },
+      {
         "team": "Bodo/Glimt",
-        "position": 4,
+        "position": 8,
         "played": 3,
         "won": 2,
         "draw": 1,
@@ -488,44 +536,8 @@
         "goal_difference": 2
       },
       {
-        "team": "Aston Villa",
-        "position": 5,
-        "played": 2,
-        "won": 2,
-        "draw": 0,
-        "lost": 0,
-        "points": 6,
-        "goals_for": 9,
-        "goals_against": 1,
-        "goal_difference": 8
-      },
-      {
-        "team": "Barcelona",
-        "position": 6,
-        "played": 2,
-        "won": 2,
-        "draw": 0,
-        "lost": 0,
-        "points": 6,
-        "goals_for": 8,
-        "goals_against": 1,
-        "goal_difference": 7
-      },
-      {
-        "team": "Man United",
-        "position": 7,
-        "played": 2,
-        "won": 2,
-        "draw": 0,
-        "lost": 0,
-        "points": 6,
-        "goals_for": 7,
-        "goals_against": 2,
-        "goal_difference": 5
-      },
-      {
         "team": "Inter",
-        "position": 8,
+        "position": 9,
         "played": 3,
         "won": 2,
         "draw": 0,
@@ -537,7 +549,7 @@
       },
       {
         "team": "Liverpool",
-        "position": 9,
+        "position": 10,
         "played": 2,
         "won": 2,
         "draw": 0,
@@ -549,7 +561,7 @@
       },
       {
         "team": "RB Leipzig",
-        "position": 10,
+        "position": 11,
         "played": 3,
         "won": 2,
         "draw": 0,
@@ -561,7 +573,7 @@
       },
       {
         "team": "Dortmund",
-        "position": 11,
+        "position": 12,
         "played": 2,
         "won": 2,
         "draw": 0,
@@ -573,7 +585,7 @@
       },
       {
         "team": "Betis",
-        "position": 12,
+        "position": 13,
         "played": 2,
         "won": 2,
         "draw": 0,
@@ -585,7 +597,7 @@
       },
       {
         "team": "Ath Madrid",
-        "position": 13,
+        "position": 14,
         "played": 3,
         "won": 2,
         "draw": 0,
@@ -596,8 +608,20 @@
         "goal_difference": 2
       },
       {
+        "team": "Napoli",
+        "position": 15,
+        "played": 3,
+        "won": 2,
+        "draw": 0,
+        "lost": 1,
+        "points": 6,
+        "goals_for": 6,
+        "goals_against": 5,
+        "goal_difference": 1
+      },
+      {
         "team": "Galatasaray",
-        "position": 14,
+        "position": 16,
         "played": 3,
         "won": 2,
         "draw": 0,
@@ -608,8 +632,20 @@
         "goal_difference": 0
       },
       {
+        "team": "Villarreal",
+        "position": 17,
+        "played": 3,
+        "won": 2,
+        "draw": 0,
+        "lost": 1,
+        "points": 6,
+        "goals_for": 7,
+        "goals_against": 9,
+        "goal_difference": -2
+      },
+      {
         "team": "Fenerbahçe",
-        "position": 15,
+        "position": 18,
         "played": 3,
         "won": 1,
         "draw": 2,
@@ -621,23 +657,23 @@
       },
       {
         "team": "Bayern Munich",
-        "position": 16,
-        "played": 2,
+        "position": 19,
+        "played": 3,
         "won": 1,
         "draw": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 4,
-        "goals_for": 7,
-        "goals_against": 2,
-        "goal_difference": 5
+        "goals_for": 10,
+        "goals_against": 7,
+        "goal_difference": 3
       },
       {
-        "team": "Viking FK",
-        "position": 17,
-        "played": 2,
+        "team": "Roma",
+        "position": 20,
+        "played": 3,
         "won": 1,
         "draw": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 4,
         "goals_for": 7,
         "goals_against": 4,
@@ -645,7 +681,7 @@
       },
       {
         "team": "Arsenal",
-        "position": 18,
+        "position": 21,
         "played": 2,
         "won": 1,
         "draw": 1,
@@ -657,7 +693,7 @@
       },
       {
         "team": "Man City",
-        "position": 19,
+        "position": 22,
         "played": 3,
         "won": 1,
         "draw": 1,
@@ -669,7 +705,7 @@
       },
       {
         "team": "Stuttgart",
-        "position": 20,
+        "position": 23,
         "played": 2,
         "won": 1,
         "draw": 1,
@@ -681,7 +717,7 @@
       },
       {
         "team": "Sporting CP",
-        "position": 21,
+        "position": 24,
         "played": 3,
         "won": 1,
         "draw": 1,
@@ -692,20 +728,20 @@
         "goal_difference": 1
       },
       {
-        "team": "Roma",
-        "position": 22,
-        "played": 2,
+        "team": "AEK Athens",
+        "position": 25,
+        "played": 3,
         "won": 1,
-        "draw": 0,
+        "draw": 1,
         "lost": 1,
-        "points": 3,
-        "goals_for": 7,
-        "goals_against": 4,
-        "goal_difference": 3
+        "points": 4,
+        "goals_for": 6,
+        "goals_against": 6,
+        "goal_difference": 0
       },
       {
         "team": "LASK",
-        "position": 23,
+        "position": 26,
         "played": 2,
         "won": 1,
         "draw": 0,
@@ -717,7 +753,7 @@
       },
       {
         "team": "FC Porto",
-        "position": 24,
+        "position": 27,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -728,32 +764,8 @@
         "goal_difference": 0
       },
       {
-        "team": "Napoli",
-        "position": 25,
-        "played": 2,
-        "won": 1,
-        "draw": 0,
-        "lost": 1,
-        "points": 3,
-        "goals_for": 4,
-        "goals_against": 4,
-        "goal_difference": 0
-      },
-      {
-        "team": "AEK Athens",
-        "position": 26,
-        "played": 2,
-        "won": 1,
-        "draw": 0,
-        "lost": 1,
-        "points": 3,
-        "goals_for": 3,
-        "goals_against": 3,
-        "goal_difference": 0
-      },
-      {
         "team": "Shakhtar Donetsk",
-        "position": 27,
+        "position": 28,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -765,7 +777,7 @@
       },
       {
         "team": "Club Brugge KV",
-        "position": 28,
+        "position": 29,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -777,7 +789,7 @@
       },
       {
         "team": "Lille",
-        "position": 29,
+        "position": 30,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -789,7 +801,7 @@
       },
       {
         "team": "Sabah FK",
-        "position": 30,
+        "position": 31,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -801,7 +813,7 @@
       },
       {
         "team": "Feyenoord",
-        "position": 31,
+        "position": 32,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -810,18 +822,6 @@
         "goals_for": 3,
         "goals_against": 6,
         "goal_difference": -3
-      },
-      {
-        "team": "Villarreal",
-        "position": 32,
-        "played": 2,
-        "won": 1,
-        "draw": 0,
-        "lost": 1,
-        "points": 3,
-        "goals_for": 3,
-        "goals_against": 7,
-        "goal_difference": -4
       },
       {
         "team": "PSV",
@@ -874,8 +874,32 @@
     ],
     "away": [
       {
-        "team": "Arsenal",
+        "team": "Paris SG",
         "position": 1,
+        "played": 3,
+        "won": 2,
+        "draw": 1,
+        "lost": 0,
+        "points": 7,
+        "goals_for": 11,
+        "goals_against": 3,
+        "goal_difference": 8
+      },
+      {
+        "team": "Sporting CP",
+        "position": 2,
+        "played": 3,
+        "won": 2,
+        "draw": 1,
+        "lost": 0,
+        "points": 7,
+        "goals_for": 3,
+        "goals_against": 0,
+        "goal_difference": 3
+      },
+      {
+        "team": "Arsenal",
+        "position": 3,
         "played": 3,
         "won": 2,
         "draw": 1,
@@ -886,20 +910,8 @@
         "goal_difference": 2
       },
       {
-        "team": "Paris SG",
-        "position": 2,
-        "played": 2,
-        "won": 2,
-        "draw": 0,
-        "lost": 0,
-        "points": 6,
-        "goals_for": 10,
-        "goals_against": 2,
-        "goal_difference": 8
-      },
-      {
         "team": "Liverpool",
-        "position": 3,
+        "position": 4,
         "played": 3,
         "won": 2,
         "draw": 0,
@@ -911,7 +923,7 @@
       },
       {
         "team": "Barcelona",
-        "position": 4,
+        "position": 5,
         "played": 3,
         "won": 2,
         "draw": 0,
@@ -922,32 +934,8 @@
         "goal_difference": 4
       },
       {
-        "team": "Man City",
-        "position": 5,
-        "played": 2,
-        "won": 2,
-        "draw": 0,
-        "lost": 0,
-        "points": 6,
-        "goals_for": 5,
-        "goals_against": 2,
-        "goal_difference": 3
-      },
-      {
-        "team": "Sporting CP",
-        "position": 6,
-        "played": 2,
-        "won": 2,
-        "draw": 0,
-        "lost": 0,
-        "points": 6,
-        "goals_for": 3,
-        "goals_against": 0,
-        "goal_difference": 3
-      },
-      {
         "team": "Real Madrid",
-        "position": 7,
+        "position": 6,
         "played": 2,
         "won": 2,
         "draw": 0,
@@ -958,20 +946,8 @@
         "goal_difference": 2
       },
       {
-        "team": "Club Brugge KV",
-        "position": 8,
-        "played": 2,
-        "won": 2,
-        "draw": 0,
-        "lost": 0,
-        "points": 6,
-        "goals_for": 6,
-        "goals_against": 4,
-        "goal_difference": 2
-      },
-      {
-        "team": "Betis",
-        "position": 9,
+        "team": "Man City",
+        "position": 7,
         "played": 3,
         "won": 2,
         "draw": 0,
@@ -980,6 +956,30 @@
         "goals_for": 6,
         "goals_against": 4,
         "goal_difference": 2
+      },
+      {
+        "team": "Betis",
+        "position": 8,
+        "played": 3,
+        "won": 2,
+        "draw": 0,
+        "lost": 1,
+        "points": 6,
+        "goals_for": 6,
+        "goals_against": 4,
+        "goal_difference": 2
+      },
+      {
+        "team": "Club Brugge KV",
+        "position": 9,
+        "played": 3,
+        "won": 2,
+        "draw": 0,
+        "lost": 1,
+        "points": 6,
+        "goals_for": 7,
+        "goals_against": 6,
+        "goal_difference": 1
       },
       {
         "team": "Bayern Munich",
@@ -994,8 +994,32 @@
         "goal_difference": 1
       },
       {
-        "team": "Dortmund",
+        "team": "Galatasaray",
         "position": 11,
+        "played": 3,
+        "won": 1,
+        "draw": 1,
+        "lost": 1,
+        "points": 4,
+        "goals_for": 8,
+        "goals_against": 8,
+        "goal_difference": 0
+      },
+      {
+        "team": "Slavia Praha",
+        "position": 12,
+        "played": 3,
+        "won": 1,
+        "draw": 1,
+        "lost": 1,
+        "points": 4,
+        "goals_for": 7,
+        "goals_against": 7,
+        "goal_difference": 0
+      },
+      {
+        "team": "Dortmund",
+        "position": 13,
         "played": 3,
         "won": 1,
         "draw": 1,
@@ -1007,7 +1031,7 @@
       },
       {
         "team": "Como",
-        "position": 12,
+        "position": 14,
         "played": 2,
         "won": 1,
         "draw": 0,
@@ -1019,7 +1043,7 @@
       },
       {
         "team": "Inter",
-        "position": 13,
+        "position": 15,
         "played": 2,
         "won": 1,
         "draw": 0,
@@ -1030,20 +1054,8 @@
         "goal_difference": 2
       },
       {
-        "team": "Galatasaray",
-        "position": 14,
-        "played": 2,
-        "won": 1,
-        "draw": 0,
-        "lost": 1,
-        "points": 3,
-        "goals_for": 5,
-        "goals_against": 5,
-        "goal_difference": 0
-      },
-      {
         "team": "FC Porto",
-        "position": 15,
+        "position": 16,
         "played": 2,
         "won": 1,
         "draw": 0,
@@ -1055,7 +1067,7 @@
       },
       {
         "team": "Villarreal",
-        "position": 16,
+        "position": 17,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -1067,18 +1079,6 @@
       },
       {
         "team": "LASK",
-        "position": 17,
-        "played": 3,
-        "won": 1,
-        "draw": 0,
-        "lost": 2,
-        "points": 3,
-        "goals_for": 3,
-        "goals_against": 4,
-        "goal_difference": -1
-      },
-      {
-        "team": "Stuttgart",
         "position": 18,
         "played": 3,
         "won": 1,
@@ -1090,8 +1090,20 @@
         "goal_difference": -1
       },
       {
-        "team": "Aston Villa",
+        "team": "Stuttgart",
         "position": 19,
+        "played": 3,
+        "won": 1,
+        "draw": 0,
+        "lost": 2,
+        "points": 3,
+        "goals_for": 3,
+        "goals_against": 4,
+        "goal_difference": -1
+      },
+      {
+        "team": "Aston Villa",
+        "position": 20,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -1103,7 +1115,7 @@
       },
       {
         "team": "Lens",
-        "position": 20,
+        "position": 21,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -1115,7 +1127,7 @@
       },
       {
         "team": "PSV",
-        "position": 21,
+        "position": 22,
         "played": 3,
         "won": 1,
         "draw": 0,
@@ -1127,7 +1139,7 @@
       },
       {
         "team": "Fenerbahçe",
-        "position": 22,
+        "position": 23,
         "played": 2,
         "won": 1,
         "draw": 0,
@@ -1139,7 +1151,7 @@
       },
       {
         "team": "Roma",
-        "position": 23,
+        "position": 24,
         "played": 3,
         "won": 0,
         "draw": 2,
@@ -1151,7 +1163,7 @@
       },
       {
         "team": "Ath Madrid",
-        "position": 24,
+        "position": 25,
         "played": 2,
         "won": 0,
         "draw": 1,
@@ -1163,7 +1175,7 @@
       },
       {
         "team": "Shakhtar Donetsk",
-        "position": 25,
+        "position": 26,
         "played": 2,
         "won": 0,
         "draw": 1,
@@ -1172,18 +1184,6 @@
         "goals_for": 1,
         "goals_against": 2,
         "goal_difference": -1
-      },
-      {
-        "team": "Slavia Praha",
-        "position": 26,
-        "played": 2,
-        "won": 0,
-        "draw": 1,
-        "lost": 1,
-        "points": 1,
-        "goals_for": 2,
-        "goals_against": 4,
-        "goal_difference": -2
       },
       {
         "team": "Lille",
@@ -1222,20 +1222,32 @@
         "goal_difference": -5
       },
       {
-        "team": "Feyenoord",
+        "team": "RB Leipzig",
         "position": 30,
-        "played": 2,
+        "played": 3,
+        "won": 0,
+        "draw": 1,
+        "lost": 2,
+        "points": 1,
+        "goals_for": 3,
+        "goals_against": 9,
+        "goal_difference": -6
+      },
+      {
+        "team": "Feyenoord",
+        "position": 31,
+        "played": 3,
         "won": 0,
         "draw": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
-        "goals_for": 1,
-        "goals_against": 6,
-        "goal_difference": -5
+        "goals_for": 3,
+        "goals_against": 9,
+        "goal_difference": -6
       },
       {
         "team": "Bodo/Glimt",
-        "position": 31,
+        "position": 32,
         "played": 2,
         "won": 0,
         "draw": 0,
@@ -1247,23 +1259,11 @@
       },
       {
         "team": "Viking FK",
-        "position": 32,
+        "position": 33,
         "played": 3,
         "won": 0,
         "draw": 0,
         "lost": 3,
-        "points": 0,
-        "goals_for": 2,
-        "goals_against": 8,
-        "goal_difference": -6
-      },
-      {
-        "team": "RB Leipzig",
-        "position": 33,
-        "played": 2,
-        "won": 0,
-        "draw": 0,
-        "lost": 2,
         "points": 0,
         "goals_for": 2,
         "goals_against": 8,
@@ -1284,14 +1284,14 @@
       {
         "team": "Sabah FK",
         "position": 35,
-        "played": 2,
+        "played": 3,
         "won": 0,
         "draw": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
-        "goals_for": 1,
-        "goals_against": 8,
-        "goal_difference": -7
+        "goals_for": 3,
+        "goals_against": 12,
+        "goal_difference": -9
       },
       {
         "team": "Slovan Bratislava",
