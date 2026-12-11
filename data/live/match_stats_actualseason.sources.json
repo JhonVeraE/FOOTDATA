@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-09",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 656,
-  "rows": 1312,
+  "matches": 657,
+  "rows": 1314,
   "columns": [
     "match_id",
     "date",
@@ -10401,6 +10401,25 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875107",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882849",
+      "fixture_id": "564698",
+      "espn_event_id": "401882849",
+      "date": "2026-12-09",
+      "league": "La Liga",
+      "round": 8,
+      "home": "Vallecano",
+      "away": "Ath Bilbao",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882849/athletic-club-rayo-vallecano",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882849",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -10433,8 +10452,8 @@
     },
     {
       "league": "La Liga",
-      "matches": 151,
-      "rows": 302,
+      "matches": 152,
+      "rows": 304,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -10443,7 +10462,7 @@
         "5": 10,
         "6": 10,
         "7": 10,
-        "8": 9,
+        "8": 10,
         "9": 10,
         "10": 10,
         "11": 10,
@@ -10518,7 +10537,7 @@
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-07",
+  "date_max": "2026-12-09",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,
