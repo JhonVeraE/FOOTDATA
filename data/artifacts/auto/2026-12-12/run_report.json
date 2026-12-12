@@ -1,0 +1,424 @@
+{
+  "run_at": "2026-12-12T12:57:50.433945+00:00",
+  "dates": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+  ],
+  "mode": "online",
+  "football_data_key": true,
+  "apply": true,
+  "frozen": {
+    "2026-12-09": "already_frozen",
+    "2026-12-10": "no_forecasts",
+    "2026-12-11": "already_frozen",
+    "2026-12-12": "frozen_from:20261207T153154408501Z.json"
+  },
+  "healthy": true,
+  "events": 35,
+  "finals": 14,
+  "added_matches": [
+    "Bundesliga_2026/27_espn_401884704",
+    "La Liga_2026/27_espn_401882773",
+    "Ligue 1_2026/27_espn_401876375",
+    "Serie A_2026/27_espn_401874775"
+  ],
+  "added_rows": 8,
+  "already_present": [
+    {
+      "match_id": "La Liga_2026/27_espn_401882849",
+      "fixture_id": "564698"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915281",
+      "fixture_id": "575317"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915282",
+      "fixture_id": "575423"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915283",
+      "fixture_id": "575422"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915365",
+      "fixture_id": "575322"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915366",
+      "fixture_id": "575290"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915367",
+      "fixture_id": "575280"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915368",
+      "fixture_id": "575286"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915369",
+      "fixture_id": "575295"
+    },
+    {
+      "match_id": "UEFA Champions League_2026/27_espn_401915370",
+      "fixture_id": "575315"
+    }
+  ],
+  "source_differences": [],
+  "pending": [
+    {
+      "espn_event_id": "401884701",
+      "date": "2026-12-12",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-12T14:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884701/sv-elversberg-sc-paderborn-07",
+      "home": "Paderborn",
+      "away": "Elversberg",
+      "fixture_id": "565884",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401884703",
+      "date": "2026-12-12",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-12T14:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884703/rb-leipzig-fc-cologne",
+      "home": "FC Koln",
+      "away": "RB Leipzig",
+      "fixture_id": "565890",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401884705",
+      "date": "2026-12-12",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-12T17:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884705/eintracht-frankfurt-borussia-monchengladbach",
+      "home": "M'gladbach",
+      "away": "Frankfurt",
+      "fixture_id": "565892",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401884708",
+      "date": "2026-12-12",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-12T14:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884708/1-fc-union-berlin-vfb-stuttgart",
+      "home": "Stuttgart",
+      "away": "Union Berlin",
+      "fixture_id": "565886",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401884709",
+      "date": "2026-12-12",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-12T14:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884709/fc-augsburg-borussia-dortmund",
+      "home": "Dortmund",
+      "away": "Augsburg",
+      "fixture_id": "565887",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401882767",
+      "date": "2026-12-12",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-12T15:15Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882767/rayo-vallecano-villarreal",
+      "home": "Villarreal",
+      "away": "Vallecano",
+      "fixture_id": "564784",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401882770",
+      "date": "2026-12-12",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-12T17:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga",
+      "home": "Malaga",
+      "away": "Barcelona",
+      "fixture_id": "564779",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401882771",
+      "date": "2026-12-12",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-12T13:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882771/alaves-levante",
+      "home": "Levante",
+      "away": "Alaves",
+      "fixture_id": "564782",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401882775",
+      "date": "2026-12-12",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-12T20:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882775/racing-santander-real-betis",
+      "home": "Betis",
+      "away": "Santander",
+      "fixture_id": "564785",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401876370",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-12T16:15Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876370/paris-fc-paris-saint-germain",
+      "home": "Paris SG",
+      "away": "Paris FC",
+      "fixture_id": "559596",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401876371",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-12T19:45Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876371/lens-nice",
+      "home": "Nice",
+      "away": "Lens",
+      "fixture_id": "559595",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401876373",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-12T19:45Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876373/le-mans-le-havre-ac",
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "fixture_id": "559599",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401876374",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-12T19:45Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876374/troyes-brest",
+      "home": "Brest",
+      "away": "Troyes",
+      "fixture_id": "559598",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401876376",
+      "date": "2026-12-12",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-12T19:45Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876376/strasbourg-angers",
+      "home": "Angers",
+      "away": "Strasbourg",
+      "fixture_id": "559597",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401878742",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-12T17:30Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878742/chelsea-manchester-city",
+      "home": "Man City",
+      "away": "Chelsea",
+      "fixture_id": "560689",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401878743",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-12T15:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878743/leeds-united-liverpool",
+      "home": "Liverpool",
+      "away": "Leeds",
+      "fixture_id": "560690",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401878744",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-12T15:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878744/newcastle-united-ipswich-town",
+      "home": "Ipswich",
+      "away": "Newcastle",
+      "fixture_id": "560686",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401879206",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-12T15:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879206/brentford-fulham",
+      "home": "Fulham",
+      "away": "Brentford",
+      "fixture_id": "560691",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401874820",
+      "date": "2026-12-12",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-12T14:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874820/venezia-cagliari",
+      "home": "Cagliari",
+      "away": "Venezia",
+      "fixture_id": "558494",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401874821",
+      "date": "2026-12-12",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-12T19:45Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874821/bologna-como",
+      "home": "Como",
+      "away": "Bologna",
+      "fixture_id": "558490",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    },
+    {
+      "espn_event_id": "401874982",
+      "date": "2026-12-12",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-12T17:00Z",
+      "espn_status": "STATUS_SCHEDULED",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874982/sassuolo-lecce",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "fixture_id": "558492",
+      "provider_status": "SCHEDULED",
+      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
+    }
+  ],
+  "source_errors": [],
+  "espn_only": [
+    "Bundesliga_2026/27_espn_401884704",
+    "La Liga_2026/27_espn_401882773",
+    "Ligue 1_2026/27_espn_401876375",
+    "Serie A_2026/27_espn_401874775"
+  ],
+  "calendar_changed": true,
+  "calendar_issues": [],
+  "reviews": {
+    "2026-12-09": {
+      "ingestion": "sin cambios"
+    },
+    "2026-12-10": {
+      "ingestion": "sin pronósticos congelados"
+    },
+    "2026-12-11": {
+      "ingestion": "actualizado",
+      "review": {
+        "tier_summary": {
+          "selections": 12,
+          "settled": 12,
+          "won": 8,
+          "lost": 4,
+          "unverified": 0,
+          "hit_rate": 0.6666666666666666
+        },
+        "unique_summary": {
+          "selections": 35,
+          "settled": 35,
+          "won": 26,
+          "lost": 9,
+          "unverified": 0,
+          "hit_rate": 0.7428571428571429
+        }
+      }
+    },
+    "2026-12-12": {
+      "ingestion": "sin finales todavía"
+    }
+  },
+  "prospective": {
+    "scored_matches": 413,
+    "accuracy": 0.5447941888619855,
+    "log_loss": 0.975643851997396
+  },
+  "standings_refresh": [
+    {
+      "competition": "La Liga",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Premier League",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Bundesliga",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "Serie A",
+      "status": "refreshed",
+      "teams": 20
+    },
+    {
+      "competition": "Ligue 1",
+      "status": "refreshed",
+      "teams": 18
+    },
+    {
+      "competition": "UEFA Champions League",
+      "status": "refreshed",
+      "teams": 36
+    }
+  ]
+}

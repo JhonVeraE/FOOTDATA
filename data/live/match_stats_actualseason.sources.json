@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-11",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 657,
-  "rows": 1314,
+  "matches": 661,
+  "rows": 1322,
   "columns": [
     "match_id",
     "date",
@@ -10420,6 +10420,82 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882849",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Bundesliga_2026/27_espn_401884704",
+      "fixture_id": "565888",
+      "espn_event_id": "401884704",
+      "date": "2026-12-11",
+      "league": "Bundesliga",
+      "round": 13,
+      "home": "Hamburg",
+      "away": "Schalke 04",
+      "yellow_home": 3,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884704/schalke-04-hamburg-sv",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884704",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882773",
+      "fixture_id": "564783",
+      "espn_event_id": "401882773",
+      "date": "2026-12-11",
+      "league": "La Liga",
+      "round": 16,
+      "home": "Elche",
+      "away": "Sevilla",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882773/sevilla-elche",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882773",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Ligue 1_2026/27_espn_401876375",
+      "fixture_id": "559602",
+      "espn_event_id": "401876375",
+      "date": "2026-12-11",
+      "league": "Ligue 1",
+      "round": 14,
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "yellow_home": 1,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401876375/toulouse-aj-auxerre",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876375",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401874775",
+      "fixture_id": "558491",
+      "espn_event_id": "401874775",
+      "date": "2026-12-11",
+      "league": "Serie A",
+      "round": 15,
+      "home": "Udinese",
+      "away": "Frosinone",
+      "yellow_home": 2,
+      "yellow_away": 5,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874775/frosinone-udinese",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874775",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -10433,8 +10509,8 @@
   "coverage": [
     {
       "league": "Bundesliga",
-      "matches": 108,
-      "rows": 216,
+      "matches": 109,
+      "rows": 218,
       "round_counts": {
         "1": 9,
         "2": 9,
@@ -10447,13 +10523,14 @@
         "9": 9,
         "10": 9,
         "11": 9,
-        "12": 9
+        "12": 9,
+        "13": 1
       }
     },
     {
       "league": "La Liga",
-      "matches": 152,
-      "rows": 304,
+      "matches": 153,
+      "rows": 306,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -10470,13 +10547,14 @@
         "13": 10,
         "14": 10,
         "15": 10,
+        "16": 1,
         "23": 2
       }
     },
     {
       "league": "Ligue 1",
-      "matches": 117,
-      "rows": 234,
+      "matches": 118,
+      "rows": 236,
       "round_counts": {
         "1": 9,
         "2": 9,
@@ -10490,7 +10568,8 @@
         "10": 9,
         "11": 9,
         "12": 9,
-        "13": 9
+        "13": 9,
+        "14": 1
       }
     },
     {
@@ -10516,8 +10595,8 @@
     },
     {
       "league": "Serie A",
-      "matches": 140,
-      "rows": 280,
+      "matches": 141,
+      "rows": 282,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -10532,12 +10611,13 @@
         "11": 10,
         "12": 10,
         "13": 10,
-        "14": 10
+        "14": 10,
+        "15": 1
       }
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-09",
+  "date_max": "2026-12-11",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,

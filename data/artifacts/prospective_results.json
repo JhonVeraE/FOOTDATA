@@ -1,8 +1,8 @@
 {
   "status": "scored",
-  "scored_matches": 409,
-  "accuracy": 0.5476772616136919,
-  "log_loss": 0.9728748883341495,
+  "scored_matches": 413,
+  "accuracy": 0.5447941888619855,
+  "log_loss": 0.975643851997396,
   "rule": "Latest archived prediction generated before kickoff; scores from canonical dated final statistics only.",
   "predictions": [
     {
@@ -5421,6 +5421,21 @@
       "log_loss": 1.1055437163807282
     },
     {
+      "fixture_id": "564783",
+      "date": "2026-12-11",
+      "forecast_original_date": "2026-12-11",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:35.534873+00:00",
+      "probabilities": [
+        0.41059460498931094,
+        0.2622804827626932,
+        0.32712491224799595
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.3383408029498076
+    },
+    {
       "fixture_id": "560668",
       "date": "2026-12-01",
       "forecast_original_date": "2026-12-01",
@@ -6139,6 +6154,51 @@
       "outcome": 1,
       "hit": false,
       "log_loss": 1.3562533732754498
+    },
+    {
+      "fixture_id": "565888",
+      "date": "2026-12-11",
+      "forecast_original_date": "2026-12-11",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:41.417241+00:00",
+      "probabilities": [
+        0.5418399677144198,
+        0.25609156142880884,
+        0.2020684708567714
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 1.5991486743789842
+    },
+    {
+      "fixture_id": "558491",
+      "date": "2026-12-11",
+      "forecast_original_date": "2026-12-11",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:45.256732+00:00",
+      "probabilities": [
+        0.32420175902234516,
+        0.22275700151872477,
+        0.45304123945893016
+      ],
+      "outcome": 2,
+      "hit": true,
+      "log_loss": 0.7917721213094794
+    },
+    {
+      "fixture_id": "559602",
+      "date": "2026-12-11",
+      "forecast_original_date": "2026-12-11",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:47.919771+00:00",
+      "probabilities": [
+        0.33212718823807713,
+        0.2709502789027544,
+        0.3969225328591684
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.305819947619171
     }
   ]
 }
