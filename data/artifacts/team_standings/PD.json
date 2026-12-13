@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-12T12:59:41.042406+00:00",
+  "updated_at": "2026-12-13T11:31:48.198319+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/PD/standings",
   "tables": {
@@ -8,14 +8,14 @@
       {
         "team": "Barcelona",
         "position": 1,
-        "played": 16,
-        "won": 15,
+        "played": 17,
+        "won": 16,
         "draw": 0,
         "lost": 1,
-        "points": 45,
-        "goals_for": 62,
+        "points": 48,
+        "goals_for": 68,
         "goals_against": 18,
-        "goal_difference": 44
+        "goal_difference": 50
       },
       {
         "team": "Real Madrid",
@@ -44,13 +44,13 @@
       {
         "team": "Betis",
         "position": 4,
-        "played": 15,
+        "played": 16,
         "won": 9,
-        "draw": 3,
+        "draw": 4,
         "lost": 3,
-        "points": 30,
-        "goals_for": 27,
-        "goals_against": 22,
+        "points": 31,
+        "goals_for": 28,
+        "goals_against": 23,
         "goal_difference": 5
       },
       {
@@ -66,8 +66,20 @@
         "goal_difference": 5
       },
       {
-        "team": "Ath Bilbao",
+        "team": "Villarreal",
         "position": 6,
+        "played": 16,
+        "won": 7,
+        "draw": 3,
+        "lost": 6,
+        "points": 24,
+        "goals_for": 26,
+        "goals_against": 20,
+        "goal_difference": 6
+      },
+      {
+        "team": "Ath Bilbao",
+        "position": 7,
         "played": 15,
         "won": 6,
         "draw": 5,
@@ -79,7 +91,7 @@
       },
       {
         "team": "Sociedad",
-        "position": 7,
+        "position": 8,
         "played": 16,
         "won": 7,
         "draw": 1,
@@ -90,39 +102,27 @@
         "goal_difference": -8
       },
       {
-        "team": "Villarreal",
-        "position": 8,
-        "played": 15,
-        "won": 6,
-        "draw": 3,
-        "lost": 6,
-        "points": 21,
-        "goals_for": 24,
-        "goals_against": 20,
-        "goal_difference": 4
-      },
-      {
         "team": "Alaves",
         "position": 9,
-        "played": 15,
+        "played": 16,
         "won": 5,
-        "draw": 5,
+        "draw": 6,
         "lost": 5,
-        "points": 20,
-        "goals_for": 22,
-        "goals_against": 21,
+        "points": 21,
+        "goals_for": 25,
+        "goals_against": 24,
         "goal_difference": 1
       },
       {
         "team": "Santander",
         "position": 10,
-        "played": 15,
+        "played": 16,
         "won": 6,
-        "draw": 2,
+        "draw": 3,
         "lost": 7,
-        "points": 20,
-        "goals_for": 24,
-        "goals_against": 35,
+        "points": 21,
+        "goals_for": 25,
+        "goals_against": 36,
         "goal_difference": -11
       },
       {
@@ -152,14 +152,14 @@
       {
         "team": "Vallecano",
         "position": 13,
-        "played": 15,
+        "played": 16,
         "won": 5,
         "draw": 3,
-        "lost": 7,
+        "lost": 8,
         "points": 18,
         "goals_for": 18,
-        "goals_against": 28,
-        "goal_difference": -10
+        "goals_against": 30,
+        "goal_difference": -12
       },
       {
         "team": "Espanol",
@@ -198,8 +198,20 @@
         "goal_difference": -5
       },
       {
-        "team": "Getafe",
+        "team": "Levante",
         "position": 17,
+        "played": 16,
+        "won": 2,
+        "draw": 7,
+        "lost": 7,
+        "points": 13,
+        "goals_for": 22,
+        "goals_against": 30,
+        "goal_difference": -8
+      },
+      {
+        "team": "Getafe",
+        "position": 18,
         "played": 15,
         "won": 3,
         "draw": 4,
@@ -208,18 +220,6 @@
         "goals_for": 8,
         "goals_against": 24,
         "goal_difference": -16
-      },
-      {
-        "team": "Levante",
-        "position": 18,
-        "played": 15,
-        "won": 2,
-        "draw": 6,
-        "lost": 7,
-        "points": 12,
-        "goals_for": 19,
-        "goals_against": 27,
-        "goal_difference": -8
       },
       {
         "team": "Elche",
@@ -236,14 +236,14 @@
       {
         "team": "Malaga",
         "position": 20,
-        "played": 15,
+        "played": 16,
         "won": 0,
         "draw": 5,
-        "lost": 10,
+        "lost": 11,
         "points": 5,
         "goals_for": 13,
-        "goals_against": 34,
-        "goal_difference": -21
+        "goals_against": 40,
+        "goal_difference": -27
       }
     ],
     "home": [
@@ -272,8 +272,20 @@
         "goal_difference": 14
       },
       {
-        "team": "Osasuna",
+        "team": "Betis",
         "position": 3,
+        "played": 8,
+        "won": 5,
+        "draw": 1,
+        "lost": 2,
+        "points": 16,
+        "goals_for": 13,
+        "goals_against": 10,
+        "goal_difference": 3
+      },
+      {
+        "team": "Osasuna",
+        "position": 4,
         "played": 8,
         "won": 4,
         "draw": 3,
@@ -282,18 +294,6 @@
         "goals_for": 8,
         "goals_against": 4,
         "goal_difference": 4
-      },
-      {
-        "team": "Betis",
-        "position": 4,
-        "played": 7,
-        "won": 5,
-        "draw": 0,
-        "lost": 2,
-        "points": 15,
-        "goals_for": 12,
-        "goals_against": 9,
-        "goal_difference": 3
       },
       {
         "team": "Alaves",
@@ -344,8 +344,20 @@
         "goal_difference": 6
       },
       {
-        "team": "Vallecano",
+        "team": "Villarreal",
         "position": 9,
+        "played": 8,
+        "won": 4,
+        "draw": 1,
+        "lost": 3,
+        "points": 13,
+        "goals_for": 13,
+        "goals_against": 8,
+        "goal_difference": 5
+      },
+      {
+        "team": "Vallecano",
+        "position": 10,
         "played": 8,
         "won": 4,
         "draw": 1,
@@ -357,7 +369,7 @@
       },
       {
         "team": "Sociedad",
-        "position": 10,
+        "position": 11,
         "played": 8,
         "won": 4,
         "draw": 1,
@@ -369,7 +381,7 @@
       },
       {
         "team": "Ath Bilbao",
-        "position": 11,
+        "position": 12,
         "played": 8,
         "won": 3,
         "draw": 3,
@@ -381,7 +393,7 @@
       },
       {
         "team": "Getafe",
-        "position": 12,
+        "position": 13,
         "played": 8,
         "won": 3,
         "draw": 3,
@@ -390,18 +402,6 @@
         "goals_for": 8,
         "goals_against": 10,
         "goal_difference": -2
-      },
-      {
-        "team": "Villarreal",
-        "position": 13,
-        "played": 7,
-        "won": 3,
-        "draw": 1,
-        "lost": 3,
-        "points": 10,
-        "goals_for": 11,
-        "goals_against": 8,
-        "goal_difference": 3
       },
       {
         "team": "Celta",
@@ -416,8 +416,20 @@
         "goal_difference": 2
       },
       {
-        "team": "La Coruna",
+        "team": "Levante",
         "position": 15,
+        "played": 8,
+        "won": 2,
+        "draw": 3,
+        "lost": 3,
+        "points": 9,
+        "goals_for": 18,
+        "goals_against": 19,
+        "goal_difference": -1
+      },
+      {
+        "team": "La Coruna",
+        "position": 16,
         "played": 7,
         "won": 2,
         "draw": 3,
@@ -426,18 +438,6 @@
         "goals_for": 9,
         "goals_against": 11,
         "goal_difference": -2
-      },
-      {
-        "team": "Levante",
-        "position": 16,
-        "played": 7,
-        "won": 2,
-        "draw": 2,
-        "lost": 3,
-        "points": 8,
-        "goals_for": 15,
-        "goals_against": 16,
-        "goal_difference": -1
       },
       {
         "team": "Espanol",
@@ -452,20 +452,8 @@
         "goal_difference": -1
       },
       {
-        "team": "Malaga",
-        "position": 18,
-        "played": 7,
-        "won": 0,
-        "draw": 3,
-        "lost": 4,
-        "points": 3,
-        "goals_for": 9,
-        "goals_against": 16,
-        "goal_difference": -7
-      },
-      {
         "team": "Valencia",
-        "position": 19,
+        "position": 18,
         "played": 8,
         "won": 0,
         "draw": 3,
@@ -474,6 +462,18 @@
         "goals_for": 4,
         "goals_against": 15,
         "goal_difference": -11
+      },
+      {
+        "team": "Malaga",
+        "position": 19,
+        "played": 8,
+        "won": 0,
+        "draw": 3,
+        "lost": 5,
+        "points": 3,
+        "goals_for": 9,
+        "goals_against": 22,
+        "goal_difference": -13
       },
       {
         "team": "Elche",
@@ -492,14 +492,14 @@
       {
         "team": "Barcelona",
         "position": 1,
-        "played": 7,
-        "won": 7,
+        "played": 8,
+        "won": 8,
         "draw": 0,
         "lost": 0,
-        "points": 21,
-        "goals_for": 29,
+        "points": 24,
+        "goals_for": 35,
         "goals_against": 7,
-        "goal_difference": 22
+        "goal_difference": 28
       },
       {
         "team": "Ath Madrid",
@@ -636,38 +636,38 @@
       {
         "team": "Alaves",
         "position": 13,
-        "played": 7,
+        "played": 8,
         "won": 1,
-        "draw": 3,
+        "draw": 4,
         "lost": 3,
-        "points": 6,
-        "goals_for": 6,
-        "goals_against": 12,
+        "points": 7,
+        "goals_for": 9,
+        "goals_against": 15,
         "goal_difference": -6
       },
       {
         "team": "Santander",
         "position": 14,
-        "played": 7,
+        "played": 8,
         "won": 2,
-        "draw": 0,
+        "draw": 1,
         "lost": 5,
-        "points": 6,
-        "goals_for": 9,
-        "goals_against": 20,
+        "points": 7,
+        "goals_for": 10,
+        "goals_against": 21,
         "goal_difference": -11
       },
       {
         "team": "Vallecano",
         "position": 15,
-        "played": 7,
+        "played": 8,
         "won": 1,
         "draw": 2,
-        "lost": 4,
+        "lost": 5,
         "points": 5,
         "goals_for": 7,
-        "goals_against": 14,
-        "goal_difference": -7
+        "goals_against": 16,
+        "goal_difference": -9
       },
       {
         "team": "Levante",
