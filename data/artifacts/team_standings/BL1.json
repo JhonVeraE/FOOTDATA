@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-13T11:31:49.808946+00:00",
+  "updated_at": "2026-12-14T11:32:03.622265+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/BL1/standings",
   "tables": {
@@ -18,40 +18,40 @@
         "goal_difference": 12
       },
       {
-        "team": "Bayern Munich",
-        "position": 2,
-        "played": 12,
-        "won": 7,
-        "draw": 5,
-        "lost": 0,
-        "points": 26,
-        "goals_for": 31,
-        "goals_against": 10,
-        "goal_difference": 21
-      },
-      {
         "team": "Leverkusen",
-        "position": 3,
-        "played": 12,
-        "won": 8,
+        "position": 2,
+        "played": 13,
+        "won": 9,
         "draw": 1,
         "lost": 3,
-        "points": 25,
-        "goals_for": 29,
+        "points": 28,
+        "goals_for": 32,
         "goals_against": 19,
-        "goal_difference": 10
+        "goal_difference": 13
       },
       {
         "team": "Freiburg",
-        "position": 4,
-        "played": 12,
-        "won": 7,
+        "position": 3,
+        "played": 13,
+        "won": 8,
         "draw": 3,
         "lost": 2,
-        "points": 24,
-        "goals_for": 24,
+        "points": 27,
+        "goals_for": 28,
+        "goals_against": 14,
+        "goal_difference": 14
+      },
+      {
+        "team": "Bayern Munich",
+        "position": 4,
+        "played": 13,
+        "won": 7,
+        "draw": 5,
+        "lost": 1,
+        "points": 26,
+        "goals_for": 32,
         "goals_against": 13,
-        "goal_difference": 11
+        "goal_difference": 19
       },
       {
         "team": "RB Leipzig",
@@ -80,14 +80,14 @@
       {
         "team": "Werder Bremen",
         "position": 7,
-        "played": 12,
+        "played": 13,
         "won": 5,
         "draw": 4,
-        "lost": 3,
+        "lost": 4,
         "points": 19,
         "goals_for": 25,
-        "goals_against": 20,
-        "goal_difference": 5
+        "goals_against": 23,
+        "goal_difference": 2
       },
       {
         "team": "Elversberg",
@@ -140,18 +140,30 @@
       {
         "team": "Mainz",
         "position": 12,
-        "played": 12,
+        "played": 13,
         "won": 5,
         "draw": 1,
-        "lost": 6,
+        "lost": 7,
         "points": 16,
-        "goals_for": 24,
+        "goals_for": 25,
+        "goals_against": 28,
+        "goal_difference": -3
+      },
+      {
+        "team": "Hoffenheim",
+        "position": 13,
+        "played": 13,
+        "won": 5,
+        "draw": 1,
+        "lost": 7,
+        "points": 16,
+        "goals_for": 20,
         "goals_against": 24,
-        "goal_difference": 0
+        "goal_difference": -4
       },
       {
         "team": "Hamburg",
-        "position": 13,
+        "position": 14,
         "played": 13,
         "won": 5,
         "draw": 1,
@@ -163,7 +175,7 @@
       },
       {
         "team": "Paderborn",
-        "position": 14,
+        "position": 15,
         "played": 13,
         "won": 3,
         "draw": 4,
@@ -172,18 +184,6 @@
         "goals_for": 17,
         "goals_against": 21,
         "goal_difference": -4
-      },
-      {
-        "team": "Hoffenheim",
-        "position": 15,
-        "played": 12,
-        "won": 4,
-        "draw": 1,
-        "lost": 7,
-        "points": 13,
-        "goals_for": 17,
-        "goals_against": 23,
-        "goal_difference": -6
       },
       {
         "team": "Schalke 04",
@@ -284,20 +284,8 @@
         "goal_difference": 9
       },
       {
-        "team": "Werder Bremen",
-        "position": 6,
-        "played": 6,
-        "won": 4,
-        "draw": 2,
-        "lost": 0,
-        "points": 14,
-        "goals_for": 17,
-        "goals_against": 8,
-        "goal_difference": 9
-      },
-      {
         "team": "FC Koln",
-        "position": 7,
+        "position": 6,
         "played": 7,
         "won": 4,
         "draw": 2,
@@ -306,6 +294,18 @@
         "goals_for": 16,
         "goals_against": 7,
         "goal_difference": 9
+      },
+      {
+        "team": "Werder Bremen",
+        "position": 7,
+        "played": 7,
+        "won": 4,
+        "draw": 2,
+        "lost": 1,
+        "points": 14,
+        "goals_for": 17,
+        "goals_against": 11,
+        "goal_difference": 6
       },
       {
         "team": "Frankfurt",
@@ -344,8 +344,20 @@
         "goal_difference": 6
       },
       {
-        "team": "Paderborn",
+        "team": "Hoffenheim",
         "position": 11,
+        "played": 7,
+        "won": 4,
+        "draw": 0,
+        "lost": 3,
+        "points": 12,
+        "goals_for": 14,
+        "goals_against": 13,
+        "goal_difference": 1
+      },
+      {
+        "team": "Paderborn",
+        "position": 12,
         "played": 7,
         "won": 3,
         "draw": 1,
@@ -357,7 +369,7 @@
       },
       {
         "team": "Stuttgart",
-        "position": 12,
+        "position": 13,
         "played": 6,
         "won": 3,
         "draw": 1,
@@ -369,7 +381,7 @@
       },
       {
         "team": "Hamburg",
-        "position": 13,
+        "position": 14,
         "played": 6,
         "won": 3,
         "draw": 1,
@@ -378,18 +390,6 @@
         "goals_for": 7,
         "goals_against": 10,
         "goal_difference": -3
-      },
-      {
-        "team": "Hoffenheim",
-        "position": 14,
-        "played": 6,
-        "won": 3,
-        "draw": 0,
-        "lost": 3,
-        "points": 9,
-        "goals_for": 11,
-        "goals_against": 12,
-        "goal_difference": -1
       },
       {
         "team": "Union Berlin",
@@ -406,14 +406,14 @@
       {
         "team": "Mainz",
         "position": 16,
-        "played": 6,
+        "played": 7,
         "won": 1,
         "draw": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 4,
-        "goals_for": 9,
-        "goals_against": 13,
-        "goal_difference": -4
+        "goals_for": 10,
+        "goals_against": 17,
+        "goal_difference": -7
       },
       {
         "team": "Schalke 04",
@@ -454,8 +454,32 @@
         "goal_difference": 4
       },
       {
-        "team": "Mainz",
+        "team": "Freiburg",
         "position": 2,
+        "played": 6,
+        "won": 4,
+        "draw": 1,
+        "lost": 1,
+        "points": 13,
+        "goals_for": 11,
+        "goals_against": 6,
+        "goal_difference": 5
+      },
+      {
+        "team": "Leverkusen",
+        "position": 3,
+        "played": 7,
+        "won": 4,
+        "draw": 1,
+        "lost": 2,
+        "points": 13,
+        "goals_for": 15,
+        "goals_against": 13,
+        "goal_difference": 2
+      },
+      {
+        "team": "Mainz",
+        "position": 4,
         "played": 6,
         "won": 4,
         "draw": 0,
@@ -467,39 +491,15 @@
       },
       {
         "team": "Bayern Munich",
-        "position": 3,
-        "played": 6,
+        "position": 5,
+        "played": 7,
         "won": 3,
         "draw": 3,
-        "lost": 0,
-        "points": 12,
-        "goals_for": 9,
-        "goals_against": 5,
-        "goal_difference": 4
-      },
-      {
-        "team": "Freiburg",
-        "position": 4,
-        "played": 5,
-        "won": 3,
-        "draw": 1,
         "lost": 1,
-        "points": 10,
-        "goals_for": 7,
-        "goals_against": 5,
+        "points": 12,
+        "goals_for": 10,
+        "goals_against": 8,
         "goal_difference": 2
-      },
-      {
-        "team": "Leverkusen",
-        "position": 5,
-        "played": 6,
-        "won": 3,
-        "draw": 1,
-        "lost": 2,
-        "points": 10,
-        "goals_for": 12,
-        "goals_against": 13,
-        "goal_difference": -1
       },
       {
         "team": "Frankfurt",
