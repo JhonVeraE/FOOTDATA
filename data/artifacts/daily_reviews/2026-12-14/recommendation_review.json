@@ -1,0 +1,924 @@
+{
+  "date": "2026-12-14",
+  "reviewed_at": "2026-12-15T11:32:15.108082+00:00",
+  "frozen_shortlist_sha256": "4ff515c0f81fc0a519642ea32264926290844617f1431a922812c94e1320d237",
+  "matches": [
+    {
+      "fixture_id": "564778",
+      "home": "Espanol",
+      "away": "Celta",
+      "metrics": {
+        "goals": [
+          1,
+          1
+        ],
+        "shots": [
+          21,
+          13
+        ],
+        "sot": [
+          6,
+          4
+        ],
+        "fouls": [
+          18,
+          13
+        ],
+        "corners": [
+          11,
+          7
+        ],
+        "cards": [
+          1,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882772/celta-vigo-espanyol"
+    },
+    {
+      "fixture_id": "560684",
+      "home": "Hull",
+      "away": "Tottenham",
+      "metrics": {
+        "goals": [
+          2,
+          0
+        ],
+        "shots": [
+          11,
+          21
+        ],
+        "sot": [
+          5,
+          6
+        ],
+        "fouls": [
+          14,
+          9
+        ],
+        "corners": [
+          5,
+          12
+        ],
+        "cards": [
+          4,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city"
+    },
+    {
+      "fixture_id": "558497",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "metrics": {
+        "goals": [
+          3,
+          0
+        ],
+        "shots": [
+          20,
+          12
+        ],
+        "sot": [
+          8,
+          3
+        ],
+        "fouls": [
+          10,
+          11
+        ],
+        "corners": [
+          5,
+          3
+        ],
+        "cards": [
+          1,
+          1
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875032/genoa-atalanta"
+    },
+    {
+      "fixture_id": "558496",
+      "home": "Juventus",
+      "away": "Monza",
+      "metrics": {
+        "goals": [
+          1,
+          2
+        ],
+        "shots": [
+          13,
+          5
+        ],
+        "sot": [
+          3,
+          2
+        ],
+        "fouls": [
+          7,
+          9
+        ],
+        "corners": [
+          3,
+          2
+        ],
+        "cards": [
+          1,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874783/monza-juventus"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "564778",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Espanol – Celta",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.7826757736969472,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Espanol – Celta",
+      "market": "Doble oportunidad",
+      "label": "Espanol o empate",
+      "probability": 0.6560497611782448,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "shots:away:under:11.5:",
+      "match": "Espanol – Celta",
+      "market": "Remates",
+      "label": "Celta: menos de 11,5 remates",
+      "probability": 0.6162074476756497,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 21,
+      "actual_away": 13,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Hull – Tottenham",
+      "market": "Hándicap de goles",
+      "label": "Tottenham +1,5",
+      "probability": 0.7900164297821635,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "shots:total:under:28.5:",
+      "match": "Hull – Tottenham",
+      "market": "Remates",
+      "label": "Menos de 28,5 remates totales",
+      "probability": 0.6920641932827105,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 21,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "goals:total:under:2.5:",
+      "match": "Hull – Tottenham",
+      "market": "Goles",
+      "label": "Menos de 2,5 goles",
+      "probability": 0.5133837591849326,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7661627773191206,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 0,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "fouls:away:under:11.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Faltas",
+      "label": "Genoa: menos de 11,5 faltas",
+      "probability": 0.7293305321255827,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 10,
+      "actual_away": 11,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "corners:away:over:2.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Córners",
+      "label": "Genoa: más de 2,5 córners",
+      "probability": 0.642188494904187,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 3,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Juventus – Monza",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.8088747306777803,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "result:total:home:None:",
+      "match": "Juventus – Monza",
+      "market": "Resultado 1X2",
+      "label": "Gana Juventus",
+      "probability": 0.6736005879228038,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "shots:home:under:19.5:",
+      "match": "Juventus – Monza",
+      "market": "Remates",
+      "label": "Juventus: menos de 19,5 remates",
+      "probability": 0.5148094015893372,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 13,
+      "actual_away": 5,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "564778",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Espanol – Celta",
+      "market": "Doble oportunidad",
+      "label": "Espanol o empate",
+      "probability": 0.6560497611782448,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Espanol – Celta",
+      "market": "Goles",
+      "label": "Celta: menos de 1,5 goles",
+      "probability": 0.6758417438624559,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "result_goals:total:1X:3.5:under",
+      "match": "Espanol – Celta",
+      "market": "Resultado y goles",
+      "label": "Espanol o empate y menos de 3,5 goles",
+      "probability": 0.5159206384919557,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "shots:home:over:9.5:",
+      "match": "Espanol – Celta",
+      "market": "Remates",
+      "label": "Espanol: más de 9,5 remates",
+      "probability": 0.7317487800844985,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 21,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "sot:total:under:8.5:",
+      "match": "Espanol – Celta",
+      "market": "Tiros al arco",
+      "label": "Menos de 8,5 tiros al arco totales",
+      "probability": 0.5820315405901738,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 6,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "fouls:total:under:30.5:",
+      "match": "Espanol – Celta",
+      "market": "Faltas",
+      "label": "Menos de 30,5 faltas totales",
+      "probability": 0.7866820432941164,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 18,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "corners:away:over:2.5:",
+      "match": "Espanol – Celta",
+      "market": "Córners",
+      "label": "Celta: más de 2,5 córners",
+      "probability": 0.7073110213361532,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 11,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Espanol – Celta",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.7826757736969472,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "564778",
+      "selection_id": "shots:away:under:11.5:",
+      "match": "Espanol – Celta",
+      "market": "Remates",
+      "label": "Celta: menos de 11,5 remates",
+      "probability": 0.6162074476756497,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 21,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Hull – Tottenham",
+      "market": "Doble oportunidad",
+      "label": "Tottenham o empate",
+      "probability": 0.5714005140907007,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Hull – Tottenham",
+      "market": "Hándicap de goles",
+      "label": "Tottenham +1,5",
+      "probability": 0.7900164297821635,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "goals:total:under:2.5:",
+      "match": "Hull – Tottenham",
+      "market": "Goles",
+      "label": "Menos de 2,5 goles",
+      "probability": 0.5133837591849326,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "result_goals:total:1X:3.5:under",
+      "match": "Hull – Tottenham",
+      "market": "Resultado y goles",
+      "label": "Hull o empate y menos de 3,5 goles",
+      "probability": 0.5077687208240863,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "shots:away:under:15.5:",
+      "match": "Hull – Tottenham",
+      "market": "Remates",
+      "label": "Tottenham: menos de 15,5 remates",
+      "probability": 0.6770948442239553,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 21
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "sot:home:under:5.5:",
+      "match": "Hull – Tottenham",
+      "market": "Tiros al arco",
+      "label": "Hull: menos de 5,5 tiros al arco",
+      "probability": 0.7611658143089621,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 5,
+      "actual_away": 6
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "fouls:home:over:9.5:",
+      "match": "Hull – Tottenham",
+      "market": "Faltas",
+      "label": "Hull: más de 9,5 faltas",
+      "probability": 0.7641341513967205,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 14,
+      "actual_away": 9
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "corners:total:over:6.5:",
+      "match": "Hull – Tottenham",
+      "market": "Córners",
+      "label": "Más de 6,5 córners",
+      "probability": 0.8198635978571868,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 12
+    },
+    {
+      "fixture_id": "560684",
+      "selection_id": "shots:total:under:28.5:",
+      "match": "Hull – Tottenham",
+      "market": "Remates",
+      "label": "Menos de 28,5 remates totales",
+      "probability": 0.6920641932827105,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 21
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Atalanta – Genoa",
+      "market": "Doble oportunidad",
+      "label": "Atalanta o empate",
+      "probability": 0.7909009481029377,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Hándicap de goles",
+      "label": "Genoa +1,5",
+      "probability": 0.6867743081845546,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7661627773191206,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "result_goals:total:1X:1.5:over",
+      "match": "Atalanta – Genoa",
+      "market": "Resultado y goles",
+      "label": "Atalanta o empate y más de 1,5 goles",
+      "probability": 0.6183769123155851,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "shots:home:under:25.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Remates",
+      "label": "Atalanta: menos de 25,5 remates",
+      "probability": 0.807118830733612,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 20,
+      "actual_away": 12
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "sot:away:over:2.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Tiros al arco",
+      "label": "Genoa: más de 2,5 tiros al arco",
+      "probability": 0.6432272177057654,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 8,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "fouls:away:under:10.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Faltas",
+      "label": "Genoa: menos de 10,5 faltas",
+      "probability": 0.6341114113064992,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 10,
+      "actual_away": 11
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "corners:home:under:8.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Córners",
+      "label": "Atalanta: menos de 8,5 córners",
+      "probability": 0.7018252388182122,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "fouls:away:under:11.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Faltas",
+      "label": "Genoa: menos de 11,5 faltas",
+      "probability": 0.7293305321255827,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 10,
+      "actual_away": 11
+    },
+    {
+      "fixture_id": "558497",
+      "selection_id": "corners:away:over:2.5:",
+      "match": "Atalanta – Genoa",
+      "market": "Córners",
+      "label": "Genoa: más de 2,5 córners",
+      "probability": 0.642188494904187,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "result:total:home:None:",
+      "match": "Juventus – Monza",
+      "market": "Resultado 1X2",
+      "label": "Gana Juventus",
+      "probability": 0.6736005879228038,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Juventus – Monza",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.8088747306777803,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "result_goals:total:home:1.5:over",
+      "match": "Juventus – Monza",
+      "market": "Resultado y goles",
+      "label": "Gana Juventus y más de 1,5 goles",
+      "probability": 0.5761991717047148,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "shots:home:under:19.5:",
+      "match": "Juventus – Monza",
+      "market": "Remates",
+      "label": "Juventus: menos de 19,5 remates",
+      "probability": 0.5148094015893372,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 13,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "sot:home:under:8.5:",
+      "match": "Juventus – Monza",
+      "market": "Tiros al arco",
+      "label": "Juventus: menos de 8,5 tiros al arco",
+      "probability": 0.6565839845727852,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "fouls:home:under:14.5:",
+      "match": "Juventus – Monza",
+      "market": "Faltas",
+      "label": "Juventus: menos de 14,5 faltas",
+      "probability": 0.8319140991510272,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 7,
+      "actual_away": 9
+    },
+    {
+      "fixture_id": "558496",
+      "selection_id": "corners:total:under:13.5:",
+      "match": "Juventus – Monza",
+      "market": "Córners",
+      "label": "Menos de 13,5 córners",
+      "probability": 0.7919033099263604,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 3,
+      "actual_away": 2
+    }
+  ],
+  "tier_summary": {
+    "selections": 12,
+    "settled": 12,
+    "won": 8,
+    "lost": 4,
+    "unverified": 0,
+    "hit_rate": 0.6666666666666666
+  },
+  "unique_summary": {
+    "selections": 35,
+    "settled": 35,
+    "won": 24,
+    "lost": 11,
+    "unverified": 0,
+    "hit_rate": 0.6857142857142857
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 4,
+      "settled": 4,
+      "won": 3,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.75
+    },
+    "Normal": {
+      "selections": 4,
+      "settled": 4,
+      "won": 2,
+      "lost": 2,
+      "unverified": 0,
+      "hit_rate": 0.5
+    },
+    "Arriesgada": {
+      "selections": 4,
+      "settled": 4,
+      "won": 3,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.75
+    }
+  },
+  "parlays": [
+    {
+      "size": 3,
+      "status": "lost",
+      "probability_before_match": 0.5001488594449848,
+      "legs": [
+        {
+          "fixture_id": "564778",
+          "selection_id": "goals:total:under:3.5:",
+          "match": "Espanol – Celta",
+          "market": "Goles",
+          "label": "Menos de 3,5 goles",
+          "probability": 0.7826757736969472,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "goals",
+          "actual_home": 1,
+          "actual_away": 1
+        },
+        {
+          "fixture_id": "560684",
+          "selection_id": "handicap:total:away:1.5:",
+          "match": "Hull – Tottenham",
+          "market": "Hándicap de goles",
+          "label": "Tottenham +1,5",
+          "probability": 0.7900164297821635,
+          "status": "lost",
+          "hit": false,
+          "actual_metric": "goals",
+          "actual_home": 2,
+          "actual_away": 0
+        },
+        {
+          "fixture_id": "558496",
+          "selection_id": "goals:total:over:1.5:",
+          "match": "Juventus – Monza",
+          "market": "Goles",
+          "label": "Más de 1,5 goles",
+          "probability": 0.8088747306777803,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "goals",
+          "actual_home": 1,
+          "actual_away": 2
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "status": "lost",
+      "probability_before_match": 0.38319543922536003,
+      "legs": [
+        {
+          "fixture_id": "564778",
+          "selection_id": "goals:total:under:3.5:",
+          "match": "Espanol – Celta",
+          "market": "Goles",
+          "label": "Menos de 3,5 goles",
+          "probability": 0.7826757736969472,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "goals",
+          "actual_home": 1,
+          "actual_away": 1
+        },
+        {
+          "fixture_id": "560684",
+          "selection_id": "handicap:total:away:1.5:",
+          "match": "Hull – Tottenham",
+          "market": "Hándicap de goles",
+          "label": "Tottenham +1,5",
+          "probability": 0.7900164297821635,
+          "status": "lost",
+          "hit": false,
+          "actual_metric": "goals",
+          "actual_home": 2,
+          "actual_away": 0
+        },
+        {
+          "fixture_id": "558497",
+          "selection_id": "goals:total:over:1.5:",
+          "match": "Atalanta – Genoa",
+          "market": "Goles",
+          "label": "Más de 1,5 goles",
+          "probability": 0.7661627773191206,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "goals",
+          "actual_home": 3,
+          "actual_away": 0
+        },
+        {
+          "fixture_id": "558496",
+          "selection_id": "goals:total:over:1.5:",
+          "match": "Juventus – Monza",
+          "market": "Goles",
+          "label": "Más de 1,5 goles",
+          "probability": 0.8088747306777803,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "goals",
+          "actual_home": 1,
+          "actual_away": 2
+        }
+      ]
+    }
+  ],
+  "analysis": [
+    "Fijas principales: 8/12. Mercados únicos: 24/35. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 3/4 acertadas.",
+    "Normal: 2/4 acertadas.",
+    "Arriesgada: 3/4 acertadas.",
+    "Falló Celta: menos de 11,5 remates en Espanol – Celta: resultado final 21–13 (shots).",
+    "Falló Tottenham +1,5 en Hull – Tottenham: resultado final 2–0 (goals).",
+    "Falló Menos de 28,5 remates totales en Hull – Tottenham: resultado final 11–21 (shots).",
+    "Falló Gana Juventus en Juventus – Monza: resultado final 1–2 (goals).",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos.",
+    "Combinada de 3: 2/3 selecciones cumplidas.",
+    "Combinada de 4: 3/4 selecciones cumplidas."
+  ]
+}

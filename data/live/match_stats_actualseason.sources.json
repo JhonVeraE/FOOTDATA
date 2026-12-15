@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 701,
-  "rows": 1402,
+  "matches": 705,
+  "rows": 1410,
   "columns": [
     "match_id",
     "date",
@@ -11256,6 +11256,82 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875028",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882772",
+      "fixture_id": "564778",
+      "espn_event_id": "401882772",
+      "date": "2026-12-14",
+      "league": "La Liga",
+      "round": 16,
+      "home": "Espanol",
+      "away": "Celta",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 1,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882772/celta-vigo-espanyol",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882772",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879205",
+      "fixture_id": "560684",
+      "espn_event_id": "401879205",
+      "date": "2026-12-14",
+      "league": "Premier League",
+      "round": 15,
+      "home": "Hull",
+      "away": "Tottenham",
+      "yellow_home": 4,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879205",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401874783",
+      "fixture_id": "558496",
+      "espn_event_id": "401874783",
+      "date": "2026-12-14",
+      "league": "Serie A",
+      "round": 15,
+      "home": "Juventus",
+      "away": "Monza",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874783/monza-juventus",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874783",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875032",
+      "fixture_id": "558497",
+      "espn_event_id": "401875032",
+      "date": "2026-12-14",
+      "league": "Serie A",
+      "round": 15,
+      "home": "Atalanta",
+      "away": "Genoa",
+      "yellow_home": 1,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875032/genoa-atalanta",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032",
+      "score_verification": "espn_only",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -11289,8 +11365,8 @@
     },
     {
       "league": "La Liga",
-      "matches": 161,
-      "rows": 322,
+      "matches": 162,
+      "rows": 324,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -11307,7 +11383,7 @@
         "13": 10,
         "14": 10,
         "15": 10,
-        "16": 9,
+        "16": 10,
         "23": 2
       }
     },
@@ -11334,8 +11410,8 @@
     },
     {
       "league": "Premier League",
-      "matches": 149,
-      "rows": 298,
+      "matches": 150,
+      "rows": 300,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -11351,13 +11427,13 @@
         "12": 10,
         "13": 10,
         "14": 10,
-        "15": 9
+        "15": 10
       }
     },
     {
       "league": "Serie A",
-      "matches": 148,
-      "rows": 296,
+      "matches": 150,
+      "rows": 300,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -11373,12 +11449,12 @@
         "12": 10,
         "13": 10,
         "14": 10,
-        "15": 8
+        "15": 10
       }
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-13",
+  "date_max": "2026-12-14",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,

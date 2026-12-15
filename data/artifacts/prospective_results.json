@@ -1,8 +1,8 @@
 {
   "status": "scored",
-  "scored_matches": 453,
-  "accuracy": 0.5298013245033113,
-  "log_loss": 0.9821242862698796,
+  "scored_matches": 457,
+  "accuracy": 0.5295404814004376,
+  "log_loss": 0.9838748576231228,
   "rule": "Latest archived prediction generated before kickoff; scores from canonical dated final statistics only.",
   "predictions": [
     {
@@ -5556,6 +5556,21 @@
       "log_loss": 0.2830874231198288
     },
     {
+      "fixture_id": "564778",
+      "date": "2026-12-14",
+      "forecast_original_date": "2026-12-14",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:38.093534+00:00",
+      "probabilities": [
+        0.36974262827258964,
+        0.2863071329056552,
+        0.3439502388217551
+      ],
+      "outcome": 1,
+      "hit": false,
+      "log_loss": 1.250690153092522
+    },
+    {
       "fixture_id": "560668",
       "date": "2026-12-01",
       "forecast_original_date": "2026-12-01",
@@ -6411,6 +6426,21 @@
       "log_loss": 1.0573428528195163
     },
     {
+      "fixture_id": "560684",
+      "date": "2026-12-14",
+      "forecast_original_date": "2026-12-14",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:41.110963+00:00",
+      "probabilities": [
+        0.4285994859092992,
+        0.26819931295235444,
+        0.30320120113834625
+      ],
+      "outcome": 0,
+      "hit": true,
+      "log_loss": 0.847232395408384
+    },
+    {
       "fixture_id": "565888",
       "date": "2026-12-11",
       "forecast_original_date": "2026-12-11",
@@ -6664,6 +6694,36 @@
       "outcome": 1,
       "hit": false,
       "log_loss": 1.2949478621527841
+    },
+    {
+      "fixture_id": "558497",
+      "date": "2026-12-14",
+      "forecast_original_date": "2026-12-14",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:47.352234+00:00",
+      "probabilities": [
+        0.5493474414699754,
+        0.2415535066329623,
+        0.20909905189706224
+      ],
+      "outcome": 0,
+      "hit": true,
+      "log_loss": 0.5990241752230375
+    },
+    {
+      "fixture_id": "558496",
+      "date": "2026-12-14",
+      "forecast_original_date": "2026-12-14",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-12-07T15:31:47.630476+00:00",
+      "probabilities": [
+        0.6736005879228038,
+        0.19526881521783332,
+        0.13113059685936304
+      ],
+      "outcome": 2,
+      "hit": false,
+      "log_loss": 2.031561529787735
     },
     {
       "fixture_id": "559602",
