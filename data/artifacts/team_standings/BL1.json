@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-16T11:31:59.298963+00:00",
+  "updated_at": "2026-12-19T11:32:56.690703+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/BL1/standings",
   "tables": {
@@ -18,8 +18,20 @@
         "goal_difference": 12
       },
       {
-        "team": "Leverkusen",
+        "team": "Bayern Munich",
         "position": 2,
+        "played": 14,
+        "won": 8,
+        "draw": 5,
+        "lost": 1,
+        "points": 29,
+        "goals_for": 34,
+        "goals_against": 13,
+        "goal_difference": 21
+      },
+      {
+        "team": "Leverkusen",
+        "position": 3,
         "played": 13,
         "won": 9,
         "draw": 1,
@@ -31,7 +43,7 @@
       },
       {
         "team": "Freiburg",
-        "position": 3,
+        "position": 4,
         "played": 13,
         "won": 8,
         "draw": 3,
@@ -40,18 +52,6 @@
         "goals_for": 28,
         "goals_against": 14,
         "goal_difference": 14
-      },
-      {
-        "team": "Bayern Munich",
-        "position": 4,
-        "played": 13,
-        "won": 7,
-        "draw": 5,
-        "lost": 1,
-        "points": 26,
-        "goals_for": 32,
-        "goals_against": 13,
-        "goal_difference": 19
       },
       {
         "team": "RB Leipzig",
@@ -80,14 +80,14 @@
       {
         "team": "Werder Bremen",
         "position": 7,
-        "played": 13,
+        "played": 14,
         "won": 5,
         "draw": 4,
-        "lost": 4,
+        "lost": 5,
         "points": 19,
         "goals_for": 25,
-        "goals_against": 23,
-        "goal_difference": 2
+        "goals_against": 25,
+        "goal_difference": 0
       },
       {
         "team": "Elversberg",
@@ -224,8 +224,20 @@
     ],
     "home": [
       {
-        "team": "Dortmund",
+        "team": "Bayern Munich",
         "position": 1,
+        "played": 7,
+        "won": 5,
+        "draw": 2,
+        "lost": 0,
+        "points": 17,
+        "goals_for": 24,
+        "goals_against": 5,
+        "goal_difference": 19
+      },
+      {
+        "team": "Dortmund",
+        "position": 2,
         "played": 7,
         "won": 5,
         "draw": 1,
@@ -237,7 +249,7 @@
       },
       {
         "team": "RB Leipzig",
-        "position": 2,
+        "position": 3,
         "played": 6,
         "won": 5,
         "draw": 0,
@@ -249,7 +261,7 @@
       },
       {
         "team": "Leverkusen",
-        "position": 3,
+        "position": 4,
         "played": 6,
         "won": 5,
         "draw": 0,
@@ -258,18 +270,6 @@
         "goals_for": 17,
         "goals_against": 6,
         "goal_difference": 11
-      },
-      {
-        "team": "Bayern Munich",
-        "position": 4,
-        "played": 6,
-        "won": 4,
-        "draw": 2,
-        "lost": 0,
-        "points": 14,
-        "goals_for": 22,
-        "goals_against": 5,
-        "goal_difference": 17
       },
       {
         "team": "Freiburg",
@@ -588,14 +588,14 @@
       {
         "team": "Werder Bremen",
         "position": 13,
-        "played": 6,
+        "played": 7,
         "won": 1,
         "draw": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 5,
         "goals_for": 8,
-        "goals_against": 12,
-        "goal_difference": -4
+        "goals_against": 14,
+        "goal_difference": -6
       },
       {
         "team": "Hoffenheim",

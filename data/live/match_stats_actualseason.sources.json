@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-18",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 705,
-  "rows": 1410,
+  "matches": 708,
+  "rows": 1416,
   "columns": [
     "match_id",
     "date",
@@ -11332,6 +11332,63 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032",
       "score_verification": "espn_only",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Bundesliga_2026/27_espn_401884700",
+      "fixture_id": "565894",
+      "espn_event_id": "401884700",
+      "date": "2026-12-18",
+      "league": "Bundesliga",
+      "round": 14,
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "yellow_home": 0,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884700",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401874996",
+      "fixture_id": "558486",
+      "espn_event_id": "401874996",
+      "date": "2026-12-18",
+      "league": "Serie A",
+      "round": 16,
+      "home": "Lecce",
+      "away": "Inter",
+      "yellow_home": 0,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874996/internazionale-lecce",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874996",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Serie A_2026/27_espn_401875016",
+      "fixture_id": "558482",
+      "espn_event_id": "401875016",
+      "date": "2026-12-18",
+      "league": "Serie A",
+      "round": 16,
+      "home": "Frosinone",
+      "away": "Lazio",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875016",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -11345,8 +11402,8 @@
   "coverage": [
     {
       "league": "Bundesliga",
-      "matches": 117,
-      "rows": 234,
+      "matches": 118,
+      "rows": 236,
       "round_counts": {
         "1": 9,
         "2": 9,
@@ -11360,7 +11417,8 @@
         "10": 9,
         "11": 9,
         "12": 9,
-        "13": 9
+        "13": 9,
+        "14": 1
       }
     },
     {
@@ -11432,8 +11490,8 @@
     },
     {
       "league": "Serie A",
-      "matches": 150,
-      "rows": 300,
+      "matches": 152,
+      "rows": 304,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -11449,12 +11507,13 @@
         "12": 10,
         "13": 10,
         "14": 10,
-        "15": 10
+        "15": 10,
+        "16": 2
       }
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-14",
+  "date_max": "2026-12-18",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,

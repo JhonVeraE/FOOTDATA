@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated_at": "2026-12-16T11:32:00.250808+00:00",
+  "updated_at": "2026-12-19T11:33:01.439561+00:00",
   "source": "football-data.org",
   "source_url": "https://api.football-data.org/v4/competitions/SA/standings",
   "tables": {
@@ -8,26 +8,26 @@
       {
         "team": "Lazio",
         "position": 1,
-        "played": 15,
-        "won": 12,
+        "played": 16,
+        "won": 13,
         "draw": 3,
         "lost": 0,
-        "points": 39,
-        "goals_for": 34,
-        "goals_against": 13,
-        "goal_difference": 21
+        "points": 42,
+        "goals_for": 40,
+        "goals_against": 15,
+        "goal_difference": 25
       },
       {
         "team": "Inter",
         "position": 2,
-        "played": 15,
-        "won": 10,
+        "played": 16,
+        "won": 11,
         "draw": 4,
         "lost": 1,
-        "points": 34,
-        "goals_for": 43,
-        "goals_against": 24,
-        "goal_difference": 19
+        "points": 37,
+        "goals_for": 48,
+        "goals_against": 25,
+        "goal_difference": 23
       },
       {
         "team": "Milan",
@@ -68,14 +68,14 @@
       {
         "team": "Frosinone",
         "position": 6,
-        "played": 15,
+        "played": 16,
         "won": 8,
         "draw": 3,
-        "lost": 4,
+        "lost": 5,
         "points": 27,
-        "goals_for": 35,
-        "goals_against": 26,
-        "goal_difference": 9
+        "goals_for": 37,
+        "goals_against": 32,
+        "goal_difference": 5
       },
       {
         "team": "Juventus",
@@ -176,14 +176,14 @@
       {
         "team": "Lecce",
         "position": 15,
-        "played": 15,
+        "played": 16,
         "won": 4,
         "draw": 1,
-        "lost": 10,
+        "lost": 11,
         "points": 13,
-        "goals_for": 14,
-        "goals_against": 28,
-        "goal_difference": -14
+        "goals_for": 15,
+        "goals_against": 33,
+        "goal_difference": -18
       },
       {
         "team": "Fiorentina",
@@ -284,20 +284,8 @@
         "goal_difference": 16
       },
       {
-        "team": "Frosinone",
-        "position": 4,
-        "played": 8,
-        "won": 6,
-        "draw": 1,
-        "lost": 1,
-        "points": 19,
-        "goals_for": 23,
-        "goals_against": 10,
-        "goal_difference": 13
-      },
-      {
         "team": "Como",
-        "position": 5,
+        "position": 4,
         "played": 7,
         "won": 6,
         "draw": 1,
@@ -306,6 +294,18 @@
         "goals_for": 12,
         "goals_against": 2,
         "goal_difference": 10
+      },
+      {
+        "team": "Frosinone",
+        "position": 5,
+        "played": 9,
+        "won": 6,
+        "draw": 1,
+        "lost": 2,
+        "points": 19,
+        "goals_for": 25,
+        "goals_against": 16,
+        "goal_difference": 9
       },
       {
         "team": "Milan",
@@ -478,28 +478,28 @@
       {
         "team": "Lecce",
         "position": 20,
-        "played": 7,
+        "played": 8,
         "won": 1,
         "draw": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 3,
-        "goals_for": 6,
-        "goals_against": 15,
-        "goal_difference": -9
+        "goals_for": 7,
+        "goals_against": 20,
+        "goal_difference": -13
       }
     ],
     "away": [
       {
         "team": "Lazio",
         "position": 1,
-        "played": 7,
-        "won": 6,
+        "played": 8,
+        "won": 7,
         "draw": 1,
         "lost": 0,
-        "points": 19,
-        "goals_for": 17,
-        "goals_against": 5,
-        "goal_difference": 12
+        "points": 22,
+        "goals_for": 23,
+        "goals_against": 7,
+        "goal_difference": 16
       },
       {
         "team": "Milan",
@@ -514,8 +514,20 @@
         "goal_difference": 5
       },
       {
-        "team": "Roma",
+        "team": "Inter",
         "position": 3,
+        "played": 8,
+        "won": 4,
+        "draw": 3,
+        "lost": 1,
+        "points": 15,
+        "goals_for": 22,
+        "goals_against": 15,
+        "goal_difference": 7
+      },
+      {
+        "team": "Roma",
+        "position": 4,
         "played": 8,
         "won": 4,
         "draw": 2,
@@ -527,7 +539,7 @@
       },
       {
         "team": "Bologna",
-        "position": 4,
+        "position": 5,
         "played": 8,
         "won": 4,
         "draw": 1,
@@ -539,7 +551,7 @@
       },
       {
         "team": "Como",
-        "position": 5,
+        "position": 6,
         "played": 8,
         "won": 4,
         "draw": 1,
@@ -548,18 +560,6 @@
         "goals_for": 13,
         "goals_against": 11,
         "goal_difference": 2
-      },
-      {
-        "team": "Inter",
-        "position": 6,
-        "played": 7,
-        "won": 3,
-        "draw": 3,
-        "lost": 1,
-        "points": 12,
-        "goals_for": 17,
-        "goals_against": 14,
-        "goal_difference": 3
       },
       {
         "team": "Lecce",
@@ -731,5 +731,5 @@
       }
     ]
   },
-  "current_matchday": 15
+  "current_matchday": 16
 }
