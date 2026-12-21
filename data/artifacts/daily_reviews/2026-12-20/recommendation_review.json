@@ -1,0 +1,1007 @@
+{
+  "date": "2026-12-20",
+  "reviewed_at": "2026-12-21T11:32:58.691549+00:00",
+  "frozen_shortlist_sha256": "abd8f6503d93410215204589abe0f58a670f8b9e1082c67fd52bf3a2b52bb4f8",
+  "matches": [
+    {
+      "fixture_id": "564789",
+      "home": "Getafe",
+      "away": "Levante",
+      "metrics": {
+        "goals": [
+          1,
+          0
+        ],
+        "shots": [
+          16,
+          5
+        ],
+        "sot": [
+          2,
+          2
+        ],
+        "fouls": [
+          15,
+          13
+        ],
+        "corners": [
+          4,
+          2
+        ],
+        "cards": [
+          4,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882761/levante-getafe"
+    },
+    {
+      "fixture_id": "564794",
+      "home": "Celta",
+      "away": "Ath Madrid",
+      "metrics": {
+        "goals": [
+          0,
+          2
+        ],
+        "shots": [
+          13,
+          17
+        ],
+        "sot": [
+          3,
+          6
+        ],
+        "fouls": [
+          19,
+          9
+        ],
+        "corners": [
+          6,
+          8
+        ],
+        "cards": [
+          2,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882764/atletico-madrid-celta-vigo"
+    },
+    {
+      "fixture_id": "564795",
+      "home": "Vallecano",
+      "away": "Malaga",
+      "metrics": {
+        "goals": [
+          3,
+          2
+        ],
+        "shots": [
+          17,
+          17
+        ],
+        "sot": [
+          8,
+          4
+        ],
+        "fouls": [
+          6,
+          7
+        ],
+        "corners": [
+          12,
+          7
+        ],
+        "cards": [
+          3,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882759/malaga-rayo-vallecano"
+    },
+    {
+      "fixture_id": "564790",
+      "home": "Alaves",
+      "away": "Elche",
+      "metrics": {
+        "goals": [
+          2,
+          0
+        ],
+        "shots": [
+          18,
+          7
+        ],
+        "sot": [
+          7,
+          2
+        ],
+        "fouls": [
+          17,
+          13
+        ],
+        "corners": [
+          6,
+          1
+        ],
+        "cards": [
+          4,
+          1
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882766/elche-alaves"
+    },
+    {
+      "fixture_id": "564796",
+      "home": "La Coruna",
+      "away": "Real Madrid",
+      "metrics": {
+        "goals": [
+          0,
+          3
+        ],
+        "shots": [
+          14,
+          14
+        ],
+        "sot": [
+          7,
+          6
+        ],
+        "fouls": [
+          17,
+          10
+        ],
+        "corners": [
+          4,
+          6
+        ],
+        "cards": [
+          3,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882763/real-madrid-deportivo"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "564789",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Getafe – Levante",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.8194525366221905,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Getafe – Levante",
+      "market": "Doble oportunidad",
+      "label": "Getafe o empate",
+      "probability": 0.7005611249737224,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "shots:total:over:22.5:",
+      "match": "Getafe – Levante",
+      "market": "Remates",
+      "label": "Más de 22,5 remates totales",
+      "probability": 0.5571342663849301,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 16,
+      "actual_away": 5,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.7606198470127831,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 2,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "fouls:home:over:8.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Faltas",
+      "label": "Celta: más de 8,5 faltas",
+      "probability": 0.6695119106469692,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 19,
+      "actual_away": 9,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "shots:total:over:23.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Remates",
+      "label": "Más de 23,5 remates totales",
+      "probability": 0.5227576970516263,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 13,
+      "actual_away": 17,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "fouls:home:over:9.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Faltas",
+      "label": "Vallecano: más de 9,5 faltas",
+      "probability": 0.7602719906447472,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 6,
+      "actual_away": 7,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.712288816317983,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 2,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Hándicap de goles",
+      "label": "Malaga +1,5",
+      "probability": 0.625132168102833,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 2,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "fouls:away:under:16.5:",
+      "match": "Alaves – Elche",
+      "market": "Faltas",
+      "label": "Elche: menos de 16,5 faltas",
+      "probability": 0.8176284425036555,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 17,
+      "actual_away": 13,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Alaves – Elche",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7373640789946945,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "corners:total:under:10.5:",
+      "match": "Alaves – Elche",
+      "market": "Córners",
+      "label": "Menos de 10,5 córners",
+      "probability": 0.614576484456832,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 6,
+      "actual_away": 1,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Doble oportunidad",
+      "label": "Real Madrid o empate",
+      "probability": 0.8311121622069328,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 3,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "shots:total:under:32.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Remates",
+      "label": "Menos de 32,5 remates totales",
+      "probability": 0.7241307860789375,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 14,
+      "actual_away": 14,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "sot:away:under:7.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Tiros al arco",
+      "label": "Real Madrid: menos de 7,5 tiros al arco",
+      "probability": 0.5695703264382176,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 7,
+      "actual_away": 6,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "564789",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Getafe – Levante",
+      "market": "Doble oportunidad",
+      "label": "Getafe o empate",
+      "probability": 0.7005611249737224,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Getafe – Levante",
+      "market": "Hándicap de goles",
+      "label": "Levante +1,5",
+      "probability": 0.8232163698264567,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Getafe – Levante",
+      "market": "Goles",
+      "label": "Levante: menos de 1,5 goles",
+      "probability": 0.737602111009728,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "result_goals:total:1X:3.5:under",
+      "match": "Getafe – Levante",
+      "market": "Resultado y goles",
+      "label": "Getafe o empate y menos de 3,5 goles",
+      "probability": 0.5738819227593438,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "shots:total:over:20.5:",
+      "match": "Getafe – Levante",
+      "market": "Remates",
+      "label": "Más de 20,5 remates totales",
+      "probability": 0.6899944192924807,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 16,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "sot:total:over:5.5:",
+      "match": "Getafe – Levante",
+      "market": "Tiros al arco",
+      "label": "Más de 5,5 tiros al arco totales",
+      "probability": 0.7589158302963155,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 2,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "fouls:home:under:16.5:",
+      "match": "Getafe – Levante",
+      "market": "Faltas",
+      "label": "Getafe: menos de 16,5 faltas",
+      "probability": 0.8085548941053505,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 15,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "corners:total:over:6.5:",
+      "match": "Getafe – Levante",
+      "market": "Córners",
+      "label": "Más de 6,5 córners",
+      "probability": 0.7189029536749063,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Getafe – Levante",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.8194525366221905,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564789",
+      "selection_id": "shots:total:over:22.5:",
+      "match": "Getafe – Levante",
+      "market": "Remates",
+      "label": "Más de 22,5 remates totales",
+      "probability": 0.5571342663849301,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 16,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Celta – Ath Madrid",
+      "market": "Doble oportunidad",
+      "label": "Ath Madrid o empate",
+      "probability": 0.7108879570332047,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Hándicap de goles",
+      "label": "Celta +1,5",
+      "probability": 0.7895282875956535,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.7606198470127831,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "result_goals:total:X2:3.5:under",
+      "match": "Celta – Ath Madrid",
+      "market": "Resultado y goles",
+      "label": "Ath Madrid o empate y menos de 3,5 goles",
+      "probability": 0.5382511357098304,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "shots:total:over:23.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Remates",
+      "label": "Más de 23,5 remates totales",
+      "probability": 0.5227576970516263,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 13,
+      "actual_away": 17
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "sot:total:over:5.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Tiros al arco",
+      "label": "Más de 5,5 tiros al arco totales",
+      "probability": 0.8294709949679505,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 6
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "fouls:home:over:8.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Faltas",
+      "label": "Celta: más de 8,5 faltas",
+      "probability": 0.6695119106469692,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 19,
+      "actual_away": 9
+    },
+    {
+      "fixture_id": "564794",
+      "selection_id": "corners:home:under:5.5:",
+      "match": "Celta – Ath Madrid",
+      "market": "Córners",
+      "label": "Celta: menos de 5,5 córners",
+      "probability": 0.7541785267506266,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 6,
+      "actual_away": 8
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "result:total:home:None:",
+      "match": "Vallecano – Malaga",
+      "market": "Resultado 1X2",
+      "label": "Gana Vallecano",
+      "probability": 0.6191864633073997,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Hándicap de goles",
+      "label": "Malaga +1,5",
+      "probability": 0.625132168102833,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.712288816317983,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "result_goals:total:1X:1.5:over",
+      "match": "Vallecano – Malaga",
+      "market": "Resultado y goles",
+      "label": "Vallecano o empate y más de 1,5 goles",
+      "probability": 0.6543098625919379,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 3,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "shots:home:under:23.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Remates",
+      "label": "Vallecano: menos de 23,5 remates",
+      "probability": 0.7676250594715176,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 17,
+      "actual_away": 17
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "sot:total:over:6.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Tiros al arco",
+      "label": "Más de 6,5 tiros al arco totales",
+      "probability": 0.7710591203940409,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 8,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "fouls:away:over:9.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Faltas",
+      "label": "Malaga: más de 9,5 faltas",
+      "probability": 0.7444381475646962,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 6,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "corners:away:under:5.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Córners",
+      "label": "Malaga: menos de 5,5 córners",
+      "probability": 0.7094110508828158,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 12,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "564795",
+      "selection_id": "fouls:home:over:9.5:",
+      "match": "Vallecano – Malaga",
+      "market": "Faltas",
+      "label": "Vallecano: más de 9,5 faltas",
+      "probability": 0.7602719906447472,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "fouls",
+      "actual_home": 6,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Alaves – Elche",
+      "market": "Doble oportunidad",
+      "label": "Elche o empate",
+      "probability": 0.5261074964656949,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Alaves – Elche",
+      "market": "Hándicap de goles",
+      "label": "Elche +1,5",
+      "probability": 0.7558302123074183,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Alaves – Elche",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7373640789946945,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "shots:total:over:18.5:",
+      "match": "Alaves – Elche",
+      "market": "Remates",
+      "label": "Más de 18,5 remates totales",
+      "probability": 0.8180957398410937,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 18,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "sot:total:under:10.5:",
+      "match": "Alaves – Elche",
+      "market": "Tiros al arco",
+      "label": "Menos de 10,5 tiros al arco totales",
+      "probability": 0.7944426972935437,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 7,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "fouls:away:under:15.5:",
+      "match": "Alaves – Elche",
+      "market": "Faltas",
+      "label": "Elche: menos de 15,5 faltas",
+      "probability": 0.752124135338055,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 17,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "corners:total:under:10.5:",
+      "match": "Alaves – Elche",
+      "market": "Córners",
+      "label": "Menos de 10,5 córners",
+      "probability": 0.614576484456832,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 6,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "564790",
+      "selection_id": "fouls:away:under:16.5:",
+      "match": "Alaves – Elche",
+      "market": "Faltas",
+      "label": "Elche: menos de 16,5 faltas",
+      "probability": 0.8176284425036555,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 17,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Doble oportunidad",
+      "label": "Real Madrid o empate",
+      "probability": 0.8311121622069328,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Hándicap de goles",
+      "label": "La Coruna +1,5",
+      "probability": 0.5931091045378758,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "goals:total:under:3.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Goles",
+      "label": "Menos de 3,5 goles",
+      "probability": 0.5885073346131383,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "result_goals:total:X2:1.5:over",
+      "match": "La Coruna – Real Madrid",
+      "market": "Resultado y goles",
+      "label": "Real Madrid o empate y más de 1,5 goles",
+      "probability": 0.7106942326158643,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "shots:away:under:23.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Remates",
+      "label": "Real Madrid: menos de 23,5 remates",
+      "probability": 0.8119978675710695,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 14,
+      "actual_away": 14
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "sot:away:under:7.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Tiros al arco",
+      "label": "Real Madrid: menos de 7,5 tiros al arco",
+      "probability": 0.5695703264382176,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 7,
+      "actual_away": 6
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "fouls:total:under:29.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Faltas",
+      "label": "Menos de 29,5 faltas totales",
+      "probability": 0.8260146837365601,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 17,
+      "actual_away": 10
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "corners:away:under:6.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Córners",
+      "label": "Real Madrid: menos de 6,5 córners",
+      "probability": 0.6607821377843693,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 6
+    },
+    {
+      "fixture_id": "564796",
+      "selection_id": "shots:total:under:32.5:",
+      "match": "La Coruna – Real Madrid",
+      "market": "Remates",
+      "label": "Menos de 32,5 remates totales",
+      "probability": 0.7241307860789375,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 14,
+      "actual_away": 14
+    }
+  ],
+  "tier_summary": {
+    "selections": 15,
+    "settled": 15,
+    "won": 12,
+    "lost": 3,
+    "unverified": 0,
+    "hit_rate": 0.8
+  },
+  "unique_summary": {
+    "selections": 44,
+    "settled": 44,
+    "won": 32,
+    "lost": 12,
+    "unverified": 0,
+    "hit_rate": 0.7272727272727273
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 5,
+      "settled": 5,
+      "won": 4,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.8
+    },
+    "Normal": {
+      "selections": 5,
+      "settled": 5,
+      "won": 4,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.8
+    },
+    "Arriesgada": {
+      "selections": 5,
+      "settled": 5,
+      "won": 4,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.8
+    }
+  },
+  "parlays": [],
+  "analysis": [
+    "Fijas principales: 12/15. Mercados únicos: 32/44. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 4/5 acertadas.",
+    "Normal: 4/5 acertadas.",
+    "Arriesgada: 4/5 acertadas.",
+    "Falló Más de 22,5 remates totales en Getafe – Levante: resultado final 16–5 (shots).",
+    "Falló Vallecano: más de 9,5 faltas en Vallecano – Malaga: resultado final 6–7 (fouls).",
+    "Falló Menos de 3,5 goles en Vallecano – Malaga: resultado final 3–2 (goals).",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos.",
+    "Pendiente: Ath Bilbao – Betis. Reprogramado según el calendario del proveedor; no se liquida en esta fecha. No se cuenta como acierto ni fallo."
+  ]
+}
