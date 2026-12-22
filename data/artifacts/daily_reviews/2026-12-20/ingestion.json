@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "ingested_at": "2026-12-21T11:31:51.366911+00:00",
+  "ingested_at": "2026-12-22T11:31:37.822585+00:00",
   "provider": "ESPN final boxscores (automatic daily update); scores cross-checked with football-data.org when reachable",
   "matches": [
     {
@@ -312,9 +312,9 @@
       "original_date": "2026-12-20",
       "original_kickoff_utc": "2026-12-20T00:00:00+00:00",
       "new_date": "2026-12-21",
-      "new_kickoff_utc": "2026-12-21T20:00:00Z",
-      "reason": "Reprogramado según el calendario del proveedor; no se liquida en esta fecha.",
-      "source_url": "https://api.football-data.org/v4/matches/564788"
+      "new_kickoff_utc": "2026-12-21T20:00Z",
+      "reason": "Trasladado al 2026-12-21; se evalúa en esa fecha.",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club"
     }
   ],
   "pending": [],
@@ -364,7 +364,7 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401882758/racing-santander-sevilla"
     }
   ],
-  "added_rows_this_run": 34,
+  "added_rows_this_run": 0,
   "scope": [
     "La Liga",
     "Premier League",
@@ -373,5 +373,11 @@
     "Ligue 1",
     "UEFA Champions League"
   ],
-  "automation": "daily_update"
+  "automation": "daily_update",
+  "updates": [
+    {
+      "at": "2026-12-22T11:31:37.822585+00:00",
+      "action": "daily_update merged new finals/pending state"
+    }
+  ]
 }

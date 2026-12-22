@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 742,
-  "rows": 1484,
+  "matches": 744,
+  "rows": 1488,
   "columns": [
     "match_id",
     "date",
@@ -12035,6 +12035,44 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875118",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "La Liga_2026/27_espn_401882765",
+      "fixture_id": "564788",
+      "espn_event_id": "401882765",
+      "date": "2026-12-21",
+      "league": "La Liga",
+      "round": 17,
+      "home": "Ath Bilbao",
+      "away": "Betis",
+      "yellow_home": 1,
+      "yellow_away": 3,
+      "red_home": 1,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882765",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879202",
+      "fixture_id": "560701",
+      "espn_event_id": "401879202",
+      "date": "2026-12-21",
+      "league": "Premier League",
+      "round": 16,
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 1,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879202",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -12069,8 +12107,8 @@
     },
     {
       "league": "La Liga",
-      "matches": 171,
-      "rows": 342,
+      "matches": 172,
+      "rows": 344,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -12088,7 +12126,7 @@
         "14": 10,
         "15": 10,
         "16": 10,
-        "17": 9,
+        "17": 10,
         "23": 2
       }
     },
@@ -12115,8 +12153,8 @@
     },
     {
       "league": "Premier League",
-      "matches": 159,
-      "rows": 318,
+      "matches": 160,
+      "rows": 320,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -12133,7 +12171,7 @@
         "13": 10,
         "14": 10,
         "15": 10,
-        "16": 9
+        "16": 10
       }
     },
     {
@@ -12161,7 +12199,7 @@
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-20",
+  "date_max": "2026-12-21",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,

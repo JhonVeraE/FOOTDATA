@@ -1,8 +1,8 @@
 {
   "status": "scored",
-  "scored_matches": 466,
-  "accuracy": 0.5364806866952789,
-  "log_loss": 0.9785042747158517,
+  "scored_matches": 467,
+  "accuracy": 0.5374732334047109,
+  "log_loss": 0.978267104533895,
   "rule": "Latest archived prediction generated before kickoff; scores from canonical dated final statistics only.",
   "predictions": [
     {
@@ -5704,6 +5704,21 @@
       "outcome": 0,
       "hit": true,
       "log_loss": 0.5859696845942
+    },
+    {
+      "fixture_id": "564788",
+      "date": "2026-12-21",
+      "forecast_original_date": "2026-12-20",
+      "model": "attack-defence-v3-shots",
+      "generated_at": "2026-11-29T22:51:20.557766+00:00",
+      "probabilities": [
+        0.4198970151724296,
+        0.2665761338418181,
+        0.31352685098575217
+      ],
+      "outcome": 0,
+      "hit": true,
+      "log_loss": 0.867745799742047
     },
     {
       "fixture_id": "560668",
