@@ -13,3 +13,5 @@
 .pick-odds.estimated{background:transparent;color:inherit;border:1px solid currentColor;opacity:.85}
 
 .pick-card .pick-price .quote-status{display:block;margin-bottom:.9rem}
+
+.odds-search{width:100%;margin:14px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:13px;background:var(--surface);color:var(--ink)}.odds-markets{max-height:460px;overflow:auto}.odds-market{margin-bottom:16px}.odds-market h4{font-size:12px;margin-bottom:8px;color:var(--ink)}.odds-rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px}.odds-row{display:flex;justify-content:space-between;gap:10px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-size:11px}.odds-row strong{font-variant-numeric:tabular-nums}

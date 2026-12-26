@@ -34,11 +34,30 @@ function pickView(c,level,compact=false){
  card.append(ev);
  return card;
 }
+// Every market captured from the bookmaker, loaded only when the reader opens it.
+function allOdds(fixtureId){
+ const box=E('details','market-details all-odds');box.append(E('summary',null,'Ver todas las cuotas de Betano de este partido'));let loaded=false;
+ box.addEventListener('toggle',async()=>{
+  if(!box.open||loaded)return;loaded=true;const status=E('p','fijas-footnote','Cargando cuotas…');box.append(status);
+  try{
+   const response=await fetch(`data/cuotas/${encodeURIComponent(fixtureId)}.json`,{cache:'no-store'});if(!response.ok)throw new Error(response.status);
+   const data=await response.json();const seen=new Date(data.observed_at);
+   status.textContent=`${data.markets.length} mercados · consultadas ${dateFmt.format(seen)} ${timeFmt.format(seen)} Lima. Pueden haber cambiado.`;
+   const search=E('input','odds-search');search.type='search';search.placeholder='Buscar mercado o jugador (córners, faltas, Isak…)';search.setAttribute('aria-label','Buscar en las cuotas');
+   const list=E('div','odds-markets');const items=data.markets.map(([title,rows])=>{const item=E('section','odds-market');const grid=E('div','odds-rows');
+    for(const [label,price] of rows){const row=E('div','odds-row');row.append(E('span',null,label),E('strong',null,num(price)));grid.append(row);}
+    item.append(E('h4',null,title),grid);item.dataset.text=(title+' '+rows.map(r=>r[0]).join(' ')).toLowerCase();list.append(item);return item;});
+   search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();for(const item of items)item.hidden=!item.dataset.text.includes(q);});
+   box.append(search,list);
+  }catch(error){loaded=false;status.textContent='Este partido todavía no tiene cuotas capturadas.';}
+ });
+ return box;
+}
 function matchFijas(m){
  const section=E('section','detail-section fijas-section');section.id='fijas';section.append(sectionIntro('Fijas del partido','Prioridad a ganador, doble oportunidad, hándicap y goles. Tres alternativas por riesgo.'));
  const r=fijasMatch(m);
  if(!r||kickoff(m)<=new Date()){section.append(E('div','note-box',kickoff(m)<=new Date()?'El partido ya comenzó. Las selecciones previas se conservan en el archivo.':'Las selecciones se actualizarán con la próxima generación del modelo.'));return section;}
- const grid=E('div','picks-grid');grid.append(...r.tiers.map(t=>pickView(t.selection,t)));section.append(grid);
+ const grid=E('div','picks-grid');grid.append(...r.tiers.map(t=>pickView(t.selection,t)));section.append(grid,allOdds(m.fixture_id));
  const markets=E('details','market-details');markets.append(E('summary',null,'Explorar resultados, goles, remates, tiros al arco, faltas, córners y otros mercados'));
  for(const [title,kinds] of [['Resultado y goles',new Set(['result','double_chance','handicap','goals','btts','result_goals'])],['Mercados complementarios',new Set(['shots','sot','fouls','corners','cards'])]]){
   markets.append(E('h3','market-group-title',title));const marketGrid=E('div','market-picks');for(const market of r.markets.filter(m=>kinds.has(m.kind)))marketGrid.append(pickView(market.selection,{key:'market',label:market.market,reason:market.reason},true));markets.append(marketGrid);
@@ -80,7 +99,7 @@ function fijasPage(){
  const update=()=>{
   dates.querySelectorAll('button').forEach(b=>{const active=b.dataset.day===state.fijasDate;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});sizePicker.querySelectorAll('button').forEach(b=>{const active=Number(b.dataset.size)===state.parlaySize;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
   const today=matches.filter(m=>m.date_lima===state.fijasDate);const list=E('div','daily-picks');const title=sectionIntro('Las propuestas de cada partido',`${today.length} ${today.length===1?'partido':'partidos'} · Horarios de Lima · Las probabilidades se indican en texto pequeño.`);list.append(title);
-  for(const r of today){const m=state.payload.matches.find(m=>String(m.fixture_id)===r.fixture_id);const article=E('article','daily-fixture');const heading=E('div','daily-fixture-heading');const teams=append(E('div','daily-teams'),crest(r.home),E('h3',null,`${name(r.home)} — ${name(r.away)}`),crest(r.away));heading.append(teams,append(E('div','daily-meta'),E('span',null,`${leagueFor(r.competition)?.display||r.competition} · ${timeFmt.format(new Date(r.kickoff_utc))} Lima`),link(matchHref(m),'Ver partido ↗')));const picks=E('div','picks-grid');picks.append(...r.tiers.map(t=>pickView(t.selection,t)));article.append(heading,picks);list.append(article);}
+  for(const r of today){const m=state.payload.matches.find(m=>String(m.fixture_id)===r.fixture_id);const article=E('article','daily-fixture');const heading=E('div','daily-fixture-heading');const teams=append(E('div','daily-teams'),crest(r.home),E('h3',null,`${name(r.home)} — ${name(r.away)}`),crest(r.away));heading.append(teams,append(E('div','daily-meta'),E('span',null,`${leagueFor(r.competition)?.display||r.competition} · ${timeFmt.format(new Date(r.kickoff_utc))} Lima`),link(matchHref(m),'Ver partido ↗')));const picks=E('div','picks-grid');picks.append(...r.tiers.map(t=>pickView(t.selection,t)));article.append(heading,picks,allOdds(r.fixture_id));list.append(article);}
   content.replaceChildren(parlayPanel(today,state.parlaySize),list);
   if(today.some(m=>m.limited_european_sample))content.prepend(E('p','fijas-footnote daily-sample-note','Champions tiene una muestra europea reducida y carece de calibración propia. Consulta la muestra de cada propuesta.'));
  };
