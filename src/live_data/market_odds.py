@@ -175,6 +175,18 @@ def _ou(rows):
     return table
 
 
+def _european(rows, home, away):
+    """{home handicap k: [home, draw, away]} from the rows of the three-way handicap."""
+    table = {}
+    for name, line, price in rows or []:
+        if name.startswith(home + ' '):k, i = line, 0
+        elif name.startswith('Empate'):k, i = line, 1
+        elif name.startswith(away + ' '):k, i = -line, 2
+        else:continue
+        table.setdefault(int(k), [None, None, None])[i] = price
+    return table
+
+
 def _full_record(e, path, observed_at):
     m = e['m']
     res = {r[0]: r[2] for r in m.get('T|Resultado del partido', [])}
@@ -195,7 +207,8 @@ def _full_record(e, path, observed_at):
                 for name, _, price in rows:rg[(kind, line, name)] = price
     return {'source': 'Betano Perú', 'betano_id': e['id'], 'kickoff_utc': e['t'][:19] + 'Z', 'observed_at': observed_at,
             'result': result if result and None not in result else None, 'goals': _ou(m.get('T|Goles totales Más/Menos')),
-            'btts': [bt.get('Sí'), bt.get('No')] if bt else None, 'home_goals': {}, 'away_goals': {}, 'euro_handicap': {},
+            'btts': [bt.get('Sí'), bt.get('No')] if bt else None, 'home_goals': _ou(m.get('H|Goles totales Más/Menos')), 'away_goals': _ou(m.get('A|Goles totales Más/Menos')),
+            'euro_handicap': _european(m.get('T|Hándicap Resultado del Partido'), e['home'], e['away']),
             'double_chance': dc, 'counts': counts, 'result_goals': rg, 'home_name': e['home'], 'away_name': e['away'], 'capture': str(path.relative_to(ARTIFACT_DIR))}
 
 
