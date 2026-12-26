@@ -1,0 +1,5974 @@
+{
+  "schema_version": 2,
+  "run": {
+    "generated_at": "2026-12-26T16:09:18.022284+00:00",
+    "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+    "matches_available": 9760,
+    "rows": 19520,
+    "sources": [
+      {
+        "file": "match_stats_4ligas.csv",
+        "rows": 17816,
+        "sha256": "15430912b29df7ae510b6f23a69e7907e4a67ae8fbbda987e3d6a4eca8c657a7"
+      },
+      {
+        "file": "match_stats_actualseason.csv",
+        "rows": 1488,
+        "sha256": "b2d405fad3d5fa4838624b17213997c2d81b0274f0e81656a44e9024cbd3503b"
+      },
+      {
+        "file": "match_stats_champions_actualseason.csv",
+        "rows": 216,
+        "sha256": "41986b82e07fbc14a828c275cd6f30c9b9e51a76d5d1ce6070593d014b8f9080"
+      }
+    ],
+    "quality_issues": [
+      {
+        "source": "match_stats_4ligas.csv",
+        "match_id": "Premier League_2021/22_3428",
+        "team": "West Ham",
+        "issue": "sot_for exceeds shots_for; both excluded"
+      },
+      {
+        "source": "match_stats_4ligas.csv",
+        "match_id": "Premier League_2021/22_3428",
+        "team": "Newcastle",
+        "issue": "sot_against exceeds shots_against; both excluded"
+      }
+    ],
+    "warnings": [
+      "Bundesliga: no verified upcoming fixture",
+      "UEFA Champions League: no verified upcoming fixture"
+    ],
+    "model": {
+      "version": "attack-defence-v3-shots",
+      "shot_coverage": 0.9997950819672131,
+      "config": {
+        "half_life_days": 365,
+        "regularization": 3,
+        "dixon_coles": true,
+        "shot_weight": 0.7
+      },
+      "training_cutoff": "2026-12-26",
+      "latest_training_result": "2026-12-21",
+      "training_matches": 9760,
+      "rho": -0.03487236011781027,
+      "optimizer_iterations": 120
+    },
+    "forecast_selection": "next_complete_rounds_with_nearby_pending",
+    "round_coverage": {
+      "La Liga": {
+        "round": 18,
+        "matches": 10,
+        "expected_matches": 10,
+        "first_kickoff": "2027-01-02T13:00:00+00:00",
+        "last_kickoff": "2027-01-04T20:00:00+00:00",
+        "unavailable_fixture_ids": []
+      },
+      "Premier League": {
+        "round": 17,
+        "matches": 5,
+        "status": "in_progress"
+      },
+      "Bundesliga": {
+        "round": 15,
+        "matches": 9,
+        "expected_matches": 9,
+        "first_kickoff": "2027-01-08T19:30:00+00:00",
+        "last_kickoff": "2027-01-10T16:30:00+00:00",
+        "unavailable_fixture_ids": [],
+        "status": "too_far"
+      },
+      "Serie A": {
+        "round": 17,
+        "matches": 10,
+        "expected_matches": 10,
+        "first_kickoff": "2027-01-02T11:30:00+00:00",
+        "last_kickoff": "2027-01-03T19:45:00+00:00",
+        "unavailable_fixture_ids": []
+      },
+      "Ligue 1": {
+        "round": 15,
+        "matches": 9,
+        "expected_matches": 9,
+        "first_kickoff": "2027-01-02T16:00:00+00:00",
+        "last_kickoff": "2027-01-03T19:45:00+00:00",
+        "unavailable_fixture_ids": []
+      },
+      "UEFA Champions League": {
+        "round": 7,
+        "matches": 18,
+        "expected_matches": 18,
+        "first_kickoff": "2027-01-19T17:45:00+00:00",
+        "last_kickoff": "2027-01-20T20:00:00+00:00",
+        "unavailable_fixture_ids": [],
+        "status": "too_far"
+      }
+    },
+    "training_boundary_note": "Exclusive result dates; same-day rows included only after independently verified FINISHED scores and past kickoffs.",
+    "count_model_selection": {
+      "version": "venue-shrunk-count-v1",
+      "active_from": "2026-10-19",
+      "selected_until": "2025-03-01",
+      "validated_until": "2026-07-01",
+      "protocol": "Monthly frozen fits. Select Aug 2024-Feb 2025 by per-team MAE; gate Aug 2025-Jun 2026 on improved per-team MAE and Poisson NLL, with total MAE <=102% baseline. Current season through Oct 17 is diagnostic only. Oct 18 is excluded. Historical results are retrospective.",
+      "metrics": {
+        "corners": {
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "promoted": true,
+          "selection": {
+            "baseline": {
+              "matches": 1180,
+              "mae_per_team": 2.1457228280225444,
+              "mae_total": 2.709503936909245,
+              "poisson_nll_per_team": 2.4049259431982035,
+              "predicted_total": 9.75469731660697,
+              "actual_total": 9.684745762711865
+            },
+            "candidate": {
+              "matches": 1180,
+              "mae_per_team": 2.1220783780744283,
+              "mae_total": 2.7275914300170285,
+              "poisson_nll_per_team": 2.387711997896216,
+              "predicted_total": 9.69351818652325,
+              "actual_total": 9.684745762711865
+            }
+          },
+          "validation": {
+            "baseline": {
+              "matches": 1739,
+              "mae_per_team": 2.131151046779779,
+              "mae_total": 2.713198921230648,
+              "poisson_nll_per_team": 2.3929871836010888,
+              "predicted_total": 9.601829867438735,
+              "actual_total": 9.55031627372053
+            },
+            "candidate": {
+              "matches": 1739,
+              "mae_per_team": 2.098307115307478,
+              "mae_total": 2.7160082056581007,
+              "poisson_nll_per_team": 2.371482801353868,
+              "predicted_total": 9.672476792806455,
+              "actual_total": 9.55031627372053
+            }
+          },
+          "current_diagnostic": {
+            "baseline": {
+              "matches": 300,
+              "mae_per_team": 2.162378194555949,
+              "mae_total": 2.752780237690191,
+              "poisson_nll_per_team": 2.4155361769854933,
+              "predicted_total": 9.664235750819449,
+              "actual_total": 9.693333333333333
+            },
+            "candidate": {
+              "matches": 300,
+              "mae_per_team": 2.134271091965051,
+              "mae_total": 2.7515970743912606,
+              "poisson_nll_per_team": 2.387769761798608,
+              "predicted_total": 9.71101552699258,
+              "actual_total": 9.693333333333333
+            }
+          }
+        },
+        "cards": {
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "promoted": true,
+          "selection": {
+            "baseline": {
+              "matches": 1181,
+              "mae_per_team": 1.1559258253072668,
+              "mae_total": 1.7937741172012038,
+              "poisson_nll_per_team": 1.7459328820584035,
+              "predicted_total": 4.399401159889369,
+              "actual_total": 4.338696020321761
+            },
+            "candidate": {
+              "matches": 1181,
+              "mae_per_team": 1.1552111647693077,
+              "mae_total": 1.78911591213886,
+              "poisson_nll_per_team": 1.7427566788682576,
+              "predicted_total": 4.405875500380088,
+              "actual_total": 4.338696020321761
+            }
+          },
+          "validation": {
+            "baseline": {
+              "matches": 1739,
+              "mae_per_team": 1.1047798456119453,
+              "mae_total": 1.6877170152073475,
+              "poisson_nll_per_team": 1.6955040715363643,
+              "predicted_total": 4.158495604832799,
+              "actual_total": 4.092006900517539
+            },
+            "candidate": {
+              "matches": 1739,
+              "mae_per_team": 1.0996724573894605,
+              "mae_total": 1.6761582688195527,
+              "poisson_nll_per_team": 1.6919193712959324,
+              "predicted_total": 4.151636063725571,
+              "actual_total": 4.092006900517539
+            }
+          },
+          "current_diagnostic": {
+            "baseline": {
+              "matches": 300,
+              "mae_per_team": 1.0704171621617748,
+              "mae_total": 1.6030116305923208,
+              "poisson_nll_per_team": 1.6618939849846226,
+              "predicted_total": 4.121631583833402,
+              "actual_total": 3.97
+            },
+            "candidate": {
+              "matches": 300,
+              "mae_per_team": 1.0685499973628074,
+              "mae_total": 1.6041247852517062,
+              "poisson_nll_per_team": 1.6583479743038545,
+              "predicted_total": 4.1279669170743745,
+              "actual_total": 3.97
+            }
+          }
+        },
+        "shots": {
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "promoted": true,
+          "selection": {
+            "baseline": {
+              "matches": 1180,
+              "mae_per_team": 3.765654406989699,
+              "mae_total": 4.499585721269697,
+              "poisson_nll_per_team": 3.0540835825709753,
+              "predicted_total": 25.46348725905602,
+              "actual_total": 24.833898305084745
+            },
+            "candidate": {
+              "matches": 1180,
+              "mae_per_team": 3.6203709684314487,
+              "mae_total": 4.554165331345842,
+              "poisson_nll_per_team": 2.997252084463734,
+              "predicted_total": 25.089648525386558,
+              "actual_total": 24.833898305084745
+            }
+          },
+          "validation": {
+            "baseline": {
+              "matches": 1739,
+              "mae_per_team": 3.731663417532727,
+              "mae_total": 4.4642310231254845,
+              "poisson_nll_per_team": 3.038990552587159,
+              "predicted_total": 25.040115818189165,
+              "actual_total": 25.159861989649222
+            },
+            "candidate": {
+              "matches": 1739,
+              "mae_per_team": 3.6089959452647564,
+              "mae_total": 4.508723552326645,
+              "poisson_nll_per_team": 2.982638362461911,
+              "predicted_total": 25.255956286959137,
+              "actual_total": 25.159861989649222
+            }
+          },
+          "current_diagnostic": {
+            "baseline": {
+              "matches": 300,
+              "mae_per_team": 4.280208312278772,
+              "mae_total": 5.402350904346323,
+              "poisson_nll_per_team": 3.2996748657771677,
+              "predicted_total": 25.55149035993273,
+              "actual_total": 28.286666666666665
+            },
+            "candidate": {
+              "matches": 300,
+              "mae_per_team": 4.192122558934005,
+              "mae_total": 5.551876463819832,
+              "poisson_nll_per_team": 3.2607824436883233,
+              "predicted_total": 25.285490402524797,
+              "actual_total": 28.286666666666665
+            }
+          }
+        },
+        "sot": {
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "promoted": true,
+          "selection": {
+            "baseline": {
+              "matches": 1180,
+              "mae_per_team": 1.8065362146756405,
+              "mae_total": 2.397207056665199,
+              "poisson_nll_per_team": 2.20102721701514,
+              "predicted_total": 8.987972283602149,
+              "actual_total": 8.81271186440678
+            },
+            "candidate": {
+              "matches": 1180,
+              "mae_per_team": 1.744805932583593,
+              "mae_total": 2.39204482698704,
+              "poisson_nll_per_team": 2.1705708455416888,
+              "predicted_total": 8.80007178775462,
+              "actual_total": 8.81271186440678
+            }
+          },
+          "validation": {
+            "baseline": {
+              "matches": 1739,
+              "mae_per_team": 1.7860399792938706,
+              "mae_total": 2.3907265293209234,
+              "poisson_nll_per_team": 2.184001080343485,
+              "predicted_total": 8.683749975795273,
+              "actual_total": 8.619321449108684
+            },
+            "candidate": {
+              "matches": 1739,
+              "mae_per_team": 1.749912303727853,
+              "mae_total": 2.412111647704322,
+              "poisson_nll_per_team": 2.1639765429663873,
+              "predicted_total": 8.878583384007921,
+              "actual_total": 8.619321449108684
+            }
+          },
+          "current_diagnostic": {
+            "baseline": {
+              "matches": 300,
+              "mae_per_team": 1.9381369683645069,
+              "mae_total": 2.855142840459991,
+              "poisson_nll_per_team": 2.2948994886904828,
+              "predicted_total": 8.828769637021647,
+              "actual_total": 9.71
+            },
+            "candidate": {
+              "matches": 300,
+              "mae_per_team": 1.869283163879265,
+              "mae_total": 2.8463077929819405,
+              "poisson_nll_per_team": 2.2579546762396188,
+              "predicted_total": 8.859317739877124,
+              "actual_total": 9.71
+            }
+          }
+        },
+        "fouls": {
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "promoted": true,
+          "selection": {
+            "baseline": {
+              "matches": 1180,
+              "mae_per_team": 2.9145252539304236,
+              "mae_total": 4.202290173518073,
+              "poisson_nll_per_team": 2.714412108424413,
+              "predicted_total": 23.741590911111523,
+              "actual_total": 23.63305084745763
+            },
+            "candidate": {
+              "matches": 1180,
+              "mae_per_team": 2.88306877991981,
+              "mae_total": 4.144162206643946,
+              "poisson_nll_per_team": 2.7001373196453398,
+              "predicted_total": 23.777086944619104,
+              "actual_total": 23.63305084745763
+            }
+          },
+          "validation": {
+            "baseline": {
+              "matches": 1739,
+              "mae_per_team": 2.8833814001002676,
+              "mae_total": 4.293122480080168,
+              "poisson_nll_per_team": 2.6926330330113712,
+              "predicted_total": 23.66185740731895,
+              "actual_total": 23.525014376078207
+            },
+            "candidate": {
+              "matches": 1739,
+              "mae_per_team": 2.843066585698737,
+              "mae_total": 4.245378807279744,
+              "poisson_nll_per_team": 2.6790843885306828,
+              "predicted_total": 23.578608061330925,
+              "actual_total": 23.525014376078207
+            }
+          },
+          "current_diagnostic": {
+            "baseline": {
+              "matches": 300,
+              "mae_per_team": 3.076353685986691,
+              "mae_total": 4.435717707850193,
+              "poisson_nll_per_team": 2.7551634860820218,
+              "predicted_total": 23.50424859335008,
+              "actual_total": 23.303333333333335
+            },
+            "candidate": {
+              "matches": 300,
+              "mae_per_team": 3.061249362827866,
+              "mae_total": 4.371603131383126,
+              "poisson_nll_per_team": 2.749800586982466,
+              "predicted_total": 23.473960196617824,
+              "actual_total": 23.303333333333335
+            }
+          }
+        }
+      }
+    }
+  },
+  "matches": [
+    {
+      "schema_version": 2,
+      "local": "Aston Villa",
+      "visitante": "Leeds",
+      "competition": "Premier League",
+      "fecha": "2026-12-26",
+      "cutoff": "2026-12-25",
+      "generated_at": "2026-12-26T04:43:55.535261+00:00",
+      "model": {
+        "version": "attack-defence-v3-shots",
+        "shot_coverage": 0.9997950819672131,
+        "config": {
+          "half_life_days": 365,
+          "regularization": 3,
+          "dixon_coles": true,
+          "shot_weight": 0.7
+        },
+        "training_cutoff": "2026-12-25",
+        "latest_training_result": "2026-12-21",
+        "training_matches": 9760,
+        "rho": -0.03487571670789789,
+        "optimizer_iterations": 121,
+        "count_refinements": [
+          "cards",
+          "corners",
+          "fouls",
+          "shots",
+          "sot"
+        ],
+        "count_model_version": "venue-shrunk-count-v1"
+      },
+      "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+      "sources": [
+        "match_stats_4ligas.csv",
+        "match_stats_actualseason.csv",
+        "match_stats_champions_actualseason.csv"
+      ],
+      "latest_observation": "2026-12-21",
+      "data_warnings": [],
+      "quality": {
+        "effective_sample_min": 14.4,
+        "statistics_scope": "competition_only",
+        "champions_calibration_validated": false
+      },
+      "forma_home": {
+        "temporada": {
+          "partidos": 8,
+          "victorias": 2,
+          "empates": 4,
+          "derrotas": 2,
+          "puntos_por_partido": 1.25,
+          "goals_for": 1.38,
+          "goals_against": 1.38,
+          "shots_for": 14.12,
+          "shots_against": 12.25,
+          "sot_for": 4.38,
+          "sot_against": 4.12,
+          "corners_for": 6.12,
+          "corners_against": 3.62,
+          "cards_for": 2.25,
+          "cards_against": 3.62,
+          "fouls_for": 12.0,
+          "fouls_against": 14.5,
+          "conversion": 0.098,
+          "precision": 0.31,
+          "presion_ofensiva": 24.62,
+          "diferencia_tiros": 1.87,
+          "diferencia_corners": 2.5,
+          "diferencia_tiros_arco": 0.26,
+          "diferencia_goles": 0.0
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 3,
+          "empates": 4,
+          "derrotas": 3,
+          "puntos_por_partido": 1.3,
+          "goals_for": 1.6,
+          "goals_against": 1.5,
+          "shots_for": 13.2,
+          "shots_against": 12.4,
+          "sot_for": 4.5,
+          "sot_against": 4.3,
+          "corners_for": 5.8,
+          "corners_against": 4.3,
+          "cards_for": 2.3,
+          "cards_against": 3.5,
+          "fouls_for": 12.0,
+          "fouls_against": 13.7,
+          "conversion": 0.121,
+          "precision": 0.341,
+          "presion_ofensiva": 23.5,
+          "diferencia_tiros": 0.8,
+          "diferencia_corners": 1.5,
+          "diferencia_tiros_arco": 0.2,
+          "diferencia_goles": 0.1
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 2,
+          "empates": 3,
+          "derrotas": 0,
+          "puntos_por_partido": 1.8,
+          "goals_for": 1.6,
+          "goals_against": 1.2,
+          "shots_for": 15.8,
+          "shots_against": 11.0,
+          "sot_for": 4.6,
+          "sot_against": 4.0,
+          "corners_for": 7.8,
+          "corners_against": 4.4,
+          "cards_for": 2.2,
+          "cards_against": 3.6,
+          "fouls_for": 12.2,
+          "fouls_against": 14.0,
+          "conversion": 0.101,
+          "precision": 0.291,
+          "presion_ofensiva": 28.2,
+          "diferencia_tiros": 4.8,
+          "diferencia_corners": 3.4,
+          "diferencia_tiros_arco": 0.6,
+          "diferencia_goles": 0.4
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 0,
+          "puntos_por_partido": 1.67,
+          "goals_for": 1.67,
+          "goals_against": 1.33,
+          "shots_for": 18.33,
+          "shots_against": 8.67,
+          "sot_for": 6.0,
+          "sot_against": 2.67,
+          "corners_for": 9.33,
+          "corners_against": 2.67,
+          "cards_for": 2.0,
+          "cards_against": 3.67,
+          "fouls_for": 11.0,
+          "fouls_against": 13.67,
+          "conversion": 0.091,
+          "precision": 0.327,
+          "presion_ofensiva": 33.66,
+          "diferencia_tiros": 9.66,
+          "diferencia_corners": 6.66,
+          "diferencia_tiros_arco": 3.33,
+          "diferencia_goles": 0.34
+        }
+      },
+      "forma_away": {
+        "temporada": {
+          "partidos": 8,
+          "victorias": 2,
+          "empates": 3,
+          "derrotas": 3,
+          "puntos_por_partido": 1.12,
+          "goals_for": 0.88,
+          "goals_against": 1.0,
+          "shots_for": 11.88,
+          "shots_against": 14.25,
+          "sot_for": 3.5,
+          "sot_against": 4.38,
+          "corners_for": 3.88,
+          "corners_against": 4.62,
+          "cards_for": 2.0,
+          "cards_against": 1.5,
+          "fouls_for": 14.5,
+          "fouls_against": 11.75,
+          "conversion": 0.074,
+          "precision": 0.295,
+          "presion_ofensiva": 19.26,
+          "diferencia_tiros": -2.37,
+          "diferencia_corners": -0.74,
+          "diferencia_tiros_arco": -0.88,
+          "diferencia_goles": -0.12
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 2,
+          "empates": 4,
+          "derrotas": 4,
+          "puntos_por_partido": 1.0,
+          "goals_for": 0.8,
+          "goals_against": 1.2,
+          "shots_for": 11.9,
+          "shots_against": 14.6,
+          "sot_for": 3.5,
+          "sot_against": 4.7,
+          "corners_for": 3.7,
+          "corners_against": 5.7,
+          "cards_for": 2.0,
+          "cards_against": 1.5,
+          "fouls_for": 13.7,
+          "fouls_against": 11.7,
+          "conversion": 0.067,
+          "precision": 0.294,
+          "presion_ofensiva": 19.1,
+          "diferencia_tiros": -2.7,
+          "diferencia_corners": -2.0,
+          "diferencia_tiros_arco": -1.2,
+          "diferencia_goles": -0.4
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 2,
+          "puntos_por_partido": 1.0,
+          "goals_for": 0.8,
+          "goals_against": 1.0,
+          "shots_for": 12.6,
+          "shots_against": 13.8,
+          "sot_for": 3.0,
+          "sot_against": 4.4,
+          "corners_for": 3.8,
+          "corners_against": 5.0,
+          "cards_for": 1.6,
+          "cards_against": 1.2,
+          "fouls_for": 13.2,
+          "fouls_against": 10.8,
+          "conversion": 0.063,
+          "precision": 0.238,
+          "presion_ofensiva": 19.4,
+          "diferencia_tiros": -1.2,
+          "diferencia_corners": -1.2,
+          "diferencia_tiros_arco": -1.4,
+          "diferencia_goles": -0.2
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 1,
+          "empates": 1,
+          "derrotas": 1,
+          "puntos_por_partido": 1.33,
+          "goals_for": 1.33,
+          "goals_against": 1.0,
+          "shots_for": 14.0,
+          "shots_against": 14.33,
+          "sot_for": 3.33,
+          "sot_against": 4.33,
+          "corners_for": 3.33,
+          "corners_against": 5.67,
+          "cards_for": 1.33,
+          "cards_against": 1.0,
+          "fouls_for": 12.33,
+          "fouls_against": 10.67,
+          "conversion": 0.095,
+          "precision": 0.238,
+          "presion_ofensiva": 20.66,
+          "diferencia_tiros": -0.33,
+          "diferencia_corners": -2.34,
+          "diferencia_tiros_arco": -1.0,
+          "diferencia_goles": 0.33
+        }
+      },
+      "contexto_home": "local",
+      "contexto_away": "visitante",
+      "cruces": {
+        "goals": {
+          "home": 1.5736322396019549,
+          "away": 1.1311525433878555,
+          "method": "attack-defence-v3-shots"
+        },
+        "corners": {
+          "home": 6.0881442214240415,
+          "away": 3.7543064375370507,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "cards": {
+          "home": 1.7051117533639182,
+          "away": 2.4906314331707513,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "shots": {
+          "home": 14.232540004040814,
+          "away": 10.767878064888613,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "sot": {
+          "home": 5.429777270417165,
+          "away": 3.647199638564378,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "fouls": {
+          "home": 10.841074197800063,
+          "away": 13.62445572532642,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        }
+      },
+      "cc_detalle": {
+        "corners_home": 6.0881442214240415,
+        "corners_away": 3.7543064375370507,
+        "corners_total": 9.842450658961091,
+        "corners_rango": "5-16",
+        "cards_home": 1.7051117533639182,
+        "cards_away": 2.4906314331707513,
+        "cards_total": 4.19574318653467,
+        "cards_rango": "1-8",
+        "shots_home": 14.232540004040814,
+        "shots_away": 10.767878064888613,
+        "shots_total": 25.000418068929427,
+        "sot_home": 5.429777270417165,
+        "sot_away": 3.647199638564378,
+        "sot_total": 9.076976908981543,
+        "fouls_home": 10.841074197800063,
+        "fouls_away": 13.62445572532642,
+        "fouls_total": 24.465529923126482,
+        "partidos_home": 103,
+        "partidos_away": 65
+      },
+      "h2h_ida": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2022-03-10",
+            "marcador": "3-0",
+            "corners": "5-3",
+            "tarjetas": "3-5"
+          },
+          {
+            "fecha": "2022-10-02",
+            "marcador": "0-0",
+            "corners": "9-2",
+            "tarjetas": "2-4"
+          },
+          {
+            "fecha": "2023-01-13",
+            "marcador": "2-1",
+            "corners": "0-11",
+            "tarjetas": "2-2"
+          },
+          {
+            "fecha": "2025-11-23",
+            "marcador": "2-1",
+            "corners": "3-3",
+            "tarjetas": "1-5"
+          },
+          {
+            "fecha": "2026-02-21",
+            "marcador": "1-1",
+            "corners": "7-2",
+            "tarjetas": "1-4"
+          }
+        ],
+        "goles_favor_ponderado": 1.47,
+        "goles_contra_ponderado": 0.92
+      },
+      "h2h_vuelta": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2022-03-10",
+            "marcador": "0-3",
+            "corners": "3-5",
+            "tarjetas": "5-3"
+          },
+          {
+            "fecha": "2022-10-02",
+            "marcador": "0-0",
+            "corners": "2-9",
+            "tarjetas": "4-2"
+          },
+          {
+            "fecha": "2023-01-13",
+            "marcador": "1-2",
+            "corners": "11-0",
+            "tarjetas": "2-2"
+          },
+          {
+            "fecha": "2025-11-23",
+            "marcador": "1-2",
+            "corners": "3-3",
+            "tarjetas": "5-1"
+          },
+          {
+            "fecha": "2026-02-21",
+            "marcador": "1-1",
+            "corners": "2-7",
+            "tarjetas": "4-1"
+          }
+        ],
+        "goles_favor_ponderado": 0.92,
+        "goles_contra_ponderado": 1.47
+      },
+      "h2h_total_partidos": 5,
+      "h2h_adjusts_goals": false,
+      "tendencias_home": {
+        "goals_for": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              1.38
+            ],
+            [
+              "ultimos_10",
+              1.6
+            ],
+            [
+              "ultimos_5",
+              1.6
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": 21.0
+        },
+        "goals_against": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.38
+            ],
+            [
+              "ultimos_10",
+              1.5
+            ],
+            [
+              "ultimos_5",
+              1.2
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -3.6
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              14.12
+            ],
+            [
+              "ultimos_10",
+              13.2
+            ],
+            [
+              "ultimos_5",
+              15.8
+            ],
+            [
+              "ultimos_3",
+              18.33
+            ]
+          ],
+          "cambio_pct_ultimo": 29.8
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              6.12
+            ],
+            [
+              "ultimos_10",
+              5.8
+            ],
+            [
+              "ultimos_5",
+              7.8
+            ],
+            [
+              "ultimos_3",
+              9.33
+            ]
+          ],
+          "cambio_pct_ultimo": 52.5
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.25
+            ],
+            [
+              "ultimos_10",
+              2.3
+            ],
+            [
+              "ultimos_5",
+              2.2
+            ],
+            [
+              "ultimos_3",
+              2.0
+            ]
+          ],
+          "cambio_pct_ultimo": -11.1
+        }
+      },
+      "tendencias_away": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              0.88
+            ],
+            [
+              "ultimos_10",
+              0.8
+            ],
+            [
+              "ultimos_5",
+              0.8
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": 51.1
+        },
+        "goals_against": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.0
+            ],
+            [
+              "ultimos_10",
+              1.2
+            ],
+            [
+              "ultimos_5",
+              1.0
+            ],
+            [
+              "ultimos_3",
+              1.0
+            ]
+          ],
+          "cambio_pct_ultimo": 0.0
+        },
+        "shots_for": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              11.88
+            ],
+            [
+              "ultimos_10",
+              11.9
+            ],
+            [
+              "ultimos_5",
+              12.6
+            ],
+            [
+              "ultimos_3",
+              14.0
+            ]
+          ],
+          "cambio_pct_ultimo": 17.8
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              3.88
+            ],
+            [
+              "ultimos_10",
+              3.7
+            ],
+            [
+              "ultimos_5",
+              3.8
+            ],
+            [
+              "ultimos_3",
+              3.33
+            ]
+          ],
+          "cambio_pct_ultimo": -14.2
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.0
+            ],
+            [
+              "ultimos_10",
+              2.0
+            ],
+            [
+              "ultimos_5",
+              1.6
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -33.5
+        }
+      },
+      "lam_home": 1.5736322396019549,
+      "lam_away": 1.1311525433878555,
+      "p_home": 46.916586733939276,
+      "p_draw": 26.02293679968885,
+      "p_away": 27.06047646637188,
+      "raw_1x2": [
+        47.15820135592319,
+        25.895697896624643,
+        26.946100747452167
+      ],
+      "temperature": 1.0170313276970937,
+      "marcadores_top5": [
+        [
+          "1-1",
+          12.32
+        ],
+        [
+          "1-0",
+          10.11
+        ],
+        [
+          "2-1",
+          9.37
+        ],
+        [
+          "2-0",
+          8.28
+        ],
+        [
+          "0-1",
+          7.15
+        ]
+      ],
+      "marcador_top1": [
+        "1-1",
+        12.32
+      ],
+      "btts": 54.10848364385591,
+      "goal_lines": {
+        "0.5": {
+          "over": 0.9289631193799659,
+          "under": 0.07103688062003422,
+          "push": 0.0
+        },
+        "1.5": {
+          "over": 0.7563586817389714,
+          "under": 0.24364131826102856,
+          "push": 0.0
+        },
+        "2.5": {
+          "over": 0.5075468810373863,
+          "under": 0.4924531189626137,
+          "push": 0.0
+        },
+        "3.5": {
+          "over": 0.28696299321679175,
+          "under": 0.7130370067832082,
+          "push": 0.0
+        }
+      },
+      "count_markets": {
+        "corners": {
+          "status": "estimate",
+          "mean": 9.842450658961091,
+          "distribution": "negative_binomial",
+          "dispersion": 0.011205564519847772,
+          "calibrated": false,
+          "interval_90": [
+            5,
+            16
+          ],
+          "lines": {
+            "7.5": {
+              "over": 0.7511969847034834,
+              "under": 0.2488030152965166,
+              "push": 0.0
+            },
+            "8.5": {
+              "over": 0.6380628413141276,
+              "under": 0.36193715868587245,
+              "push": 0.0
+            },
+            "9.5": {
+              "over": 0.5166393392442274,
+              "under": 0.48336066075577255,
+              "push": 0.0
+            },
+            "10.5": {
+              "over": 0.39814498277345717,
+              "under": 0.6018550172265429,
+              "push": 0.0
+            }
+          }
+        },
+        "cards": {
+          "status": "estimate",
+          "mean": 4.19574318653467,
+          "distribution": "negative_binomial",
+          "dispersion": 0.029516213148273268,
+          "calibrated": false,
+          "interval_90": [
+            1,
+            8
+          ],
+          "lines": {
+            "2.5": {
+              "over": 0.7719857896139471,
+              "under": 0.22801421038605288,
+              "push": 0.0
+            },
+            "3.5": {
+              "over": 0.5909278709895123,
+              "under": 0.4090721290104877,
+              "push": 0.0
+            },
+            "4.5": {
+              "over": 0.40697403984988556,
+              "under": 0.5930259601501144,
+              "push": 0.0
+            },
+            "5.5": {
+              "over": 0.25340301106819,
+              "under": 0.74659698893181,
+              "push": 0.0
+            }
+          }
+        }
+      },
+      "linea_goles": {
+        "tipo": "Más de",
+        "linea": 2.5,
+        "confianza": 50.75468810373863,
+        "calibrated": false
+      },
+      "linea_corners": null,
+      "linea_tarjetas": null,
+      "market_calibration": {
+        "1x2": "domestic temperature calibration",
+        "btts_goals_scores": "raw distribution, separately uncalibrated",
+        "corners_cards": "dispersion estimates, not validated"
+      },
+      "elo_home": 1670.0734879839006,
+      "elo_away": 1617.3143952290302,
+      "elo_used_for_goals": false,
+      "confianza": {
+        "nivel": "Probabilidad estimada",
+        "calibrated": true,
+        "sample_effective_home": 14.5,
+        "sample_effective_away": 14.4,
+        "note": "La probabilidad del favorito no mide certeza ni rentabilidad."
+      },
+      "datos_curiosos": [],
+      "conclusion": "Resultado más probable: Aston Villa (46.9%). Goles esperados: Aston Villa 1.57 — Leeds 1.13. Probabilidad estimada, no certeza.",
+      "fixture_id": "560702",
+      "jornada": 17,
+      "hora": "12:30",
+      "kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "calendar_status": "TIMED",
+      "forecast_scope": "next_complete_round"
+    },
+    {
+      "schema_version": 2,
+      "local": "Everton",
+      "visitante": "Sunderland",
+      "competition": "Premier League",
+      "fecha": "2026-12-26",
+      "cutoff": "2026-12-25",
+      "generated_at": "2026-12-26T04:43:56.152798+00:00",
+      "model": {
+        "version": "attack-defence-v3-shots",
+        "shot_coverage": 0.9997950819672131,
+        "config": {
+          "half_life_days": 365,
+          "regularization": 3,
+          "dixon_coles": true,
+          "shot_weight": 0.7
+        },
+        "training_cutoff": "2026-12-25",
+        "latest_training_result": "2026-12-21",
+        "training_matches": 9760,
+        "rho": -0.03487571670789789,
+        "optimizer_iterations": 121,
+        "count_refinements": [
+          "cards",
+          "corners",
+          "fouls",
+          "shots",
+          "sot"
+        ],
+        "count_model_version": "venue-shrunk-count-v1"
+      },
+      "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+      "sources": [
+        "match_stats_4ligas.csv",
+        "match_stats_actualseason.csv",
+        "match_stats_champions_actualseason.csv"
+      ],
+      "latest_observation": "2026-12-21",
+      "data_warnings": [],
+      "quality": {
+        "effective_sample_min": 13.8,
+        "statistics_scope": "competition_only",
+        "champions_calibration_validated": false
+      },
+      "forma_home": {
+        "temporada": {
+          "partidos": 7,
+          "victorias": 3,
+          "empates": 3,
+          "derrotas": 1,
+          "puntos_por_partido": 1.71,
+          "goals_for": 1.57,
+          "goals_against": 1.14,
+          "shots_for": 15.86,
+          "shots_against": 15.29,
+          "sot_for": 5.0,
+          "sot_against": 4.43,
+          "corners_for": 5.0,
+          "corners_against": 4.29,
+          "cards_for": 1.71,
+          "cards_against": 2.29,
+          "fouls_for": 7.57,
+          "fouls_against": 11.29,
+          "conversion": 0.099,
+          "precision": 0.315,
+          "presion_ofensiva": 25.86,
+          "diferencia_tiros": 0.57,
+          "diferencia_corners": 0.71,
+          "diferencia_tiros_arco": 0.57,
+          "diferencia_goles": 0.43
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 3,
+          "empates": 4,
+          "derrotas": 3,
+          "puntos_por_partido": 1.3,
+          "goals_for": 1.6,
+          "goals_against": 1.6,
+          "shots_for": 14.5,
+          "shots_against": 14.9,
+          "sot_for": 4.9,
+          "sot_against": 4.4,
+          "corners_for": 4.4,
+          "corners_against": 4.7,
+          "cards_for": 2.1,
+          "cards_against": 1.7,
+          "fouls_for": 9.0,
+          "fouls_against": 10.5,
+          "conversion": 0.11,
+          "precision": 0.338,
+          "presion_ofensiva": 23.8,
+          "diferencia_tiros": -0.4,
+          "diferencia_corners": -0.3,
+          "diferencia_tiros_arco": 0.5,
+          "diferencia_goles": 0.0
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 2,
+          "empates": 2,
+          "derrotas": 1,
+          "puntos_por_partido": 1.6,
+          "goals_for": 1.4,
+          "goals_against": 1.2,
+          "shots_for": 15.4,
+          "shots_against": 16.4,
+          "sot_for": 4.8,
+          "sot_against": 4.8,
+          "corners_for": 5.4,
+          "corners_against": 5.4,
+          "cards_for": 1.8,
+          "cards_against": 2.4,
+          "fouls_for": 8.2,
+          "fouls_against": 10.6,
+          "conversion": 0.091,
+          "precision": 0.312,
+          "presion_ofensiva": 25.6,
+          "diferencia_tiros": -1.0,
+          "diferencia_corners": 0.0,
+          "diferencia_tiros_arco": 0.0,
+          "diferencia_goles": 0.2
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 0,
+          "puntos_por_partido": 1.67,
+          "goals_for": 2.0,
+          "goals_against": 1.33,
+          "shots_for": 16.67,
+          "shots_against": 17.0,
+          "sot_for": 5.67,
+          "sot_against": 4.33,
+          "corners_for": 6.0,
+          "corners_against": 5.33,
+          "cards_for": 1.33,
+          "cards_against": 1.33,
+          "fouls_for": 9.0,
+          "fouls_against": 8.67,
+          "conversion": 0.12,
+          "precision": 0.34,
+          "presion_ofensiva": 28.34,
+          "diferencia_tiros": -0.33,
+          "diferencia_corners": 0.67,
+          "diferencia_tiros_arco": 1.34,
+          "diferencia_goles": 0.67
+        }
+      },
+      "forma_away": {
+        "temporada": {
+          "partidos": 8,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 5,
+          "puntos_por_partido": 0.62,
+          "goals_for": 1.0,
+          "goals_against": 1.88,
+          "shots_for": 10.5,
+          "shots_against": 18.12,
+          "sot_for": 3.25,
+          "sot_against": 4.88,
+          "corners_for": 3.0,
+          "corners_against": 6.88,
+          "cards_for": 2.0,
+          "cards_against": 1.62,
+          "fouls_for": 12.12,
+          "fouls_against": 13.88,
+          "conversion": 0.095,
+          "precision": 0.31,
+          "presion_ofensiva": 16.75,
+          "diferencia_tiros": -7.62,
+          "diferencia_corners": -3.88,
+          "diferencia_tiros_arco": -1.63,
+          "diferencia_goles": -0.88
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 2,
+          "empates": 3,
+          "derrotas": 5,
+          "puntos_por_partido": 0.9,
+          "goals_for": 1.2,
+          "goals_against": 1.7,
+          "shots_for": 10.1,
+          "shots_against": 17.5,
+          "sot_for": 3.1,
+          "sot_against": 5.0,
+          "corners_for": 2.9,
+          "corners_against": 6.4,
+          "cards_for": 2.1,
+          "cards_against": 1.6,
+          "fouls_for": 11.7,
+          "fouls_against": 13.6,
+          "conversion": 0.119,
+          "precision": 0.307,
+          "presion_ofensiva": 16.1,
+          "diferencia_tiros": -7.4,
+          "diferencia_corners": -3.5,
+          "diferencia_tiros_arco": -1.9,
+          "diferencia_goles": -0.5
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 1,
+          "empates": 1,
+          "derrotas": 3,
+          "puntos_por_partido": 0.8,
+          "goals_for": 0.6,
+          "goals_against": 1.4,
+          "shots_for": 8.4,
+          "shots_against": 21.4,
+          "sot_for": 1.6,
+          "sot_against": 5.6,
+          "corners_for": 2.2,
+          "corners_against": 8.4,
+          "cards_for": 2.0,
+          "cards_against": 2.0,
+          "fouls_for": 12.0,
+          "fouls_against": 13.2,
+          "conversion": 0.071,
+          "precision": 0.19,
+          "presion_ofensiva": 12.2,
+          "diferencia_tiros": -13.0,
+          "diferencia_corners": -6.2,
+          "diferencia_tiros_arco": -4.0,
+          "diferencia_goles": -0.8
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 1,
+          "empates": 1,
+          "derrotas": 1,
+          "puntos_por_partido": 1.33,
+          "goals_for": 0.67,
+          "goals_against": 0.67,
+          "shots_for": 7.33,
+          "shots_against": 22.0,
+          "sot_for": 2.0,
+          "sot_against": 6.0,
+          "corners_for": 1.33,
+          "corners_against": 11.0,
+          "cards_for": 2.0,
+          "cards_against": 1.67,
+          "fouls_for": 14.67,
+          "fouls_against": 11.33,
+          "conversion": 0.091,
+          "precision": 0.273,
+          "presion_ofensiva": 10.66,
+          "diferencia_tiros": -14.67,
+          "diferencia_corners": -9.67,
+          "diferencia_tiros_arco": -4.0,
+          "diferencia_goles": 0.0
+        }
+      },
+      "contexto_home": "local",
+      "contexto_away": "visitante",
+      "cruces": {
+        "goals": {
+          "home": 1.2945469041090347,
+          "away": 0.9444148112700077,
+          "method": "attack-defence-v3-shots"
+        },
+        "corners": {
+          "home": 5.388816657132621,
+          "away": 3.9424218753205387,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "cards": {
+          "home": 1.7809864083767444,
+          "away": 2.0870784577899695,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "shots": {
+          "home": 15.058816103762473,
+          "away": 10.21187906545705,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "sot": {
+          "home": 4.901059734720382,
+          "away": 3.554791137641189,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "fouls": {
+          "home": 10.838186188660853,
+          "away": 11.330407213218255,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        }
+      },
+      "cc_detalle": {
+        "corners_home": 5.388816657132621,
+        "corners_away": 3.9424218753205387,
+        "corners_total": 9.33123853245316,
+        "corners_rango": "4-15",
+        "cards_home": 1.7809864083767444,
+        "cards_away": 2.0870784577899695,
+        "cards_total": 3.868064866166714,
+        "cards_rango": "1-8",
+        "shots_home": 15.058816103762473,
+        "shots_away": 10.21187906545705,
+        "shots_total": 25.270695169219522,
+        "sot_home": 4.901059734720382,
+        "sot_away": 3.554791137641189,
+        "sot_total": 8.455850872361571,
+        "fouls_home": 10.838186188660853,
+        "fouls_away": 11.330407213218255,
+        "fouls_total": 22.168593401879107,
+        "partidos_home": 102,
+        "partidos_away": 27
+      },
+      "h2h_ida": {
+        "partidos": 2,
+        "detalle": [
+          {
+            "fecha": "2025-11-03",
+            "marcador": "1-1",
+            "corners": "1-4",
+            "tarjetas": "2-3"
+          },
+          {
+            "fecha": "2026-05-17",
+            "marcador": "1-3",
+            "corners": "3-2",
+            "tarjetas": "3-0"
+          }
+        ],
+        "goles_favor_ponderado": 1.0,
+        "goles_contra_ponderado": 2.18
+      },
+      "h2h_vuelta": {
+        "partidos": 2,
+        "detalle": [
+          {
+            "fecha": "2025-11-03",
+            "marcador": "1-1",
+            "corners": "4-1",
+            "tarjetas": "3-2"
+          },
+          {
+            "fecha": "2026-05-17",
+            "marcador": "3-1",
+            "corners": "2-3",
+            "tarjetas": "0-3"
+          }
+        ],
+        "goles_favor_ponderado": 2.18,
+        "goles_contra_ponderado": 1.0
+      },
+      "h2h_total_partidos": 2,
+      "h2h_adjusts_goals": false,
+      "tendencias_home": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.57
+            ],
+            [
+              "ultimos_10",
+              1.6
+            ],
+            [
+              "ultimos_5",
+              1.4
+            ],
+            [
+              "ultimos_3",
+              2.0
+            ]
+          ],
+          "cambio_pct_ultimo": 27.4
+        },
+        "goals_against": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              1.14
+            ],
+            [
+              "ultimos_10",
+              1.6
+            ],
+            [
+              "ultimos_5",
+              1.2
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": 16.7
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              15.86
+            ],
+            [
+              "ultimos_10",
+              14.5
+            ],
+            [
+              "ultimos_5",
+              15.4
+            ],
+            [
+              "ultimos_3",
+              16.67
+            ]
+          ],
+          "cambio_pct_ultimo": 5.1
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              5.0
+            ],
+            [
+              "ultimos_10",
+              4.4
+            ],
+            [
+              "ultimos_5",
+              5.4
+            ],
+            [
+              "ultimos_3",
+              6.0
+            ]
+          ],
+          "cambio_pct_ultimo": 20.0
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.71
+            ],
+            [
+              "ultimos_10",
+              2.1
+            ],
+            [
+              "ultimos_5",
+              1.8
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -22.2
+        }
+      },
+      "tendencias_away": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.0
+            ],
+            [
+              "ultimos_10",
+              1.2
+            ],
+            [
+              "ultimos_5",
+              0.6
+            ],
+            [
+              "ultimos_3",
+              0.67
+            ]
+          ],
+          "cambio_pct_ultimo": -33.0
+        },
+        "goals_against": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              1.88
+            ],
+            [
+              "ultimos_10",
+              1.7
+            ],
+            [
+              "ultimos_5",
+              1.4
+            ],
+            [
+              "ultimos_3",
+              0.67
+            ]
+          ],
+          "cambio_pct_ultimo": -64.4
+        },
+        "shots_for": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              10.5
+            ],
+            [
+              "ultimos_10",
+              10.1
+            ],
+            [
+              "ultimos_5",
+              8.4
+            ],
+            [
+              "ultimos_3",
+              7.33
+            ]
+          ],
+          "cambio_pct_ultimo": -30.2
+        },
+        "corners_for": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              3.0
+            ],
+            [
+              "ultimos_10",
+              2.9
+            ],
+            [
+              "ultimos_5",
+              2.2
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -55.7
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.0
+            ],
+            [
+              "ultimos_10",
+              2.1
+            ],
+            [
+              "ultimos_5",
+              2.0
+            ],
+            [
+              "ultimos_3",
+              2.0
+            ]
+          ],
+          "cambio_pct_ultimo": 0.0
+        }
+      },
+      "lam_home": 1.2945469041090347,
+      "lam_away": 0.9444148112700077,
+      "p_home": 43.929543796238534,
+      "p_draw": 29.239088732517228,
+      "p_away": 26.83136747124424,
+      "raw_1x2": [
+        44.11764777361607,
+        29.161406844271102,
+        26.720945382112838
+      ],
+      "temperature": 1.0170313276970937,
+      "marcadores_top5": [
+        [
+          "1-1",
+          13.48
+        ],
+        [
+          "1-0",
+          13.34
+        ],
+        [
+          "0-0",
+          11.11
+        ],
+        [
+          "0-1",
+          9.61
+        ],
+        [
+          "2-0",
+          8.93
+        ]
+      ],
+      "marcador_top1": [
+        "1-1",
+        13.48
+      ],
+      "btts": 44.81839784588351,
+      "goal_lines": {
+        "0.5": {
+          "over": 0.8888869387232438,
+          "under": 0.11111306127675667,
+          "push": 0.0
+        },
+        "1.5": {
+          "over": 0.6593707432474984,
+          "under": 0.3406292567525018,
+          "push": 0.0
+        },
+        "2.5": {
+          "over": 0.38771402634787894,
+          "under": 0.6122859736521211,
+          "push": 0.0
+        },
+        "3.5": {
+          "over": 0.18836228481598025,
+          "under": 0.8116377151840198,
+          "push": 0.0
+        }
+      },
+      "count_markets": {
+        "corners": {
+          "status": "estimate",
+          "mean": 9.33123853245316,
+          "distribution": "negative_binomial",
+          "dispersion": 0.011205564519847772,
+          "calibrated": false,
+          "interval_90": [
+            4,
+            15
+          ],
+          "lines": {
+            "7.5": {
+              "over": 0.7009321147067737,
+              "under": 0.2990678852932262,
+              "push": 0.0
+            },
+            "8.5": {
+              "over": 0.5788268708100462,
+              "under": 0.42117312918995375,
+              "push": 0.0
+            },
+            "9.5": {
+              "over": 0.453937373629019,
+              "under": 0.546062626370981,
+              "push": 0.0
+            },
+            "10.5": {
+              "over": 0.33779161119151846,
+              "under": 0.6622083888084815,
+              "push": 0.0
+            }
+          }
+        },
+        "cards": {
+          "status": "estimate",
+          "mean": 3.868064866166714,
+          "distribution": "negative_binomial",
+          "dispersion": 0.029516213148273268,
+          "calibrated": false,
+          "interval_90": [
+            1,
+            8
+          ],
+          "lines": {
+            "2.5": {
+              "over": 0.7260342016172148,
+              "under": 0.2739657983827853,
+              "push": 0.0
+            },
+            "3.5": {
+              "over": 0.5309112482674724,
+              "under": 0.4690887517325276,
+              "push": 0.0
+            },
+            "4.5": {
+              "over": 0.34656332383515326,
+              "under": 0.6534366761648467,
+              "push": 0.0
+            },
+            "5.5": {
+              "over": 0.2034509166682578,
+              "under": 0.7965490833317422,
+              "push": 0.0
+            }
+          }
+        }
+      },
+      "linea_goles": {
+        "tipo": "Menos de",
+        "linea": 2.5,
+        "confianza": 61.22859736521211,
+        "calibrated": false
+      },
+      "linea_corners": null,
+      "linea_tarjetas": null,
+      "market_calibration": {
+        "1x2": "domestic temperature calibration",
+        "btts_goals_scores": "raw distribution, separately uncalibrated",
+        "corners_cards": "dispersion estimates, not validated"
+      },
+      "elo_home": 1521.0100230276457,
+      "elo_away": 1489.8695489311256,
+      "elo_used_for_goals": false,
+      "confianza": {
+        "nivel": "Probabilidad estimada",
+        "calibrated": true,
+        "sample_effective_home": 14.5,
+        "sample_effective_away": 13.8,
+        "note": "La probabilidad del favorito no mide certeza ni rentabilidad."
+      },
+      "datos_curiosos": [],
+      "conclusion": "Resultado más probable: Everton (43.9%). Goles esperados: Everton 1.29 — Sunderland 0.94. Probabilidad estimada, no certeza.",
+      "fixture_id": "560705",
+      "jornada": 17,
+      "hora": "15:00",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "calendar_status": "TIMED",
+      "forecast_scope": "next_complete_round"
+    },
+    {
+      "schema_version": 2,
+      "local": "Fulham",
+      "visitante": "Brighton",
+      "competition": "Premier League",
+      "fecha": "2026-12-26",
+      "cutoff": "2026-12-25",
+      "generated_at": "2026-12-26T04:43:56.792408+00:00",
+      "model": {
+        "version": "attack-defence-v3-shots",
+        "shot_coverage": 0.9997950819672131,
+        "config": {
+          "half_life_days": 365,
+          "regularization": 3,
+          "dixon_coles": true,
+          "shot_weight": 0.7
+        },
+        "training_cutoff": "2026-12-25",
+        "latest_training_result": "2026-12-21",
+        "training_matches": 9760,
+        "rho": -0.03487571670789789,
+        "optimizer_iterations": 121,
+        "count_refinements": [
+          "cards",
+          "corners",
+          "fouls",
+          "shots",
+          "sot"
+        ],
+        "count_model_version": "venue-shrunk-count-v1"
+      },
+      "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+      "sources": [
+        "match_stats_4ligas.csv",
+        "match_stats_actualseason.csv",
+        "match_stats_champions_actualseason.csv"
+      ],
+      "latest_observation": "2026-12-21",
+      "data_warnings": [],
+      "quality": {
+        "effective_sample_min": 14.4,
+        "statistics_scope": "competition_only",
+        "champions_calibration_validated": false
+      },
+      "forma_home": {
+        "temporada": {
+          "partidos": 7,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 4,
+          "puntos_por_partido": 0.71,
+          "goals_for": 1.14,
+          "goals_against": 1.71,
+          "shots_for": 15.86,
+          "shots_against": 13.57,
+          "sot_for": 5.57,
+          "sot_against": 4.57,
+          "corners_for": 5.71,
+          "corners_against": 3.86,
+          "cards_for": 1.86,
+          "cards_against": 1.71,
+          "fouls_for": 10.86,
+          "fouls_against": 9.29,
+          "conversion": 0.072,
+          "precision": 0.351,
+          "presion_ofensiva": 27.14,
+          "diferencia_tiros": 2.29,
+          "diferencia_corners": 1.85,
+          "diferencia_tiros_arco": 1.0,
+          "diferencia_goles": -0.57
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 3,
+          "empates": 2,
+          "derrotas": 5,
+          "puntos_por_partido": 1.1,
+          "goals_for": 1.1,
+          "goals_against": 1.3,
+          "shots_for": 15.9,
+          "shots_against": 12.2,
+          "sot_for": 5.3,
+          "sot_against": 4.0,
+          "corners_for": 5.9,
+          "corners_against": 4.0,
+          "cards_for": 2.2,
+          "cards_against": 1.9,
+          "fouls_for": 11.5,
+          "fouls_against": 10.4,
+          "conversion": 0.069,
+          "precision": 0.333,
+          "presion_ofensiva": 27.1,
+          "diferencia_tiros": 3.7,
+          "diferencia_corners": 1.9,
+          "diferencia_tiros_arco": 1.3,
+          "diferencia_goles": -0.2
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 2,
+          "puntos_por_partido": 1.0,
+          "goals_for": 0.8,
+          "goals_against": 1.2,
+          "shots_for": 14.4,
+          "shots_against": 13.4,
+          "sot_for": 5.4,
+          "sot_against": 4.2,
+          "corners_for": 5.4,
+          "corners_against": 4.4,
+          "cards_for": 2.2,
+          "cards_against": 1.8,
+          "fouls_for": 11.6,
+          "fouls_against": 10.2,
+          "conversion": 0.056,
+          "precision": 0.375,
+          "presion_ofensiva": 25.2,
+          "diferencia_tiros": 1.0,
+          "diferencia_corners": 1.0,
+          "diferencia_tiros_arco": 1.2,
+          "diferencia_goles": -0.4
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 0,
+          "empates": 1,
+          "derrotas": 2,
+          "puntos_por_partido": 0.33,
+          "goals_for": 0.67,
+          "goals_against": 1.67,
+          "shots_for": 14.0,
+          "shots_against": 11.0,
+          "sot_for": 5.0,
+          "sot_against": 5.0,
+          "corners_for": 4.67,
+          "corners_against": 2.33,
+          "cards_for": 1.67,
+          "cards_against": 2.33,
+          "fouls_for": 12.0,
+          "fouls_against": 11.67,
+          "conversion": 0.048,
+          "precision": 0.357,
+          "presion_ofensiva": 23.67,
+          "diferencia_tiros": 3.0,
+          "diferencia_corners": 2.34,
+          "diferencia_tiros_arco": 0.0,
+          "diferencia_goles": -1.0
+        }
+      },
+      "forma_away": {
+        "temporada": {
+          "partidos": 8,
+          "victorias": 3,
+          "empates": 2,
+          "derrotas": 3,
+          "puntos_por_partido": 1.38,
+          "goals_for": 1.38,
+          "goals_against": 1.0,
+          "shots_for": 15.0,
+          "shots_against": 14.38,
+          "sot_for": 4.12,
+          "sot_against": 4.5,
+          "corners_for": 4.38,
+          "corners_against": 4.62,
+          "cards_for": 2.12,
+          "cards_against": 0.75,
+          "fouls_for": 13.38,
+          "fouls_against": 9.25,
+          "conversion": 0.092,
+          "precision": 0.275,
+          "presion_ofensiva": 23.5,
+          "diferencia_tiros": 0.62,
+          "diferencia_corners": -0.24,
+          "diferencia_tiros_arco": -0.38,
+          "diferencia_goles": 0.38
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 3,
+          "empates": 2,
+          "derrotas": 5,
+          "puntos_por_partido": 1.1,
+          "goals_for": 1.2,
+          "goals_against": 1.2,
+          "shots_for": 15.2,
+          "shots_against": 13.5,
+          "sot_for": 4.5,
+          "sot_against": 4.3,
+          "corners_for": 5.3,
+          "corners_against": 4.6,
+          "cards_for": 2.0,
+          "cards_against": 1.0,
+          "fouls_for": 12.6,
+          "fouls_against": 9.3,
+          "conversion": 0.079,
+          "precision": 0.296,
+          "presion_ofensiva": 25.0,
+          "diferencia_tiros": 1.7,
+          "diferencia_corners": 0.7,
+          "diferencia_tiros_arco": 0.2,
+          "diferencia_goles": 0.0
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 2,
+          "puntos_por_partido": 1.0,
+          "goals_for": 0.2,
+          "goals_against": 0.8,
+          "shots_for": 14.0,
+          "shots_against": 14.4,
+          "sot_for": 3.2,
+          "sot_against": 4.2,
+          "corners_for": 4.0,
+          "corners_against": 4.2,
+          "cards_for": 2.4,
+          "cards_against": 0.8,
+          "fouls_for": 13.6,
+          "fouls_against": 10.2,
+          "conversion": 0.014,
+          "precision": 0.229,
+          "presion_ofensiva": 21.2,
+          "diferencia_tiros": -0.4,
+          "diferencia_corners": -0.2,
+          "diferencia_tiros_arco": -1.0,
+          "diferencia_goles": -0.6
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 0,
+          "empates": 2,
+          "derrotas": 1,
+          "puntos_por_partido": 0.67,
+          "goals_for": 0.0,
+          "goals_against": 0.67,
+          "shots_for": 15.33,
+          "shots_against": 12.67,
+          "sot_for": 4.0,
+          "sot_against": 3.67,
+          "corners_for": 5.33,
+          "corners_against": 3.0,
+          "cards_for": 2.33,
+          "cards_against": 1.33,
+          "fouls_for": 15.33,
+          "fouls_against": 9.67,
+          "conversion": 0.0,
+          "precision": 0.261,
+          "presion_ofensiva": 24.66,
+          "diferencia_tiros": 2.66,
+          "diferencia_corners": 2.33,
+          "diferencia_tiros_arco": 0.33,
+          "diferencia_goles": -0.67
+        }
+      },
+      "contexto_home": "local",
+      "contexto_away": "visitante",
+      "cruces": {
+        "goals": {
+          "home": 1.1730321026067785,
+          "away": 1.4427893325576682,
+          "method": "attack-defence-v3-shots"
+        },
+        "corners": {
+          "home": 5.201809356065007,
+          "away": 4.962198245641031,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "cards": {
+          "home": 1.696021897473785,
+          "away": 2.171350570218133,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "shots": {
+          "home": 12.986514138180263,
+          "away": 12.921445089482336,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "sot": {
+          "home": 4.217971806924506,
+          "away": 4.56407337632388,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "fouls": {
+          "home": 9.993885250063373,
+          "away": 11.314555663751731,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        }
+      },
+      "cc_detalle": {
+        "corners_home": 5.201809356065007,
+        "corners_away": 4.962198245641031,
+        "corners_total": 10.164007601706038,
+        "corners_rango": "5-16",
+        "cards_home": 1.696021897473785,
+        "cards_away": 2.171350570218133,
+        "cards_total": 3.867372467691918,
+        "cards_rango": "1-8",
+        "shots_home": 12.986514138180263,
+        "shots_away": 12.921445089482336,
+        "shots_total": 25.9079592276626,
+        "sot_home": 4.217971806924506,
+        "sot_away": 4.56407337632388,
+        "sot_total": 8.782045183248385,
+        "fouls_home": 9.993885250063373,
+        "fouls_away": 11.314555663751731,
+        "fouls_total": 21.308440913815105,
+        "partidos_home": 83,
+        "partidos_away": 103
+      },
+      "h2h_ida": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2024-03-02",
+            "marcador": "3-0",
+            "corners": "2-6",
+            "tarjetas": "1-2"
+          },
+          {
+            "fecha": "2024-12-05",
+            "marcador": "3-1",
+            "corners": "5-6",
+            "tarjetas": "2-2"
+          },
+          {
+            "fecha": "2025-03-08",
+            "marcador": "1-2",
+            "corners": "7-3",
+            "tarjetas": "2-0"
+          },
+          {
+            "fecha": "2025-08-16",
+            "marcador": "1-1",
+            "corners": "3-4",
+            "tarjetas": "3-3"
+          },
+          {
+            "fecha": "2026-01-24",
+            "marcador": "2-1",
+            "corners": "6-6",
+            "tarjetas": "1-1"
+          }
+        ],
+        "goles_favor_ponderado": 1.81,
+        "goles_contra_ponderado": 1.09
+      },
+      "h2h_vuelta": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2024-03-02",
+            "marcador": "0-3",
+            "corners": "6-2",
+            "tarjetas": "2-1"
+          },
+          {
+            "fecha": "2024-12-05",
+            "marcador": "1-3",
+            "corners": "6-5",
+            "tarjetas": "2-2"
+          },
+          {
+            "fecha": "2025-03-08",
+            "marcador": "2-1",
+            "corners": "3-7",
+            "tarjetas": "0-2"
+          },
+          {
+            "fecha": "2025-08-16",
+            "marcador": "1-1",
+            "corners": "4-3",
+            "tarjetas": "3-3"
+          },
+          {
+            "fecha": "2026-01-24",
+            "marcador": "1-2",
+            "corners": "6-6",
+            "tarjetas": "1-1"
+          }
+        ],
+        "goles_favor_ponderado": 1.09,
+        "goles_contra_ponderado": 1.81
+      },
+      "h2h_total_partidos": 5,
+      "h2h_adjusts_goals": false,
+      "tendencias_home": {
+        "goals_for": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              1.14
+            ],
+            [
+              "ultimos_10",
+              1.1
+            ],
+            [
+              "ultimos_5",
+              0.8
+            ],
+            [
+              "ultimos_3",
+              0.67
+            ]
+          ],
+          "cambio_pct_ultimo": -41.2
+        },
+        "goals_against": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              1.71
+            ],
+            [
+              "ultimos_10",
+              1.3
+            ],
+            [
+              "ultimos_5",
+              1.2
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": -2.3
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              15.86
+            ],
+            [
+              "ultimos_10",
+              15.9
+            ],
+            [
+              "ultimos_5",
+              14.4
+            ],
+            [
+              "ultimos_3",
+              14.0
+            ]
+          ],
+          "cambio_pct_ultimo": -11.7
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              5.71
+            ],
+            [
+              "ultimos_10",
+              5.9
+            ],
+            [
+              "ultimos_5",
+              5.4
+            ],
+            [
+              "ultimos_3",
+              4.67
+            ]
+          ],
+          "cambio_pct_ultimo": -18.2
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.86
+            ],
+            [
+              "ultimos_10",
+              2.2
+            ],
+            [
+              "ultimos_5",
+              2.2
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": -10.2
+        }
+      },
+      "tendencias_away": {
+        "goals_for": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              1.38
+            ],
+            [
+              "ultimos_10",
+              1.2
+            ],
+            [
+              "ultimos_5",
+              0.2
+            ],
+            [
+              "ultimos_3",
+              0.0
+            ]
+          ],
+          "cambio_pct_ultimo": -100.0
+        },
+        "goals_against": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.0
+            ],
+            [
+              "ultimos_10",
+              1.2
+            ],
+            [
+              "ultimos_5",
+              0.8
+            ],
+            [
+              "ultimos_3",
+              0.67
+            ]
+          ],
+          "cambio_pct_ultimo": -33.0
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              15.0
+            ],
+            [
+              "ultimos_10",
+              15.2
+            ],
+            [
+              "ultimos_5",
+              14.0
+            ],
+            [
+              "ultimos_3",
+              15.33
+            ]
+          ],
+          "cambio_pct_ultimo": 2.2
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              4.38
+            ],
+            [
+              "ultimos_10",
+              5.3
+            ],
+            [
+              "ultimos_5",
+              4.0
+            ],
+            [
+              "ultimos_3",
+              5.33
+            ]
+          ],
+          "cambio_pct_ultimo": 21.7
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.12
+            ],
+            [
+              "ultimos_10",
+              2.0
+            ],
+            [
+              "ultimos_5",
+              2.4
+            ],
+            [
+              "ultimos_3",
+              2.33
+            ]
+          ],
+          "cambio_pct_ultimo": 9.9
+        }
+      },
+      "lam_home": 1.1730321026067785,
+      "lam_away": 1.4427893325576682,
+      "p_home": 30.336279234187046,
+      "p_draw": 26.984171547936082,
+      "p_away": 42.679549217876875,
+      "raw_1x2": [
+        30.277206868669527,
+        26.87797132049017,
+        42.8448218108403
+      ],
+      "temperature": 1.0170313276970937,
+      "marcadores_top5": [
+        [
+          "1-1",
+          12.8
+        ],
+        [
+          "0-1",
+          10.12
+        ],
+        [
+          "1-2",
+          8.93
+        ],
+        [
+          "1-0",
+          8.14
+        ],
+        [
+          "0-0",
+          7.74
+        ]
+      ],
+      "marcador_top1": [
+        "1-1",
+        12.8
+      ],
+      "btts": 53.17277817464691,
+      "goal_lines": {
+        "0.5": {
+          "over": 0.922577106930393,
+          "under": 0.077422893069607,
+          "push": 0.0
+        },
+        "1.5": {
+          "over": 0.7399707545759184,
+          "under": 0.2600292454240815,
+          "push": 0.0
+        },
+        "2.5": {
+          "over": 0.485535020613159,
+          "under": 0.514464979386841,
+          "push": 0.0
+        },
+        "3.5": {
+          "over": 0.2674447871326455,
+          "under": 0.7325552128673543,
+          "push": 0.0
+        }
+      },
+      "count_markets": {
+        "corners": {
+          "status": "estimate",
+          "mean": 10.164007601706038,
+          "distribution": "negative_binomial",
+          "dispersion": 0.011205564519847772,
+          "calibrated": false,
+          "interval_90": [
+            5,
+            16
+          ],
+          "lines": {
+            "7.5": {
+              "over": 0.779488752388658,
+              "under": 0.22051124761134205,
+              "push": 0.0
+            },
+            "8.5": {
+              "over": 0.6727171262535823,
+              "under": 0.32728287374641774,
+              "push": 0.0
+            },
+            "9.5": {
+              "over": 0.5547612669062967,
+              "under": 0.4452387330937034,
+              "push": 0.0
+            },
+            "10.5": {
+              "over": 0.43627472316567034,
+              "under": 0.5637252768343297,
+              "push": 0.0
+            }
+          }
+        },
+        "cards": {
+          "status": "estimate",
+          "mean": 3.867372467691918,
+          "distribution": "negative_binomial",
+          "dispersion": 0.029516213148273268,
+          "calibrated": false,
+          "interval_90": [
+            1,
+            8
+          ],
+          "lines": {
+            "2.5": {
+              "over": 0.725929401655946,
+              "under": 0.274070598344054,
+              "push": 0.0
+            },
+            "3.5": {
+              "over": 0.5307792419063607,
+              "under": 0.4692207580936393,
+              "push": 0.0
+            },
+            "4.5": {
+              "over": 0.34643523566630297,
+              "under": 0.653564764333697,
+              "push": 0.0
+            },
+            "5.5": {
+              "over": 0.20334886278344425,
+              "under": 0.7966511372165558,
+              "push": 0.0
+            }
+          }
+        }
+      },
+      "linea_goles": {
+        "tipo": "Menos de",
+        "linea": 2.5,
+        "confianza": 51.4464979386841,
+        "calibrated": false
+      },
+      "linea_corners": null,
+      "linea_tarjetas": null,
+      "market_calibration": {
+        "1x2": "domestic temperature calibration",
+        "btts_goals_scores": "raw distribution, separately uncalibrated",
+        "corners_cards": "dispersion estimates, not validated"
+      },
+      "elo_home": 1507.2985855431914,
+      "elo_away": 1664.5920235133126,
+      "elo_used_for_goals": false,
+      "confianza": {
+        "nivel": "Probabilidad estimada",
+        "calibrated": true,
+        "sample_effective_home": 14.4,
+        "sample_effective_away": 14.5,
+        "note": "La probabilidad del favorito no mide certeza ni rentabilidad."
+      },
+      "datos_curiosos": [],
+      "conclusion": "Resultado más probable: Brighton (42.7%). Goles esperados: Fulham 1.17 — Brighton 1.44. Probabilidad estimada, no certeza.",
+      "fixture_id": "560708",
+      "jornada": 17,
+      "hora": "15:00",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "calendar_status": "TIMED",
+      "forecast_scope": "next_complete_round"
+    },
+    {
+      "schema_version": 2,
+      "local": "Tottenham",
+      "visitante": "Bournemouth",
+      "competition": "Premier League",
+      "fecha": "2026-12-26",
+      "cutoff": "2026-12-25",
+      "generated_at": "2026-12-26T04:43:57.488021+00:00",
+      "model": {
+        "version": "attack-defence-v3-shots",
+        "shot_coverage": 0.9997950819672131,
+        "config": {
+          "half_life_days": 365,
+          "regularization": 3,
+          "dixon_coles": true,
+          "shot_weight": 0.7
+        },
+        "training_cutoff": "2026-12-25",
+        "latest_training_result": "2026-12-21",
+        "training_matches": 9760,
+        "rho": -0.03487571670789789,
+        "optimizer_iterations": 121,
+        "count_refinements": [
+          "cards",
+          "corners",
+          "fouls",
+          "shots",
+          "sot"
+        ],
+        "count_model_version": "venue-shrunk-count-v1"
+      },
+      "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+      "sources": [
+        "match_stats_4ligas.csv",
+        "match_stats_actualseason.csv",
+        "match_stats_champions_actualseason.csv"
+      ],
+      "latest_observation": "2026-12-21",
+      "data_warnings": [],
+      "quality": {
+        "effective_sample_min": 14.4,
+        "statistics_scope": "competition_only",
+        "champions_calibration_validated": false
+      },
+      "forma_home": {
+        "temporada": {
+          "partidos": 8,
+          "victorias": 3,
+          "empates": 3,
+          "derrotas": 2,
+          "puntos_por_partido": 1.5,
+          "goals_for": 1.38,
+          "goals_against": 1.0,
+          "shots_for": 18.0,
+          "shots_against": 10.25,
+          "sot_for": 5.38,
+          "sot_against": 3.0,
+          "corners_for": 8.0,
+          "corners_against": 3.5,
+          "cards_for": 1.38,
+          "cards_against": 1.88,
+          "fouls_for": 13.62,
+          "fouls_against": 11.38,
+          "conversion": 0.077,
+          "precision": 0.299,
+          "presion_ofensiva": 31.38,
+          "diferencia_tiros": 7.75,
+          "diferencia_corners": 4.5,
+          "diferencia_tiros_arco": 2.38,
+          "diferencia_goles": 0.38
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 4,
+          "empates": 4,
+          "derrotas": 2,
+          "puntos_por_partido": 1.6,
+          "goals_for": 1.3,
+          "goals_against": 0.9,
+          "shots_for": 18.1,
+          "shots_against": 10.1,
+          "sot_for": 5.2,
+          "sot_against": 3.1,
+          "corners_for": 8.4,
+          "corners_against": 3.2,
+          "cards_for": 1.9,
+          "cards_against": 2.0,
+          "fouls_for": 13.6,
+          "fouls_against": 11.0,
+          "conversion": 0.072,
+          "precision": 0.287,
+          "presion_ofensiva": 31.7,
+          "diferencia_tiros": 8.0,
+          "diferencia_corners": 5.2,
+          "diferencia_tiros_arco": 2.1,
+          "diferencia_goles": 0.4
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 3,
+          "empates": 2,
+          "derrotas": 0,
+          "puntos_por_partido": 2.2,
+          "goals_for": 1.8,
+          "goals_against": 0.6,
+          "shots_for": 18.6,
+          "shots_against": 8.8,
+          "sot_for": 5.6,
+          "sot_against": 2.6,
+          "corners_for": 7.8,
+          "corners_against": 2.8,
+          "cards_for": 1.8,
+          "cards_against": 1.8,
+          "fouls_for": 14.2,
+          "fouls_against": 12.2,
+          "conversion": 0.097,
+          "precision": 0.301,
+          "presion_ofensiva": 32.0,
+          "diferencia_tiros": 9.8,
+          "diferencia_corners": 5.0,
+          "diferencia_tiros_arco": 3.0,
+          "diferencia_goles": 1.2
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 0,
+          "puntos_por_partido": 1.67,
+          "goals_for": 1.33,
+          "goals_against": 0.67,
+          "shots_for": 14.33,
+          "shots_against": 10.0,
+          "sot_for": 4.67,
+          "sot_against": 3.67,
+          "corners_for": 5.33,
+          "corners_against": 3.33,
+          "cards_for": 2.33,
+          "cards_against": 1.33,
+          "fouls_for": 16.0,
+          "fouls_against": 12.33,
+          "conversion": 0.093,
+          "precision": 0.326,
+          "presion_ofensiva": 24.33,
+          "diferencia_tiros": 4.33,
+          "diferencia_corners": 2.0,
+          "diferencia_tiros_arco": 1.0,
+          "diferencia_goles": 0.66
+        }
+      },
+      "forma_away": {
+        "temporada": {
+          "partidos": 7,
+          "victorias": 3,
+          "empates": 1,
+          "derrotas": 3,
+          "puntos_por_partido": 1.43,
+          "goals_for": 1.71,
+          "goals_against": 2.14,
+          "shots_for": 12.14,
+          "shots_against": 11.29,
+          "sot_for": 4.29,
+          "sot_against": 4.57,
+          "corners_for": 4.57,
+          "corners_against": 4.0,
+          "cards_for": 2.57,
+          "cards_against": 1.57,
+          "fouls_for": 15.0,
+          "fouls_against": 11.0,
+          "conversion": 0.141,
+          "precision": 0.353,
+          "presion_ofensiva": 21.0,
+          "diferencia_tiros": 0.85,
+          "diferencia_corners": 0.57,
+          "diferencia_tiros_arco": -0.28,
+          "diferencia_goles": -0.43
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 5,
+          "empates": 2,
+          "derrotas": 3,
+          "puntos_por_partido": 1.7,
+          "goals_for": 1.6,
+          "goals_against": 1.7,
+          "shots_for": 12.4,
+          "shots_against": 12.0,
+          "sot_for": 4.2,
+          "sot_against": 4.2,
+          "corners_for": 4.0,
+          "corners_against": 4.7,
+          "cards_for": 2.6,
+          "cards_against": 1.9,
+          "fouls_for": 14.5,
+          "fouls_against": 11.1,
+          "conversion": 0.129,
+          "precision": 0.339,
+          "presion_ofensiva": 20.6,
+          "diferencia_tiros": 0.4,
+          "diferencia_corners": -0.7,
+          "diferencia_tiros_arco": 0.0,
+          "diferencia_goles": -0.1
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 3,
+          "empates": 0,
+          "derrotas": 2,
+          "puntos_por_partido": 1.8,
+          "goals_for": 1.8,
+          "goals_against": 2.2,
+          "shots_for": 12.6,
+          "shots_against": 11.6,
+          "sot_for": 4.2,
+          "sot_against": 4.8,
+          "corners_for": 5.2,
+          "corners_against": 3.2,
+          "cards_for": 2.6,
+          "cards_against": 1.6,
+          "fouls_for": 15.4,
+          "fouls_against": 9.4,
+          "conversion": 0.143,
+          "precision": 0.333,
+          "presion_ofensiva": 22.0,
+          "diferencia_tiros": 1.0,
+          "diferencia_corners": 2.0,
+          "diferencia_tiros_arco": -0.6,
+          "diferencia_goles": -0.4
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 2,
+          "empates": 0,
+          "derrotas": 1,
+          "puntos_por_partido": 2.0,
+          "goals_for": 1.67,
+          "goals_against": 2.0,
+          "shots_for": 14.67,
+          "shots_against": 10.33,
+          "sot_for": 4.33,
+          "sot_against": 4.33,
+          "corners_for": 5.0,
+          "corners_against": 3.33,
+          "cards_for": 2.67,
+          "cards_against": 1.33,
+          "fouls_for": 15.0,
+          "fouls_against": 9.0,
+          "conversion": 0.114,
+          "precision": 0.295,
+          "presion_ofensiva": 24.0,
+          "diferencia_tiros": 4.34,
+          "diferencia_corners": 1.67,
+          "diferencia_tiros_arco": 0.0,
+          "diferencia_goles": -0.33
+        }
+      },
+      "contexto_home": "local",
+      "contexto_away": "visitante",
+      "cruces": {
+        "goals": {
+          "home": 1.5047689257832795,
+          "away": 1.3758084367322478,
+          "method": "attack-defence-v3-shots"
+        },
+        "corners": {
+          "home": 6.764714882179664,
+          "away": 4.899798136131382,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "cards": {
+          "home": 2.010957800421205,
+          "away": 2.288569414456309,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "shots": {
+          "home": 14.671602989023901,
+          "away": 12.571978340180413,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "sot": {
+          "home": 5.347082122862927,
+          "away": 4.675153514754738,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "fouls": {
+          "home": 12.174599760802243,
+          "away": 12.88551737887613,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        }
+      },
+      "cc_detalle": {
+        "corners_home": 6.764714882179664,
+        "corners_away": 4.899798136131382,
+        "corners_total": 11.664513018311046,
+        "corners_rango": "6-18",
+        "cards_home": 2.010957800421205,
+        "cards_away": 2.288569414456309,
+        "cards_total": 4.299527214877514,
+        "cards_rango": "1-8",
+        "shots_home": 14.671602989023901,
+        "shots_away": 12.571978340180413,
+        "shots_total": 27.243581329204314,
+        "sot_home": 5.347082122862927,
+        "sot_away": 4.675153514754738,
+        "sot_total": 10.022235637617666,
+        "fouls_home": 12.174599760802243,
+        "fouls_away": 12.88551737887613,
+        "fouls_total": 25.060117139678376,
+        "partidos_home": 103,
+        "partidos_away": 83
+      },
+      "h2h_ida": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2023-12-31",
+            "marcador": "3-1",
+            "corners": "4-13",
+            "tarjetas": "3-3"
+          },
+          {
+            "fecha": "2024-12-05",
+            "marcador": "0-1",
+            "corners": "9-5",
+            "tarjetas": "2-2"
+          },
+          {
+            "fecha": "2025-03-09",
+            "marcador": "2-2",
+            "corners": "3-6",
+            "tarjetas": "3-3"
+          },
+          {
+            "fecha": "2025-08-30",
+            "marcador": "0-1",
+            "corners": "0-8",
+            "tarjetas": "2-4"
+          },
+          {
+            "fecha": "2026-01-07",
+            "marcador": "2-3",
+            "corners": "7-3",
+            "tarjetas": "3-3"
+          }
+        ],
+        "goles_favor_ponderado": 1.26,
+        "goles_contra_ponderado": 1.84
+      },
+      "h2h_vuelta": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2023-12-31",
+            "marcador": "1-3",
+            "corners": "13-4",
+            "tarjetas": "3-3"
+          },
+          {
+            "fecha": "2024-12-05",
+            "marcador": "1-0",
+            "corners": "5-9",
+            "tarjetas": "2-2"
+          },
+          {
+            "fecha": "2025-03-09",
+            "marcador": "2-2",
+            "corners": "6-3",
+            "tarjetas": "3-3"
+          },
+          {
+            "fecha": "2025-08-30",
+            "marcador": "1-0",
+            "corners": "8-0",
+            "tarjetas": "4-2"
+          },
+          {
+            "fecha": "2026-01-07",
+            "marcador": "3-2",
+            "corners": "3-7",
+            "tarjetas": "3-3"
+          }
+        ],
+        "goles_favor_ponderado": 1.84,
+        "goles_contra_ponderado": 1.26
+      },
+      "h2h_total_partidos": 5,
+      "h2h_adjusts_goals": false,
+      "tendencias_home": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.38
+            ],
+            [
+              "ultimos_10",
+              1.3
+            ],
+            [
+              "ultimos_5",
+              1.8
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -3.6
+        },
+        "goals_against": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              1.0
+            ],
+            [
+              "ultimos_10",
+              0.9
+            ],
+            [
+              "ultimos_5",
+              0.6
+            ],
+            [
+              "ultimos_3",
+              0.67
+            ]
+          ],
+          "cambio_pct_ultimo": -33.0
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              18.0
+            ],
+            [
+              "ultimos_10",
+              18.1
+            ],
+            [
+              "ultimos_5",
+              18.6
+            ],
+            [
+              "ultimos_3",
+              14.33
+            ]
+          ],
+          "cambio_pct_ultimo": -20.4
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              8.0
+            ],
+            [
+              "ultimos_10",
+              8.4
+            ],
+            [
+              "ultimos_5",
+              7.8
+            ],
+            [
+              "ultimos_3",
+              5.33
+            ]
+          ],
+          "cambio_pct_ultimo": -33.4
+        },
+        "cards_for": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              1.38
+            ],
+            [
+              "ultimos_10",
+              1.9
+            ],
+            [
+              "ultimos_5",
+              1.8
+            ],
+            [
+              "ultimos_3",
+              2.33
+            ]
+          ],
+          "cambio_pct_ultimo": 68.8
+        }
+      },
+      "tendencias_away": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.71
+            ],
+            [
+              "ultimos_10",
+              1.6
+            ],
+            [
+              "ultimos_5",
+              1.8
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": -2.3
+        },
+        "goals_against": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.14
+            ],
+            [
+              "ultimos_10",
+              1.7
+            ],
+            [
+              "ultimos_5",
+              2.2
+            ],
+            [
+              "ultimos_3",
+              2.0
+            ]
+          ],
+          "cambio_pct_ultimo": -6.5
+        },
+        "shots_for": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              12.14
+            ],
+            [
+              "ultimos_10",
+              12.4
+            ],
+            [
+              "ultimos_5",
+              12.6
+            ],
+            [
+              "ultimos_3",
+              14.67
+            ]
+          ],
+          "cambio_pct_ultimo": 20.8
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              4.57
+            ],
+            [
+              "ultimos_10",
+              4.0
+            ],
+            [
+              "ultimos_5",
+              5.2
+            ],
+            [
+              "ultimos_3",
+              5.0
+            ]
+          ],
+          "cambio_pct_ultimo": 9.4
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.57
+            ],
+            [
+              "ultimos_10",
+              2.6
+            ],
+            [
+              "ultimos_5",
+              2.6
+            ],
+            [
+              "ultimos_3",
+              2.67
+            ]
+          ],
+          "cambio_pct_ultimo": 3.9
+        }
+      },
+      "lam_home": 1.5047689257832795,
+      "lam_away": 1.3758084367322478,
+      "p_home": 39.96126024038538,
+      "p_draw": 25.74395833515351,
+      "p_away": 34.29478142446112,
+      "raw_1x2": [
+        40.07397761390802,
+        25.623959029656003,
+        34.30206335643598
+      ],
+      "temperature": 1.0170313276970937,
+      "marcadores_top5": [
+        [
+          "1-1",
+          12.02
+        ],
+        [
+          "2-1",
+          8.74
+        ],
+        [
+          "1-0",
+          8.04
+        ],
+        [
+          "1-2",
+          7.99
+        ],
+        [
+          "0-1",
+          7.31
+        ]
+      ],
+      "marcador_top1": [
+        "1-1",
+        12.02
+      ],
+      "btts": 58.54492048250383,
+      "goal_lines": {
+        "0.5": {
+          "over": 0.9398469193526933,
+          "under": 0.0601530806473067,
+          "push": 0.0
+        },
+        "1.5": {
+          "over": 0.7863411622926166,
+          "under": 0.21365883770738336,
+          "push": 0.0
+        },
+        "2.5": {
+          "over": 0.5495294311195698,
+          "under": 0.45047056888043013,
+          "push": 0.0
+        },
+        "3.5": {
+          "over": 0.3260340631894737,
+          "under": 0.6739659368105262,
+          "push": 0.0
+        }
+      },
+      "count_markets": {
+        "corners": {
+          "status": "estimate",
+          "mean": 11.664513018311046,
+          "distribution": "negative_binomial",
+          "dispersion": 0.011205564519847772,
+          "calibrated": false,
+          "interval_90": [
+            6,
+            18
+          ],
+          "lines": {
+            "7.5": {
+              "over": 0.8799659673658444,
+              "under": 0.12003403263415559,
+              "push": 0.0
+            },
+            "8.5": {
+              "over": 0.8051218896911938,
+              "under": 0.19487811030880625,
+              "push": 0.0
+            },
+            "9.5": {
+              "over": 0.7116424444974189,
+              "under": 0.28835755550258113,
+              "push": 0.0
+            },
+            "10.5": {
+              "over": 0.6054825050828196,
+              "under": 0.39451749491718036,
+              "push": 0.0
+            }
+          }
+        },
+        "cards": {
+          "status": "estimate",
+          "mean": 4.299527214877514,
+          "distribution": "negative_binomial",
+          "dispersion": 0.029516213148273268,
+          "calibrated": false,
+          "interval_90": [
+            1,
+            8
+          ],
+          "lines": {
+            "2.5": {
+              "over": 0.7850822697904878,
+              "under": 0.21491773020951227,
+              "push": 0.0
+            },
+            "3.5": {
+              "over": 0.6088623533961948,
+              "under": 0.3911376466038053,
+              "push": 0.0
+            },
+            "4.5": {
+              "over": 0.4258940159984778,
+              "under": 0.5741059840015221,
+              "push": 0.0
+            },
+            "5.5": {
+              "over": 0.2697928900848547,
+              "under": 0.7302071099151453,
+              "push": 0.0
+            }
+          }
+        }
+      },
+      "linea_goles": {
+        "tipo": "Más de",
+        "linea": 2.5,
+        "confianza": 54.95294311195698,
+        "calibrated": false
+      },
+      "linea_corners": null,
+      "linea_tarjetas": null,
+      "market_calibration": {
+        "1x2": "domestic temperature calibration",
+        "btts_goals_scores": "raw distribution, separately uncalibrated",
+        "corners_cards": "dispersion estimates, not validated"
+      },
+      "elo_home": 1522.6171382803448,
+      "elo_away": 1621.394568446255,
+      "elo_used_for_goals": false,
+      "confianza": {
+        "nivel": "Probabilidad estimada",
+        "calibrated": true,
+        "sample_effective_home": 14.5,
+        "sample_effective_away": 14.4,
+        "note": "La probabilidad del favorito no mide certeza ni rentabilidad."
+      },
+      "datos_curiosos": [],
+      "conclusion": "Resultado más probable: Tottenham (40.0%). Goles esperados: Tottenham 1.50 — Bournemouth 1.38. Probabilidad estimada, no certeza.",
+      "fixture_id": "560709",
+      "jornada": 17,
+      "hora": "15:00",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "calendar_status": "TIMED",
+      "forecast_scope": "next_complete_round"
+    },
+    {
+      "schema_version": 2,
+      "local": "Ipswich",
+      "visitante": "Brentford",
+      "competition": "Premier League",
+      "fecha": "2026-12-26",
+      "cutoff": "2026-12-25",
+      "generated_at": "2026-12-26T04:43:58.187472+00:00",
+      "model": {
+        "version": "attack-defence-v3-shots",
+        "shot_coverage": 0.9997950819672131,
+        "config": {
+          "half_life_days": 365,
+          "regularization": 3,
+          "dixon_coles": true,
+          "shot_weight": 0.7
+        },
+        "training_cutoff": "2026-12-25",
+        "latest_training_result": "2026-12-21",
+        "training_matches": 9760,
+        "rho": -0.03487571670789789,
+        "optimizer_iterations": 121,
+        "count_refinements": [
+          "cards",
+          "corners",
+          "fouls",
+          "shots",
+          "sot"
+        ],
+        "count_model_version": "venue-shrunk-count-v1"
+      },
+      "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+      "sources": [
+        "match_stats_4ligas.csv",
+        "match_stats_actualseason.csv",
+        "match_stats_champions_actualseason.csv"
+      ],
+      "latest_observation": "2026-12-21",
+      "data_warnings": [],
+      "quality": {
+        "effective_sample_min": 13.7,
+        "statistics_scope": "competition_only",
+        "champions_calibration_validated": false
+      },
+      "forma_home": {
+        "temporada": {
+          "partidos": 7,
+          "victorias": 2,
+          "empates": 2,
+          "derrotas": 3,
+          "puntos_por_partido": 1.14,
+          "goals_for": 1.14,
+          "goals_against": 1.71,
+          "shots_for": 11.29,
+          "shots_against": 14.14,
+          "sot_for": 3.57,
+          "sot_against": 5.14,
+          "corners_for": 2.86,
+          "corners_against": 5.14,
+          "cards_for": 1.71,
+          "cards_against": 3.0,
+          "fouls_for": 9.86,
+          "fouls_against": 12.86,
+          "conversion": 0.101,
+          "precision": 0.316,
+          "presion_ofensiva": 17.72,
+          "diferencia_tiros": -2.85,
+          "diferencia_corners": -2.28,
+          "diferencia_tiros_arco": -1.57,
+          "diferencia_goles": -0.57
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 2,
+          "empates": 2,
+          "derrotas": 6,
+          "puntos_por_partido": 0.8,
+          "goals_for": 0.9,
+          "goals_against": 2.0,
+          "shots_for": 10.8,
+          "shots_against": 14.8,
+          "sot_for": 3.3,
+          "sot_against": 5.4,
+          "corners_for": 2.9,
+          "corners_against": 5.4,
+          "cards_for": 1.6,
+          "cards_against": 2.6,
+          "fouls_for": 9.5,
+          "fouls_against": 11.8,
+          "conversion": 0.083,
+          "precision": 0.306,
+          "presion_ofensiva": 17.0,
+          "diferencia_tiros": -4.0,
+          "diferencia_corners": -2.5,
+          "diferencia_tiros_arco": -2.1,
+          "diferencia_goles": -1.1
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 2,
+          "puntos_por_partido": 1.0,
+          "goals_for": 1.2,
+          "goals_against": 1.8,
+          "shots_for": 11.0,
+          "shots_against": 15.6,
+          "sot_for": 3.4,
+          "sot_against": 5.0,
+          "corners_for": 2.6,
+          "corners_against": 5.6,
+          "cards_for": 2.2,
+          "cards_against": 3.0,
+          "fouls_for": 10.2,
+          "fouls_against": 12.6,
+          "conversion": 0.109,
+          "precision": 0.309,
+          "presion_ofensiva": 17.0,
+          "diferencia_tiros": -4.6,
+          "diferencia_corners": -3.0,
+          "diferencia_tiros_arco": -1.6,
+          "diferencia_goles": -0.6
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 0,
+          "empates": 1,
+          "derrotas": 2,
+          "puntos_por_partido": 0.33,
+          "goals_for": 1.0,
+          "goals_against": 2.33,
+          "shots_for": 12.33,
+          "shots_against": 16.0,
+          "sot_for": 3.0,
+          "sot_against": 5.0,
+          "corners_for": 3.67,
+          "corners_against": 6.0,
+          "cards_for": 2.67,
+          "cards_against": 3.33,
+          "fouls_for": 11.33,
+          "fouls_against": 14.0,
+          "conversion": 0.081,
+          "precision": 0.243,
+          "presion_ofensiva": 19.0,
+          "diferencia_tiros": -3.67,
+          "diferencia_corners": -2.33,
+          "diferencia_tiros_arco": -2.0,
+          "diferencia_goles": -1.33
+        }
+      },
+      "forma_away": {
+        "temporada": {
+          "partidos": 7,
+          "victorias": 2,
+          "empates": 4,
+          "derrotas": 1,
+          "puntos_por_partido": 1.43,
+          "goals_for": 1.71,
+          "goals_against": 1.14,
+          "shots_for": 12.57,
+          "shots_against": 18.86,
+          "sot_for": 3.57,
+          "sot_against": 6.0,
+          "corners_for": 3.57,
+          "corners_against": 4.86,
+          "cards_for": 2.29,
+          "cards_against": 2.43,
+          "fouls_for": 13.14,
+          "fouls_against": 9.14,
+          "conversion": 0.136,
+          "precision": 0.284,
+          "presion_ofensiva": 19.71,
+          "diferencia_tiros": -6.29,
+          "diferencia_corners": -1.29,
+          "diferencia_tiros_arco": -2.43,
+          "diferencia_goles": 0.57
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 2,
+          "empates": 5,
+          "derrotas": 3,
+          "puntos_por_partido": 1.1,
+          "goals_for": 1.4,
+          "goals_against": 1.4,
+          "shots_for": 11.5,
+          "shots_against": 19.2,
+          "sot_for": 3.3,
+          "sot_against": 6.6,
+          "corners_for": 3.7,
+          "corners_against": 6.5,
+          "cards_for": 2.5,
+          "cards_against": 2.5,
+          "fouls_for": 12.4,
+          "fouls_against": 8.7,
+          "conversion": 0.122,
+          "precision": 0.287,
+          "presion_ofensiva": 18.5,
+          "diferencia_tiros": -7.7,
+          "diferencia_corners": -2.8,
+          "diferencia_tiros_arco": -3.3,
+          "diferencia_goles": 0.0
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 2,
+          "empates": 2,
+          "derrotas": 1,
+          "puntos_por_partido": 1.6,
+          "goals_for": 1.8,
+          "goals_against": 1.0,
+          "shots_for": 11.6,
+          "shots_against": 20.0,
+          "sot_for": 3.6,
+          "sot_against": 6.0,
+          "corners_for": 3.6,
+          "corners_against": 5.4,
+          "cards_for": 2.2,
+          "cards_against": 2.4,
+          "fouls_for": 13.2,
+          "fouls_against": 9.8,
+          "conversion": 0.155,
+          "precision": 0.31,
+          "presion_ofensiva": 18.8,
+          "diferencia_tiros": -8.4,
+          "diferencia_corners": -1.8,
+          "diferencia_tiros_arco": -2.4,
+          "diferencia_goles": 0.8
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 2,
+          "empates": 0,
+          "derrotas": 1,
+          "puntos_por_partido": 2.0,
+          "goals_for": 2.0,
+          "goals_against": 0.67,
+          "shots_for": 10.0,
+          "shots_against": 22.67,
+          "sot_for": 2.67,
+          "sot_against": 7.0,
+          "corners_for": 3.33,
+          "corners_against": 6.67,
+          "cards_for": 1.67,
+          "cards_against": 3.33,
+          "fouls_for": 11.0,
+          "fouls_against": 10.67,
+          "conversion": 0.2,
+          "precision": 0.267,
+          "presion_ofensiva": 16.0,
+          "diferencia_tiros": -12.67,
+          "diferencia_corners": -3.34,
+          "diferencia_tiros_arco": -4.33,
+          "diferencia_goles": 1.33
+        }
+      },
+      "contexto_home": "local",
+      "contexto_away": "visitante",
+      "cruces": {
+        "goals": {
+          "home": 1.1955948435695551,
+          "away": 2.021651365431117,
+          "method": "attack-defence-v3-shots"
+        },
+        "corners": {
+          "home": 4.7708679622623515,
+          "away": 5.042460411454874,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "cards": {
+          "home": 1.9727719816616298,
+          "away": 2.2204615983597282,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "shots": {
+          "home": 12.817727032654247,
+          "away": 12.490658994082992,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "sot": {
+          "home": 4.223693074612097,
+          "away": 5.037142420445655,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "fouls": {
+          "home": 9.235932555494637,
+          "away": 11.828187973509934,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        }
+      },
+      "cc_detalle": {
+        "corners_home": 4.7708679622623515,
+        "corners_away": 5.042460411454874,
+        "corners_total": 9.813328373717226,
+        "corners_rango": "5-16",
+        "cards_home": 1.9727719816616298,
+        "cards_away": 2.2204615983597282,
+        "cards_total": 4.193233580021358,
+        "cards_rango": "1-8",
+        "shots_home": 12.817727032654247,
+        "shots_away": 12.490658994082992,
+        "shots_total": 25.30838602673724,
+        "sot_home": 4.223693074612097,
+        "sot_away": 5.037142420445655,
+        "sot_total": 9.260835495057751,
+        "fouls_home": 9.235932555494637,
+        "fouls_away": 11.828187973509934,
+        "fouls_total": 21.06412052900457,
+        "partidos_home": 26,
+        "partidos_away": 102
+      },
+      "h2h_ida": {
+        "partidos": 2,
+        "detalle": [
+          {
+            "fecha": "2024-10-26",
+            "marcador": "3-4",
+            "corners": "5-5",
+            "tarjetas": "2-0"
+          },
+          {
+            "fecha": "2025-05-10",
+            "marcador": "0-1",
+            "corners": "5-6",
+            "tarjetas": "2-4"
+          }
+        ],
+        "goles_favor_ponderado": 1.22,
+        "goles_contra_ponderado": 2.22
+      },
+      "h2h_vuelta": {
+        "partidos": 2,
+        "detalle": [
+          {
+            "fecha": "2024-10-26",
+            "marcador": "4-3",
+            "corners": "5-5",
+            "tarjetas": "0-2"
+          },
+          {
+            "fecha": "2025-05-10",
+            "marcador": "1-0",
+            "corners": "6-5",
+            "tarjetas": "4-2"
+          }
+        ],
+        "goles_favor_ponderado": 2.22,
+        "goles_contra_ponderado": 1.22
+      },
+      "h2h_total_partidos": 2,
+      "h2h_adjusts_goals": false,
+      "tendencias_home": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.14
+            ],
+            [
+              "ultimos_10",
+              0.9
+            ],
+            [
+              "ultimos_5",
+              1.2
+            ],
+            [
+              "ultimos_3",
+              1.0
+            ]
+          ],
+          "cambio_pct_ultimo": -12.3
+        },
+        "goals_against": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              1.71
+            ],
+            [
+              "ultimos_10",
+              2.0
+            ],
+            [
+              "ultimos_5",
+              1.8
+            ],
+            [
+              "ultimos_3",
+              2.33
+            ]
+          ],
+          "cambio_pct_ultimo": 36.3
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              11.29
+            ],
+            [
+              "ultimos_10",
+              10.8
+            ],
+            [
+              "ultimos_5",
+              11.0
+            ],
+            [
+              "ultimos_3",
+              12.33
+            ]
+          ],
+          "cambio_pct_ultimo": 9.2
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.86
+            ],
+            [
+              "ultimos_10",
+              2.9
+            ],
+            [
+              "ultimos_5",
+              2.6
+            ],
+            [
+              "ultimos_3",
+              3.67
+            ]
+          ],
+          "cambio_pct_ultimo": 28.3
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.71
+            ],
+            [
+              "ultimos_10",
+              1.6
+            ],
+            [
+              "ultimos_5",
+              2.2
+            ],
+            [
+              "ultimos_3",
+              2.67
+            ]
+          ],
+          "cambio_pct_ultimo": 56.1
+        }
+      },
+      "tendencias_away": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.71
+            ],
+            [
+              "ultimos_10",
+              1.4
+            ],
+            [
+              "ultimos_5",
+              1.8
+            ],
+            [
+              "ultimos_3",
+              2.0
+            ]
+          ],
+          "cambio_pct_ultimo": 17.0
+        },
+        "goals_against": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.14
+            ],
+            [
+              "ultimos_10",
+              1.4
+            ],
+            [
+              "ultimos_5",
+              1.0
+            ],
+            [
+              "ultimos_3",
+              0.67
+            ]
+          ],
+          "cambio_pct_ultimo": -41.2
+        },
+        "shots_for": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              12.57
+            ],
+            [
+              "ultimos_10",
+              11.5
+            ],
+            [
+              "ultimos_5",
+              11.6
+            ],
+            [
+              "ultimos_3",
+              10.0
+            ]
+          ],
+          "cambio_pct_ultimo": -20.4
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              3.57
+            ],
+            [
+              "ultimos_10",
+              3.7
+            ],
+            [
+              "ultimos_5",
+              3.6
+            ],
+            [
+              "ultimos_3",
+              3.33
+            ]
+          ],
+          "cambio_pct_ultimo": -6.7
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.29
+            ],
+            [
+              "ultimos_10",
+              2.5
+            ],
+            [
+              "ultimos_5",
+              2.2
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": -27.1
+        }
+      },
+      "lam_home": 1.1955948435695551,
+      "lam_away": 2.021651365431117,
+      "p_home": 22.005346262962785,
+      "p_draw": 22.244420163515738,
+      "p_away": 55.75023357352148,
+      "raw_1x2": [
+        21.810411265347636,
+        22.05142521602487,
+        56.13816351862748
+      ],
+      "temperature": 1.0170313276970937,
+      "marcadores_top5": [
+        [
+          "1-1",
+          10.02
+        ],
+        [
+          "1-2",
+          9.79
+        ],
+        [
+          "0-2",
+          8.19
+        ],
+        [
+          "0-1",
+          7.76
+        ],
+        [
+          "1-3",
+          6.6
+        ]
+      ],
+      "marcador_top1": [
+        "1-1",
+        10.02
+      ],
+      "btts": 60.848209795029184,
+      "goal_lines": {
+        "0.5": {
+          "over": 0.9565573726169312,
+          "under": 0.043442627383068935,
+          "push": 0.0
+        },
+        "1.5": {
+          "over": 0.834412417480638,
+          "under": 0.16558758251936195,
+          "push": 0.0
+        },
+        "2.5": {
+          "over": 0.6236839370358418,
+          "under": 0.3763160629641581,
+          "push": 0.0
+        },
+        "3.5": {
+          "over": 0.40131743339197157,
+          "under": 0.5986825666080283,
+          "push": 0.0
+        }
+      },
+      "count_markets": {
+        "corners": {
+          "status": "estimate",
+          "mean": 9.813328373717226,
+          "distribution": "negative_binomial",
+          "dispersion": 0.011205564519847772,
+          "calibrated": false,
+          "interval_90": [
+            5,
+            16
+          ],
+          "lines": {
+            "7.5": {
+              "over": 0.7485084734314452,
+              "under": 0.2514915265685548,
+              "push": 0.0
+            },
+            "8.5": {
+              "over": 0.6348209869065355,
+              "under": 0.36517901309346446,
+              "push": 0.0
+            },
+            "9.5": {
+              "over": 0.5131288614665724,
+              "under": 0.48687113853342756,
+              "push": 0.0
+            },
+            "10.5": {
+              "over": 0.39468893245118947,
+              "under": 0.6053110675488105,
+              "push": 0.0
+            }
+          }
+        },
+        "cards": {
+          "status": "estimate",
+          "mean": 4.193233580021358,
+          "distribution": "negative_binomial",
+          "dispersion": 0.029516213148273268,
+          "calibrated": false,
+          "interval_90": [
+            1,
+            8
+          ],
+          "lines": {
+            "2.5": {
+              "over": 0.7716606996402794,
+              "under": 0.22833930035972064,
+              "push": 0.0
+            },
+            "3.5": {
+              "over": 0.5904876020869143,
+              "under": 0.40951239791308575,
+              "push": 0.0
+            },
+            "4.5": {
+              "over": 0.406514722472405,
+              "under": 0.593485277527595,
+              "push": 0.0
+            },
+            "5.5": {
+              "over": 0.25300953880981525,
+              "under": 0.7469904611901848,
+              "push": 0.0
+            }
+          }
+        }
+      },
+      "linea_goles": {
+        "tipo": "Más de",
+        "linea": 2.5,
+        "confianza": 62.36839370358418,
+        "calibrated": false
+      },
+      "linea_corners": null,
+      "linea_tarjetas": null,
+      "market_calibration": {
+        "1x2": "domestic temperature calibration",
+        "btts_goals_scores": "raw distribution, separately uncalibrated",
+        "corners_cards": "dispersion estimates, not validated"
+      },
+      "elo_home": 1334.8948476133119,
+      "elo_away": 1637.9531402275825,
+      "elo_used_for_goals": false,
+      "confianza": {
+        "nivel": "Probabilidad estimada",
+        "calibrated": true,
+        "sample_effective_home": 13.7,
+        "sample_effective_away": 14.5,
+        "note": "La probabilidad del favorito no mide certeza ni rentabilidad."
+      },
+      "datos_curiosos": [],
+      "conclusion": "Resultado más probable: Brentford (55.8%). Goles esperados: Ipswich 1.20 — Brentford 2.02. Probabilidad estimada, no certeza.",
+      "fixture_id": "560711",
+      "jornada": 17,
+      "hora": "15:00",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "calendar_status": "TIMED",
+      "forecast_scope": "next_complete_round"
+    },
+    {
+      "schema_version": 2,
+      "local": "Hull",
+      "visitante": "Liverpool",
+      "competition": "Premier League",
+      "fecha": "2026-12-26",
+      "cutoff": "2026-12-26",
+      "generated_at": "2026-12-26T16:09:13.496731+00:00",
+      "model": {
+        "version": "attack-defence-v3-shots",
+        "shot_coverage": 0.9997950819672131,
+        "config": {
+          "half_life_days": 365,
+          "regularization": 3,
+          "dixon_coles": true,
+          "shot_weight": 0.7
+        },
+        "training_cutoff": "2026-12-26",
+        "latest_training_result": "2026-12-21",
+        "training_matches": 9760,
+        "rho": -0.03487236011781027,
+        "optimizer_iterations": 120,
+        "count_refinements": [
+          "cards",
+          "corners",
+          "fouls",
+          "shots",
+          "sot"
+        ],
+        "count_model_version": "venue-shrunk-count-v1"
+      },
+      "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+      "sources": [
+        "match_stats_4ligas.csv",
+        "match_stats_actualseason.csv",
+        "match_stats_champions_actualseason.csv"
+      ],
+      "latest_observation": "2026-12-21",
+      "data_warnings": [],
+      "quality": {
+        "effective_sample_min": 7.3,
+        "statistics_scope": "competition_only",
+        "champions_calibration_validated": false
+      },
+      "forma_home": {
+        "temporada": {
+          "partidos": 8,
+          "victorias": 3,
+          "empates": 5,
+          "derrotas": 0,
+          "puntos_por_partido": 1.75,
+          "goals_for": 1.5,
+          "goals_against": 0.75,
+          "shots_for": 11.0,
+          "shots_against": 15.75,
+          "sot_for": 4.25,
+          "sot_against": 5.0,
+          "corners_for": 4.75,
+          "corners_against": 5.5,
+          "cards_for": 2.25,
+          "cards_against": 1.5,
+          "fouls_for": 11.25,
+          "fouls_against": 9.75,
+          "conversion": 0.136,
+          "precision": 0.386,
+          "presion_ofensiva": 20.0,
+          "diferencia_tiros": -4.75,
+          "diferencia_corners": -0.75,
+          "diferencia_tiros_arco": -0.75,
+          "diferencia_goles": 0.75
+        },
+        "ultimos_10": {
+          "partidos": 8,
+          "victorias": 3,
+          "empates": 5,
+          "derrotas": 0,
+          "puntos_por_partido": 1.75,
+          "goals_for": 1.5,
+          "goals_against": 0.75,
+          "shots_for": 11.0,
+          "shots_against": 15.75,
+          "sot_for": 4.25,
+          "sot_against": 5.0,
+          "corners_for": 4.75,
+          "corners_against": 5.5,
+          "cards_for": 2.25,
+          "cards_against": 1.5,
+          "fouls_for": 11.25,
+          "fouls_against": 9.75,
+          "conversion": 0.136,
+          "precision": 0.386,
+          "presion_ofensiva": 20.0,
+          "diferencia_tiros": -4.75,
+          "diferencia_corners": -0.75,
+          "diferencia_tiros_arco": -0.75,
+          "diferencia_goles": 0.75
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 2,
+          "empates": 3,
+          "derrotas": 0,
+          "puntos_por_partido": 1.8,
+          "goals_for": 1.6,
+          "goals_against": 0.8,
+          "shots_for": 12.0,
+          "shots_against": 15.4,
+          "sot_for": 4.2,
+          "sot_against": 5.4,
+          "corners_for": 5.4,
+          "corners_against": 5.6,
+          "cards_for": 2.4,
+          "cards_against": 2.2,
+          "fouls_for": 11.0,
+          "fouls_against": 12.0,
+          "conversion": 0.133,
+          "precision": 0.35,
+          "presion_ofensiva": 21.6,
+          "diferencia_tiros": -3.4,
+          "diferencia_corners": -0.2,
+          "diferencia_tiros_arco": -1.2,
+          "diferencia_goles": 0.8
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 2,
+          "empates": 1,
+          "derrotas": 0,
+          "puntos_por_partido": 2.33,
+          "goals_for": 1.67,
+          "goals_against": 0.33,
+          "shots_for": 13.0,
+          "shots_against": 16.0,
+          "sot_for": 5.33,
+          "sot_against": 6.0,
+          "corners_for": 5.33,
+          "corners_against": 6.33,
+          "cards_for": 3.0,
+          "cards_against": 2.33,
+          "fouls_for": 10.67,
+          "fouls_against": 13.0,
+          "conversion": 0.128,
+          "precision": 0.41,
+          "presion_ofensiva": 23.66,
+          "diferencia_tiros": -3.0,
+          "diferencia_corners": -1.0,
+          "diferencia_tiros_arco": -0.67,
+          "diferencia_goles": 1.34
+        }
+      },
+      "forma_away": {
+        "temporada": {
+          "partidos": 7,
+          "victorias": 4,
+          "empates": 2,
+          "derrotas": 1,
+          "puntos_por_partido": 2.0,
+          "goals_for": 1.57,
+          "goals_against": 1.14,
+          "shots_for": 17.14,
+          "shots_against": 14.57,
+          "sot_for": 5.0,
+          "sot_against": 4.86,
+          "corners_for": 5.71,
+          "corners_against": 4.0,
+          "cards_for": 2.86,
+          "cards_against": 3.0,
+          "fouls_for": 13.29,
+          "fouls_against": 10.86,
+          "conversion": 0.092,
+          "precision": 0.292,
+          "presion_ofensiva": 27.85,
+          "diferencia_tiros": 2.57,
+          "diferencia_corners": 1.71,
+          "diferencia_tiros_arco": 0.14,
+          "diferencia_goles": 0.43
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 5,
+          "empates": 2,
+          "derrotas": 3,
+          "puntos_por_partido": 1.7,
+          "goals_for": 1.7,
+          "goals_against": 1.6,
+          "shots_for": 16.3,
+          "shots_against": 14.4,
+          "sot_for": 5.1,
+          "sot_against": 5.3,
+          "corners_for": 5.7,
+          "corners_against": 3.6,
+          "cards_for": 2.3,
+          "cards_against": 2.8,
+          "fouls_for": 12.5,
+          "fouls_against": 10.8,
+          "conversion": 0.104,
+          "precision": 0.313,
+          "presion_ofensiva": 27.1,
+          "diferencia_tiros": 1.9,
+          "diferencia_corners": 2.1,
+          "diferencia_tiros_arco": -0.2,
+          "diferencia_goles": 0.1
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 3,
+          "empates": 1,
+          "derrotas": 1,
+          "puntos_por_partido": 2.0,
+          "goals_for": 1.4,
+          "goals_against": 1.2,
+          "shots_for": 16.6,
+          "shots_against": 15.0,
+          "sot_for": 4.2,
+          "sot_against": 5.0,
+          "corners_for": 6.2,
+          "corners_against": 4.4,
+          "cards_for": 2.8,
+          "cards_against": 3.0,
+          "fouls_for": 13.0,
+          "fouls_against": 10.8,
+          "conversion": 0.084,
+          "precision": 0.253,
+          "presion_ofensiva": 27.0,
+          "diferencia_tiros": 1.6,
+          "diferencia_corners": 1.8,
+          "diferencia_tiros_arco": -0.8,
+          "diferencia_goles": 0.2
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 1,
+          "empates": 1,
+          "derrotas": 1,
+          "puntos_por_partido": 1.33,
+          "goals_for": 1.33,
+          "goals_against": 1.67,
+          "shots_for": 16.67,
+          "shots_against": 18.67,
+          "sot_for": 4.33,
+          "sot_against": 7.0,
+          "corners_for": 6.33,
+          "corners_against": 5.33,
+          "cards_for": 3.0,
+          "cards_against": 2.67,
+          "fouls_for": 13.0,
+          "fouls_against": 12.0,
+          "conversion": 0.08,
+          "precision": 0.26,
+          "presion_ofensiva": 27.33,
+          "diferencia_tiros": -2.0,
+          "diferencia_corners": 1.0,
+          "diferencia_tiros_arco": -2.67,
+          "diferencia_goles": -0.34
+        }
+      },
+      "contexto_home": "local",
+      "contexto_away": "visitante",
+      "cruces": {
+        "goals": {
+          "home": 1.312541594086948,
+          "away": 1.484009579166749,
+          "method": "attack-defence-v3-shots"
+        },
+        "corners": {
+          "home": 4.053012957273948,
+          "away": 6.279916293994406,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "cards": {
+          "home": 2.26509501347768,
+          "away": 2.071124895174656,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "shots": {
+          "home": 10.722752286917586,
+          "away": 18.482310203288023,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "sot": {
+          "home": 4.342989013172372,
+          "away": 5.7312003788800965,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "fouls": {
+          "home": 10.74341126827148,
+          "away": 11.004239977756033,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        }
+      },
+      "cc_detalle": {
+        "corners_home": 4.053012957273948,
+        "corners_away": 6.279916293994406,
+        "corners_total": 10.332929251268354,
+        "corners_rango": "5-16",
+        "cards_home": 2.26509501347768,
+        "cards_away": 2.071124895174656,
+        "cards_total": 4.336219908652335,
+        "cards_rango": "1-8",
+        "shots_home": 10.722752286917586,
+        "shots_away": 18.482310203288023,
+        "shots_total": 29.20506249020561,
+        "sot_home": 4.342989013172372,
+        "sot_away": 5.7312003788800965,
+        "sot_total": 10.074189392052467,
+        "fouls_home": 10.74341126827148,
+        "fouls_away": 11.004239977756033,
+        "fouls_total": 21.747651246027512,
+        "partidos_home": 8,
+        "partidos_away": 102
+      },
+      "h2h_ida": {
+        "partidos": 0,
+        "detalle": [],
+        "goles_favor_ponderado": null,
+        "goles_contra_ponderado": null
+      },
+      "h2h_vuelta": {
+        "partidos": 0,
+        "detalle": [],
+        "goles_favor_ponderado": null,
+        "goles_contra_ponderado": null
+      },
+      "h2h_total_partidos": 0,
+      "h2h_adjusts_goals": false,
+      "tendencias_home": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.5
+            ],
+            [
+              "ultimos_10",
+              1.5
+            ],
+            [
+              "ultimos_5",
+              1.6
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": 11.3
+        },
+        "goals_against": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              0.75
+            ],
+            [
+              "ultimos_10",
+              0.75
+            ],
+            [
+              "ultimos_5",
+              0.8
+            ],
+            [
+              "ultimos_3",
+              0.33
+            ]
+          ],
+          "cambio_pct_ultimo": -56.0
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              11.0
+            ],
+            [
+              "ultimos_10",
+              11.0
+            ],
+            [
+              "ultimos_5",
+              12.0
+            ],
+            [
+              "ultimos_3",
+              13.0
+            ]
+          ],
+          "cambio_pct_ultimo": 18.2
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              4.75
+            ],
+            [
+              "ultimos_10",
+              4.75
+            ],
+            [
+              "ultimos_5",
+              5.4
+            ],
+            [
+              "ultimos_3",
+              5.33
+            ]
+          ],
+          "cambio_pct_ultimo": 12.2
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.25
+            ],
+            [
+              "ultimos_10",
+              2.25
+            ],
+            [
+              "ultimos_5",
+              2.4
+            ],
+            [
+              "ultimos_3",
+              3.0
+            ]
+          ],
+          "cambio_pct_ultimo": 33.3
+        }
+      },
+      "tendencias_away": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.57
+            ],
+            [
+              "ultimos_10",
+              1.7
+            ],
+            [
+              "ultimos_5",
+              1.4
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -15.3
+        },
+        "goals_against": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              1.14
+            ],
+            [
+              "ultimos_10",
+              1.6
+            ],
+            [
+              "ultimos_5",
+              1.2
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": 46.5
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              17.14
+            ],
+            [
+              "ultimos_10",
+              16.3
+            ],
+            [
+              "ultimos_5",
+              16.6
+            ],
+            [
+              "ultimos_3",
+              16.67
+            ]
+          ],
+          "cambio_pct_ultimo": -2.7
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              5.71
+            ],
+            [
+              "ultimos_10",
+              5.7
+            ],
+            [
+              "ultimos_5",
+              6.2
+            ],
+            [
+              "ultimos_3",
+              6.33
+            ]
+          ],
+          "cambio_pct_ultimo": 10.9
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              2.86
+            ],
+            [
+              "ultimos_10",
+              2.3
+            ],
+            [
+              "ultimos_5",
+              2.8
+            ],
+            [
+              "ultimos_3",
+              3.0
+            ]
+          ],
+          "cambio_pct_ultimo": 4.9
+        }
+      },
+      "lam_home": 1.312541594086948,
+      "lam_away": 1.484009579166749,
+      "p_home": 33.11600379833168,
+      "p_draw": 26.137372942392595,
+      "p_away": 40.74662325927572,
+      "raw_1x2": [
+        33.10308719367313,
+        26.022085371789384,
+        40.87482743453747
+      ],
+      "temperature": 1.0170313276970937,
+      "marcadores_top5": [
+        [
+          "1-1",
+          12.3
+        ],
+        [
+          "1-2",
+          8.82
+        ],
+        [
+          "0-1",
+          8.64
+        ],
+        [
+          "2-1",
+          7.8
+        ],
+        [
+          "1-0",
+          7.59
+        ]
+      ],
+      "marcador_top1": [
+        "1-1",
+        12.3
+      ],
+      "btts": 56.93030171695642,
+      "goal_lines": {
+        "0.5": {
+          "over": 0.9348350443229151,
+          "under": 0.06516495567708498,
+          "push": 0.0
+        },
+        "1.5": {
+          "over": 0.7724786929001837,
+          "under": 0.22752130709981624,
+          "push": 0.0
+        },
+        "2.5": {
+          "over": 0.5297237961564252,
+          "under": 0.47027620384357466,
+          "push": 0.0
+        },
+        "3.5": {
+          "over": 0.30729535458916024,
+          "under": 0.6927046454108399,
+          "push": 0.0
+        }
+      },
+      "count_markets": {
+        "corners": {
+          "status": "estimate",
+          "mean": 10.332929251268354,
+          "distribution": "negative_binomial",
+          "dispersion": 0.011205564519847772,
+          "calibrated": false,
+          "interval_90": [
+            5,
+            16
+          ],
+          "lines": {
+            "7.5": {
+              "over": 0.793339472976097,
+              "under": 0.20666052702390308,
+              "push": 0.0
+            },
+            "8.5": {
+              "over": 0.6900586070586863,
+              "under": 0.3099413929413137,
+              "push": 0.0
+            },
+            "9.5": {
+              "over": 0.574259655436425,
+              "under": 0.425740344563575,
+              "push": 0.0
+            },
+            "10.5": {
+              "over": 0.45620714277281715,
+              "under": 0.5437928572271828,
+              "push": 0.0
+            }
+          }
+        },
+        "cards": {
+          "status": "estimate",
+          "mean": 4.336219908652335,
+          "distribution": "negative_binomial",
+          "dispersion": 0.029516213148273268,
+          "calibrated": false,
+          "interval_90": [
+            1,
+            8
+          ],
+          "lines": {
+            "2.5": {
+              "over": 0.7895526355655379,
+              "under": 0.2104473644344621,
+              "push": 0.0
+            },
+            "3.5": {
+              "over": 0.615074447608259,
+              "under": 0.38492555239174103,
+              "push": 0.0
+            },
+            "4.5": {
+              "over": 0.4325439216407698,
+              "under": 0.5674560783592302,
+              "push": 0.0
+            },
+            "5.5": {
+              "over": 0.2756381167161069,
+              "under": 0.7243618832838932,
+              "push": 0.0
+            }
+          }
+        }
+      },
+      "linea_goles": {
+        "tipo": "Más de",
+        "linea": 2.5,
+        "confianza": 52.97237961564252,
+        "calibrated": false
+      },
+      "linea_corners": null,
+      "linea_tarjetas": null,
+      "market_calibration": {
+        "1x2": "domestic temperature calibration",
+        "btts_goals_scores": "raw distribution, separately uncalibrated",
+        "corners_cards": "dispersion estimates, not validated"
+      },
+      "elo_home": 1590.4276974337145,
+      "elo_away": 1670.7445835917413,
+      "elo_used_for_goals": false,
+      "confianza": {
+        "nivel": "Muestra limitada",
+        "calibrated": true,
+        "sample_effective_home": 7.3,
+        "sample_effective_away": 14.5,
+        "note": "La probabilidad del favorito no mide certeza ni rentabilidad."
+      },
+      "datos_curiosos": [],
+      "conclusion": "Resultado más probable: Liverpool (40.7%). Goles esperados: Hull 1.31 — Liverpool 1.48. Probabilidad estimada, no certeza.",
+      "fixture_id": "560710",
+      "jornada": 17,
+      "hora": "17:30",
+      "kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "calendar_status": "TIMED",
+      "forecast_scope": "next_complete_round"
+    },
+    {
+      "schema_version": 2,
+      "local": "Newcastle",
+      "visitante": "Man City",
+      "competition": "Premier League",
+      "fecha": "2026-12-26",
+      "cutoff": "2026-12-26",
+      "generated_at": "2026-12-26T16:09:13.684380+00:00",
+      "model": {
+        "version": "attack-defence-v3-shots",
+        "shot_coverage": 0.9997950819672131,
+        "config": {
+          "half_life_days": 365,
+          "regularization": 3,
+          "dixon_coles": true,
+          "shot_weight": 0.7
+        },
+        "training_cutoff": "2026-12-26",
+        "latest_training_result": "2026-12-21",
+        "training_matches": 9760,
+        "rho": -0.03487236011781027,
+        "optimizer_iterations": 120,
+        "count_refinements": [
+          "cards",
+          "corners",
+          "fouls",
+          "shots",
+          "sot"
+        ],
+        "count_model_version": "venue-shrunk-count-v1"
+      },
+      "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+      "sources": [
+        "match_stats_4ligas.csv",
+        "match_stats_actualseason.csv",
+        "match_stats_champions_actualseason.csv"
+      ],
+      "latest_observation": "2026-12-21",
+      "data_warnings": [],
+      "quality": {
+        "effective_sample_min": 14.5,
+        "statistics_scope": "competition_only",
+        "champions_calibration_validated": false
+      },
+      "forma_home": {
+        "temporada": {
+          "partidos": 8,
+          "victorias": 2,
+          "empates": 3,
+          "derrotas": 3,
+          "puntos_por_partido": 1.12,
+          "goals_for": 1.25,
+          "goals_against": 1.38,
+          "shots_for": 13.75,
+          "shots_against": 16.0,
+          "sot_for": 3.25,
+          "sot_against": 4.25,
+          "corners_for": 5.5,
+          "corners_against": 4.0,
+          "cards_for": 3.12,
+          "cards_against": 3.0,
+          "fouls_for": 14.12,
+          "fouls_against": 12.0,
+          "conversion": 0.091,
+          "precision": 0.236,
+          "presion_ofensiva": 22.5,
+          "diferencia_tiros": -2.25,
+          "diferencia_corners": 1.5,
+          "diferencia_tiros_arco": -1.0,
+          "diferencia_goles": -0.13
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 4,
+          "empates": 3,
+          "derrotas": 3,
+          "puntos_por_partido": 1.5,
+          "goals_for": 1.6,
+          "goals_against": 1.3,
+          "shots_for": 13.8,
+          "shots_against": 15.6,
+          "sot_for": 3.9,
+          "sot_against": 4.6,
+          "corners_for": 5.5,
+          "corners_against": 4.3,
+          "cards_for": 2.9,
+          "cards_against": 3.0,
+          "fouls_for": 13.1,
+          "fouls_against": 11.9,
+          "conversion": 0.116,
+          "precision": 0.283,
+          "presion_ofensiva": 23.2,
+          "diferencia_tiros": -1.8,
+          "diferencia_corners": 1.2,
+          "diferencia_tiros_arco": -0.7,
+          "diferencia_goles": 0.3
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 1,
+          "empates": 1,
+          "derrotas": 3,
+          "puntos_por_partido": 0.8,
+          "goals_for": 0.8,
+          "goals_against": 1.2,
+          "shots_for": 15.4,
+          "shots_against": 12.4,
+          "sot_for": 3.0,
+          "sot_against": 3.6,
+          "corners_for": 6.8,
+          "corners_against": 3.2,
+          "cards_for": 3.4,
+          "cards_against": 2.6,
+          "fouls_for": 14.8,
+          "fouls_against": 10.8,
+          "conversion": 0.052,
+          "precision": 0.195,
+          "presion_ofensiva": 25.2,
+          "diferencia_tiros": 3.0,
+          "diferencia_corners": 3.6,
+          "diferencia_tiros_arco": -0.6,
+          "diferencia_goles": -0.4
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 1,
+          "empates": 1,
+          "derrotas": 1,
+          "puntos_por_partido": 1.33,
+          "goals_for": 1.33,
+          "goals_against": 1.33,
+          "shots_for": 14.67,
+          "shots_against": 10.33,
+          "sot_for": 4.0,
+          "sot_against": 3.33,
+          "corners_for": 8.67,
+          "corners_against": 2.0,
+          "cards_for": 2.67,
+          "cards_against": 3.0,
+          "fouls_for": 15.67,
+          "fouls_against": 11.33,
+          "conversion": 0.091,
+          "precision": 0.273,
+          "presion_ofensiva": 27.34,
+          "diferencia_tiros": 4.34,
+          "diferencia_corners": 6.67,
+          "diferencia_tiros_arco": 0.67,
+          "diferencia_goles": 0.0
+        }
+      },
+      "forma_away": {
+        "temporada": {
+          "partidos": 7,
+          "victorias": 3,
+          "empates": 2,
+          "derrotas": 2,
+          "puntos_por_partido": 1.57,
+          "goals_for": 1.86,
+          "goals_against": 1.29,
+          "shots_for": 14.0,
+          "shots_against": 12.0,
+          "sot_for": 5.43,
+          "sot_against": 3.71,
+          "corners_for": 5.71,
+          "corners_against": 4.71,
+          "cards_for": 2.29,
+          "cards_against": 2.86,
+          "fouls_for": 12.57,
+          "fouls_against": 16.43,
+          "conversion": 0.133,
+          "precision": 0.388,
+          "presion_ofensiva": 25.14,
+          "diferencia_tiros": 2.0,
+          "diferencia_corners": 1.0,
+          "diferencia_tiros_arco": 1.72,
+          "diferencia_goles": 0.57
+        },
+        "ultimos_10": {
+          "partidos": 10,
+          "victorias": 4,
+          "empates": 4,
+          "derrotas": 2,
+          "puntos_por_partido": 1.6,
+          "goals_for": 1.8,
+          "goals_against": 1.3,
+          "shots_for": 16.1,
+          "shots_against": 11.7,
+          "sot_for": 5.6,
+          "sot_against": 3.5,
+          "corners_for": 6.6,
+          "corners_against": 4.8,
+          "cards_for": 1.9,
+          "cards_against": 2.8,
+          "fouls_for": 11.2,
+          "fouls_against": 15.6,
+          "conversion": 0.112,
+          "precision": 0.348,
+          "presion_ofensiva": 28.3,
+          "diferencia_tiros": 4.4,
+          "diferencia_corners": 1.8,
+          "diferencia_tiros_arco": 2.1,
+          "diferencia_goles": 0.5
+        },
+        "ultimos_5": {
+          "partidos": 5,
+          "victorias": 1,
+          "empates": 2,
+          "derrotas": 2,
+          "puntos_por_partido": 1.0,
+          "goals_for": 1.6,
+          "goals_against": 1.6,
+          "shots_for": 14.8,
+          "shots_against": 11.8,
+          "sot_for": 5.4,
+          "sot_against": 4.4,
+          "corners_for": 5.4,
+          "corners_against": 5.0,
+          "cards_for": 2.2,
+          "cards_against": 3.6,
+          "fouls_for": 13.4,
+          "fouls_against": 18.0,
+          "conversion": 0.108,
+          "precision": 0.365,
+          "presion_ofensiva": 25.6,
+          "diferencia_tiros": 3.0,
+          "diferencia_corners": 0.4,
+          "diferencia_tiros_arco": 1.0,
+          "diferencia_goles": 0.0
+        },
+        "ultimos_3": {
+          "partidos": 3,
+          "victorias": 0,
+          "empates": 2,
+          "derrotas": 1,
+          "puntos_por_partido": 0.67,
+          "goals_for": 1.33,
+          "goals_against": 2.0,
+          "shots_for": 14.67,
+          "shots_against": 12.67,
+          "sot_for": 5.33,
+          "sot_against": 4.67,
+          "corners_for": 4.67,
+          "corners_against": 5.33,
+          "cards_for": 1.67,
+          "cards_against": 3.0,
+          "fouls_for": 12.0,
+          "fouls_against": 16.67,
+          "conversion": 0.091,
+          "precision": 0.363,
+          "presion_ofensiva": 24.67,
+          "diferencia_tiros": 2.0,
+          "diferencia_corners": -0.66,
+          "diferencia_tiros_arco": 0.66,
+          "diferencia_goles": -0.67
+        }
+      },
+      "contexto_home": "local",
+      "contexto_away": "visitante",
+      "cruces": {
+        "goals": {
+          "home": 1.3544194362634807,
+          "away": 1.8140185538222167,
+          "method": "attack-defence-v3-shots"
+        },
+        "corners": {
+          "home": 5.004413106962302,
+          "away": 5.764594289752603,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "cards": {
+          "home": 2.3554181491974093,
+          "away": 2.4651536471907747,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 30
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "shots": {
+          "home": 11.123419440261333,
+          "away": 16.1428120740983,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "sot": {
+          "home": 3.8966294838277302,
+          "away": 5.796445411924734,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 20,
+            "prior_matches": 5
+          },
+          "mean_validated_until": "2026-07-01"
+        },
+        "fouls": {
+          "home": 13.400450155457756,
+          "away": 11.358741949352448,
+          "method": "venue-shrunk-count-v1",
+          "scope": "competition_only",
+          "calibrated": false,
+          "config": {
+            "method": "venue_ratio",
+            "half_life_matches": 10,
+            "prior_matches": 15
+          },
+          "mean_validated_until": "2026-07-01"
+        }
+      },
+      "cc_detalle": {
+        "corners_home": 5.004413106962302,
+        "corners_away": 5.764594289752603,
+        "corners_total": 10.769007396714905,
+        "corners_rango": "5-17",
+        "cards_home": 2.3554181491974093,
+        "cards_away": 2.4651536471907747,
+        "cards_total": 4.820571796388184,
+        "cards_rango": "1-9",
+        "shots_home": 11.123419440261333,
+        "shots_away": 16.1428120740983,
+        "shots_total": 27.26623151435963,
+        "sot_home": 3.8966294838277302,
+        "sot_away": 5.796445411924734,
+        "sot_total": 9.693074895752464,
+        "fouls_home": 13.400450155457756,
+        "fouls_away": 11.358741949352448,
+        "fouls_total": 24.759192104810204,
+        "partidos_home": 103,
+        "partidos_away": 102
+      },
+      "h2h_ida": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2024-01-13",
+            "marcador": "2-3",
+            "corners": "3-13",
+            "tarjetas": "1-2"
+          },
+          {
+            "fecha": "2024-09-28",
+            "marcador": "1-1",
+            "corners": "5-6",
+            "tarjetas": "4-4"
+          },
+          {
+            "fecha": "2025-02-15",
+            "marcador": "0-4",
+            "corners": "4-7",
+            "tarjetas": "1-0"
+          },
+          {
+            "fecha": "2025-11-22",
+            "marcador": "2-1",
+            "corners": "5-9",
+            "tarjetas": "1-3"
+          },
+          {
+            "fecha": "2026-02-21",
+            "marcador": "1-2",
+            "corners": "5-5",
+            "tarjetas": "5-2"
+          }
+        ],
+        "goles_favor_ponderado": 1.2,
+        "goles_contra_ponderado": 2.0
+      },
+      "h2h_vuelta": {
+        "partidos": 5,
+        "detalle": [
+          {
+            "fecha": "2024-01-13",
+            "marcador": "3-2",
+            "corners": "13-3",
+            "tarjetas": "2-1"
+          },
+          {
+            "fecha": "2024-09-28",
+            "marcador": "1-1",
+            "corners": "6-5",
+            "tarjetas": "4-4"
+          },
+          {
+            "fecha": "2025-02-15",
+            "marcador": "4-0",
+            "corners": "7-4",
+            "tarjetas": "0-1"
+          },
+          {
+            "fecha": "2025-11-22",
+            "marcador": "1-2",
+            "corners": "9-5",
+            "tarjetas": "3-1"
+          },
+          {
+            "fecha": "2026-02-21",
+            "marcador": "2-1",
+            "corners": "5-5",
+            "tarjetas": "2-5"
+          }
+        ],
+        "goles_favor_ponderado": 2.0,
+        "goles_contra_ponderado": 1.2
+      },
+      "h2h_total_partidos": 5,
+      "h2h_adjusts_goals": false,
+      "tendencias_home": {
+        "goals_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.25
+            ],
+            [
+              "ultimos_10",
+              1.6
+            ],
+            [
+              "ultimos_5",
+              0.8
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": 6.4
+        },
+        "goals_against": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              1.38
+            ],
+            [
+              "ultimos_10",
+              1.3
+            ],
+            [
+              "ultimos_5",
+              1.2
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -3.6
+        },
+        "shots_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              13.75
+            ],
+            [
+              "ultimos_10",
+              13.8
+            ],
+            [
+              "ultimos_5",
+              15.4
+            ],
+            [
+              "ultimos_3",
+              14.67
+            ]
+          ],
+          "cambio_pct_ultimo": 6.7
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              5.5
+            ],
+            [
+              "ultimos_10",
+              5.5
+            ],
+            [
+              "ultimos_5",
+              6.8
+            ],
+            [
+              "ultimos_3",
+              8.67
+            ]
+          ],
+          "cambio_pct_ultimo": 57.6
+        },
+        "cards_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              3.12
+            ],
+            [
+              "ultimos_10",
+              2.9
+            ],
+            [
+              "ultimos_5",
+              3.4
+            ],
+            [
+              "ultimos_3",
+              2.67
+            ]
+          ],
+          "cambio_pct_ultimo": -14.4
+        }
+      },
+      "tendencias_away": {
+        "goals_for": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              1.86
+            ],
+            [
+              "ultimos_10",
+              1.8
+            ],
+            [
+              "ultimos_5",
+              1.6
+            ],
+            [
+              "ultimos_3",
+              1.33
+            ]
+          ],
+          "cambio_pct_ultimo": -28.5
+        },
+        "goals_against": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              1.29
+            ],
+            [
+              "ultimos_10",
+              1.3
+            ],
+            [
+              "ultimos_5",
+              1.6
+            ],
+            [
+              "ultimos_3",
+              2.0
+            ]
+          ],
+          "cambio_pct_ultimo": 55.0
+        },
+        "shots_for": {
+          "estado": "subiendo",
+          "serie": [
+            [
+              "temporada",
+              14.0
+            ],
+            [
+              "ultimos_10",
+              16.1
+            ],
+            [
+              "ultimos_5",
+              14.8
+            ],
+            [
+              "ultimos_3",
+              14.67
+            ]
+          ],
+          "cambio_pct_ultimo": 4.8
+        },
+        "corners_for": {
+          "estado": "estable",
+          "serie": [
+            [
+              "temporada",
+              5.71
+            ],
+            [
+              "ultimos_10",
+              6.6
+            ],
+            [
+              "ultimos_5",
+              5.4
+            ],
+            [
+              "ultimos_3",
+              4.67
+            ]
+          ],
+          "cambio_pct_ultimo": -18.2
+        },
+        "cards_for": {
+          "estado": "bajando",
+          "serie": [
+            [
+              "temporada",
+              2.29
+            ],
+            [
+              "ultimos_10",
+              1.9
+            ],
+            [
+              "ultimos_5",
+              2.2
+            ],
+            [
+              "ultimos_3",
+              1.67
+            ]
+          ],
+          "cambio_pct_ultimo": -27.1
+        }
+      },
+      "lam_home": 1.3544194362634807,
+      "lam_away": 1.8140185538222167,
+      "p_home": 28.49444963110023,
+      "p_draw": 23.795344695652265,
+      "p_away": 47.71020567324751,
+      "raw_1x2": [
+        28.39570477055658,
+        23.640211999128844,
+        47.964083230314564
+      ],
+      "temperature": 1.0170313276970937,
+      "marcadores_top5": [
+        [
+          "1-1",
+          10.7
+        ],
+        [
+          "1-2",
+          9.38
+        ],
+        [
+          "0-1",
+          7.27
+        ],
+        [
+          "2-1",
+          7.0
+        ],
+        [
+          "0-2",
+          6.92
+        ]
+      ],
+      "marcador_top1": [
+        "1-1",
+        10.7
+      ],
+      "btts": 62.4578830394417,
+      "goal_lines": {
+        "0.5": {
+          "over": 0.9543262733447508,
+          "under": 0.04567372665524911,
+          "push": 0.0
+        },
+        "1.5": {
+          "over": 0.8282413691484829,
+          "under": 0.17175863085151716,
+          "push": 0.0
+        },
+        "2.5": {
+          "over": 0.6134702698925669,
+          "under": 0.3865297301074329,
+          "push": 0.0
+        },
+        "3.5": {
+          "over": 0.3904474770719462,
+          "under": 0.6095525229280537,
+          "push": 0.0
+        }
+      },
+      "count_markets": {
+        "corners": {
+          "status": "estimate",
+          "mean": 10.769007396714905,
+          "distribution": "negative_binomial",
+          "dispersion": 0.011205564519847772,
+          "calibrated": false,
+          "interval_90": [
+            5,
+            17
+          ],
+          "lines": {
+            "7.5": {
+              "over": 0.8259763821672821,
+              "under": 0.17402361783271786,
+              "push": 0.0
+            },
+            "8.5": {
+              "over": 0.7319840904977171,
+              "under": 0.26801590950228293,
+              "push": 0.0
+            },
+            "9.5": {
+              "over": 0.6226309127890141,
+              "under": 0.37736908721098594,
+              "push": 0.0
+            },
+            "10.5": {
+              "over": 0.5069514061887155,
+              "under": 0.4930485938112845,
+              "push": 0.0
+            }
+          }
+        },
+        "cards": {
+          "status": "estimate",
+          "mean": 4.820571796388184,
+          "distribution": "negative_binomial",
+          "dispersion": 0.029516213148273268,
+          "calibrated": false,
+          "interval_90": [
+            1,
+            9
+          ],
+          "lines": {
+            "2.5": {
+              "over": 0.8412887441735128,
+              "under": 0.15871125582648715,
+              "push": 0.0
+            },
+            "3.5": {
+              "over": 0.6906342368738648,
+              "under": 0.3093657631261352,
+              "push": 0.0
+            },
+            "4.5": {
+              "over": 0.5176151364119054,
+              "under": 0.4823848635880946,
+              "push": 0.0
+            },
+            "5.5": {
+              "over": 0.35434185807980095,
+              "under": 0.645658141920199,
+              "push": 0.0
+            }
+          }
+        }
+      },
+      "linea_goles": {
+        "tipo": "Más de",
+        "linea": 2.5,
+        "confianza": 61.34702698925669,
+        "calibrated": false
+      },
+      "linea_corners": null,
+      "linea_tarjetas": null,
+      "market_calibration": {
+        "1x2": "domestic temperature calibration",
+        "btts_goals_scores": "raw distribution, separately uncalibrated",
+        "corners_cards": "dispersion estimates, not validated"
+      },
+      "elo_home": 1609.124421844309,
+      "elo_away": 1743.8339784345324,
+      "elo_used_for_goals": false,
+      "confianza": {
+        "nivel": "Probabilidad estimada",
+        "calibrated": true,
+        "sample_effective_home": 14.5,
+        "sample_effective_away": 14.5,
+        "note": "La probabilidad del favorito no mide certeza ni rentabilidad."
+      },
+      "datos_curiosos": [],
+      "conclusion": "Resultado más probable: Man City (47.7%). Goles esperados: Newcastle 1.35 — Man City 1.81. Probabilidad estimada, no certeza.",
+      "fixture_id": "560707",
+      "jornada": 17,
+      "hora": "20:00",
+      "kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "calendar_status": "TIMED",
+      "forecast_scope": "next_complete_round"
+    }
+  ]
+}

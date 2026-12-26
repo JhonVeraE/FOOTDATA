@@ -133,33 +133,46 @@ class OfflineSource:
 
 # ---------------------------------------------------------------- freezing
 def freeze_forecasts(day, artifact_dir=ARTIFACT_DIR):
-    """Freeze, once, the latest archived publication made before ``day``'s first kickoff."""
+    """Freeze, once, what was published for each of ``day``'s matches before its own kickoff."""
     target = artifact_dir/'daily_reviews'/day
     pred_path, fijas_path = target/'predictions_before_results.json', target/'fijas_before_results.json'
     if pred_path.exists() and fijas_path.exists():return 'already_frozen'
-    best = None
-    for path in sorted((artifact_dir/'prediction_archive').glob('*.json')):
-        archive = read(path)
-        games = [m for m in archive['matches'] if m['fecha'] == day]
-        if not games:continue
+    shortlists = [(path, read(path)) for path in sorted((artifact_dir/'recommendation_archive').glob('*.json'))]
+    chosen, forecasts_found = {}, False
+    archives = [(path, read(path)) for path in (artifact_dir/'prediction_archive').glob('*.json')]
+    # Oldest first, so that a later pre-kickoff publication replaces an earlier one match by match.
+    for path, archive in sorted(archives, key=lambda x: pd.Timestamp(x[1]['run']['generated_at'])):
         generated = pd.Timestamp(archive['run']['generated_at'])
-        if generated >= min(pd.Timestamp(m['kickoff_utc']) for m in games):continue
-        if best is None or generated > best[0]:best = (generated, path, archive)
-    if best is None:return 'no_forecasts'
-    generated, path, archive = best
-    fijas = None
-    first_kickoff = min(pd.Timestamp(m['kickoff_utc']) for m in archive['matches'] if m['fecha'] == day)
-    for rpath in sorted((artifact_dir/'recommendation_archive').glob('*.json')):
-        r = read(rpath)
-        # Only shortlists published before the day's first kickoff count (later re-runs are not pre-match).
-        if r.get('generated_at') and pd.Timestamp(r['generated_at']) >= first_kickoff:continue
-        if (r.get('prediction_run_generated_at') == archive['run']['generated_at']
-                and r.get('dataset_id') == archive['run']['dataset_id']):fijas = rpath
-    if fijas is None:return 'missing_matching_fijas'
+        found = {}
+        for match in archive['matches']:
+            kickoff = pd.Timestamp(match['kickoff_utc'])
+            if match['fecha'] != day or generated >= kickoff:continue
+            forecasts_found = True
+            for rpath, r in shortlists:
+                # Only shortlists published before this match started count (later re-runs are not pre-match).
+                if r.get('generated_at') and pd.Timestamp(r['generated_at']) >= kickoff:continue
+                if (r.get('prediction_run_generated_at') != archive['run']['generated_at']
+                        or r.get('dataset_id') != archive['run']['dataset_id']):continue
+                picks = next((m for m in r.get('matches', []) if str(m['fixture_id']) == str(match['fixture_id'])), None)
+                found[str(match['fixture_id'])] = (path, archive, match, rpath, r, picks)
+        if found:
+            # A newer publication replaces the older one, except for matches that had already started.
+            chosen = {k: v for k, v in chosen.items() if pd.Timestamp(v[2]['kickoff_utc']) <= generated}
+            chosen.update(found)
+    if not forecasts_found:return 'no_forecasts'
+    if not chosen:return 'missing_matching_fijas'
     target.mkdir(parents=True, exist_ok=True)
-    if not pred_path.exists():pred_path.write_bytes(path.read_bytes())
-    if not fijas_path.exists():fijas_path.write_bytes(fijas.read_bytes())
-    return f'frozen_from:{path.name}'
+    items = list(chosen.values())
+    path, archive, _, rpath, r, _ = max(items, key=lambda x: pd.Timestamp(x[1]['run']['generated_at']))
+    if len({(x[0], x[3]) for x in items}) == 1:
+        if not pred_path.exists():pred_path.write_bytes(path.read_bytes())
+        if not fijas_path.exists():fijas_path.write_bytes(rpath.read_bytes())
+        return f'frozen_from:{path.name}'
+    stamps = [x[4]['generated_at'] for x in items if x[4].get('generated_at')]
+    dump(pred_path, {**archive, 'matches': [x[2] for x in items]})
+    dump(fijas_path, {**r, 'matches': [x[5] for x in items if x[5]],
+                      **({'generated_at': min(stamps, key=pd.Timestamp)} if stamps else {})})
+    return f'frozen_from:{len({x[0] for x in items})} publications'
 
 
 # ---------------------------------------------------------------- parsing

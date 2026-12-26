@@ -94,6 +94,19 @@ class DailyUpdateTests(unittest.TestCase):
         self.assertEqual(freeze_forecasts('2026-10-31', self.art), 'already_frozen')
         self.assertEqual(freeze_forecasts('2026-10-29', self.art), 'already_frozen')
 
+    def test_freeze_keeps_started_matches_when_republished_mid_day(self):
+        def game(fid, hour):return {'fixture_id': fid, 'fecha': '2030-01-05', 'kickoff_utc': f'2030-01-05T{hour}:00:00+00:00'}
+        for name, stamp, games in [('a', '2030-01-05T05:00:00+00:00', [game('1', 12), game('2', 20)]),
+                                   ('b', '2030-01-05T16:00:00+00:00', [game('2', 20)])]:
+            (self.art/'prediction_archive'/f'{name}.json').write_text(json.dumps(
+                {'run': {'generated_at': stamp, 'dataset_id': name}, 'matches': games}), encoding='utf-8')
+            (self.art/'recommendation_archive'/f'{name}.json').write_text(json.dumps(
+                {'generated_at': stamp, 'prediction_run_generated_at': stamp, 'dataset_id': name,
+                 'matches': [{'fixture_id': g['fixture_id'], 'run': name} for g in games]}), encoding='utf-8')
+        freeze_forecasts('2030-01-05', self.art)
+        fijas = json.loads((self.art/'daily_reviews/2030-01-05/fijas_before_results.json').read_text(encoding='utf-8'))
+        self.assertEqual({m['fixture_id']: m['run'] for m in fijas['matches']}, {'1': 'a', '2': 'b'})
+
     def test_sofascore_capture_matches_csv_contract(self):
         capture = {'event': {'event': {'id': 1, 'status': {'type': 'finished'}, 'homeTeam': {'name': 'Fiorentina'},
                                        'awayTeam': {'name': 'Atalanta'}, 'homeScore': {'current': 2}, 'awayScore': {'current': 2}}},
