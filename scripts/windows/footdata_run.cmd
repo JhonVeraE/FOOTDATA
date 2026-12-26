@@ -40,7 +40,7 @@ git add -A data web
 git diff --cached --quiet && (echo Sin cambios & exit /b 0)
 git commit -m "FOOTDATA auto %MODE% %TODAY% (PC)" || exit /b 1
 for /l %%i in (1,1,3) do (
-  git pull --rebase origin main && git push origin HEAD:main && (echo Publicado & exit /b 0)
+  git pull --rebase --autostash origin main && git push origin HEAD:main && (echo Publicado & exit /b 0)
   timeout /t 15 /nobreak >nul
 )
 echo No se pudo publicar

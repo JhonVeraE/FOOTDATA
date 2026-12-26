@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:31:54.352378+00:00",
-  "dataset_id": "a4ed80f83e47adeb519c294b9151612f8fced8d962d70c67e9c65529771334c3",
-  "matches_available": 9651,
-  "rows": 19302,
+  "generated_at": "2026-12-26T04:44:19.899349+00:00",
+  "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
+  "matches_available": 9760,
+  "rows": 19520,
   "sources": [
     {
       "file": "match_stats_4ligas.csv",
@@ -11,13 +11,13 @@
     },
     {
       "file": "match_stats_actualseason.csv",
-      "rows": 1306,
-      "sha256": "29190a475c3b8272b1ef39278ec6a83c5611e9f900674a8289d7aba404eaa62a"
+      "rows": 1488,
+      "sha256": "b2d405fad3d5fa4838624b17213997c2d81b0274f0e81656a44e9024cbd3503b"
     },
     {
       "file": "match_stats_champions_actualseason.csv",
-      "rows": 180,
-      "sha256": "b2041a7a82fa5cf33ac5bf9bcb29ade4ccc073496e879c6f70b1469544932c1b"
+      "rows": 216,
+      "sha256": "41986b82e07fbc14a828c275cd6f30c9b9e51a76d5d1ce6070593d014b8f9080"
     }
   ],
   "quality_issues": [
@@ -37,67 +37,67 @@
   "warnings": [],
   "model": {
     "version": "attack-defence-v3-shots",
-    "shot_coverage": 0.9997927675888509,
+    "shot_coverage": 0.9997950819672131,
     "config": {
       "half_life_days": 365,
       "regularization": 3,
       "dixon_coles": true,
       "shot_weight": 0.7
     },
-    "training_cutoff": "2026-12-07",
-    "latest_training_result": "2026-12-06",
-    "training_matches": 9651,
-    "rho": -0.02956202525922415,
-    "optimizer_iterations": 122
+    "training_cutoff": "2026-12-25",
+    "latest_training_result": "2026-12-21",
+    "training_matches": 9760,
+    "rho": -0.03487571670789789,
+    "optimizer_iterations": 121
   },
   "forecast_selection": "next_complete_rounds_with_nearby_pending",
   "round_coverage": {
     "La Liga": {
-      "round": 16,
+      "round": 18,
       "matches": 10,
       "expected_matches": 10,
-      "first_kickoff": "2026-12-11T20:00:00+00:00",
-      "last_kickoff": "2026-12-14T20:00:00+00:00",
+      "first_kickoff": "2027-01-02T13:00:00+00:00",
+      "last_kickoff": "2027-01-04T20:00:00+00:00",
       "unavailable_fixture_ids": []
     },
     "Premier League": {
-      "round": 15,
+      "round": 17,
       "matches": 10,
       "expected_matches": 10,
-      "first_kickoff": "2026-12-12T15:00:00+00:00",
-      "last_kickoff": "2026-12-14T20:00:00+00:00",
+      "first_kickoff": "2026-12-26T12:30:00+00:00",
+      "last_kickoff": "2026-12-27T19:00:00+00:00",
       "unavailable_fixture_ids": []
     },
     "Bundesliga": {
-      "round": 13,
+      "round": 15,
       "matches": 9,
       "expected_matches": 9,
-      "first_kickoff": "2026-12-11T19:30:00+00:00",
-      "last_kickoff": "2026-12-13T18:30:00+00:00",
+      "first_kickoff": "2027-01-08T19:30:00+00:00",
+      "last_kickoff": "2027-01-10T16:30:00+00:00",
       "unavailable_fixture_ids": []
     },
     "Serie A": {
-      "round": 15,
+      "round": 17,
       "matches": 10,
       "expected_matches": 10,
-      "first_kickoff": "2026-12-11T19:45:00+00:00",
-      "last_kickoff": "2026-12-14T19:45:00+00:00",
+      "first_kickoff": "2027-01-02T11:30:00+00:00",
+      "last_kickoff": "2027-01-03T19:45:00+00:00",
       "unavailable_fixture_ids": []
     },
     "Ligue 1": {
-      "round": 14,
+      "round": 15,
       "matches": 9,
       "expected_matches": 9,
-      "first_kickoff": "2026-12-11T19:45:00+00:00",
-      "last_kickoff": "2026-12-13T19:45:00+00:00",
+      "first_kickoff": "2027-01-02T16:00:00+00:00",
+      "last_kickoff": "2027-01-03T19:45:00+00:00",
       "unavailable_fixture_ids": []
     },
     "UEFA Champions League": {
-      "round": 6,
+      "round": 7,
       "matches": 18,
       "expected_matches": 18,
-      "first_kickoff": "2026-12-08T17:45:00+00:00",
-      "last_kickoff": "2026-12-09T20:00:00+00:00",
+      "first_kickoff": "2027-01-19T17:45:00+00:00",
+      "last_kickoff": "2027-01-20T20:00:00+00:00",
       "unavailable_fixture_ids": []
     }
   },
