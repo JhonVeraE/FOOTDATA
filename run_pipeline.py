@@ -14,6 +14,28 @@ def daily(days=3):
     sync_private()
     return report
 
+def forecast(only_new=False):
+    """Forecast the rounds to show; with only_new, just when a round not yet published appears."""
+    import json
+    from generate_jornada_predictions import main as predict,shown_fixture_ids
+    from paths import WEB_DIR
+    wanted=shown_fixture_ids()
+    if only_new:
+        published=json.loads((WEB_DIR/'data/predictions.json').read_text(encoding='utf-8'))['matches']
+        wanted-={str(m['fixture_id']) for m in published}
+    if not wanted:
+        print('No hay jornada nueva que pronosticar.');return False
+    try:
+        # Public bookmaker prices (football-data.co.uk fixtures.csv); optional, returns None offline.
+        from market_odds import fetch_market_odds
+        fetch_market_odds()
+    except Exception as exc:
+        print(f'Cuotas de mercado no actualizadas ({type(exc).__name__}); se continúa sin ellas.')
+    predict()  # archives predictions and the matching fijas (same dataset_id/run)
+    from content_brief import main as content
+    content()
+    return True
+
 def sync_private():
     """Results and statistics go to the admin-only Supabase tables; never blocks the update."""
     try:
@@ -29,16 +51,7 @@ def weekly(excel=False,days=3):
         refresh()
         time.sleep(61)  # football-data free tier: 10 requests/minute
     daily(days)
-    try:
-        # Public bookmaker prices (football-data.co.uk fixtures.csv); optional, returns None offline.
-        from market_odds import fetch_market_odds
-        fetch_market_odds()
-    except Exception as exc:
-        print(f'Cuotas de mercado no actualizadas ({type(exc).__name__}); se continúa sin ellas.')
-    from generate_jornada_predictions import main as predict
-    predict()  # archives predictions and the matching fijas (same dataset_id/run)
-    from content_brief import main as content
-    content()
+    forecast()
     from score_archive import main as score
     score()
     if excel:
@@ -54,7 +67,10 @@ def main():
     parser.add_argument('--weekly',action='store_true')
     parser.add_argument('--days',type=int,default=3)
     args=parser.parse_args()
-    if args.daily:return daily(args.days)
+    if args.daily:
+        report=daily(args.days)
+        forecast(only_new=True)  # the next round appears once the current one is over
+        return report
     if args.weekly:return weekly(args.excel,args.days)
     if args.refresh_calendar:
         from refresh_calendar import main as refresh

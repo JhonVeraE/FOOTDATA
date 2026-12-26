@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:44:19.899349+00:00",
+  "generated_at": "2026-12-26T16:09:18.022284+00:00",
   "dataset_id": "da8b12311b349f7e20a64b3b1a735427627960958e5d99fbc2f1d3a5e05b283d",
   "matches_available": 9760,
   "rows": 19520,
@@ -34,7 +34,10 @@
       "issue": "sot_against exceeds shots_against; both excluded"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Bundesliga: no verified upcoming fixture",
+    "UEFA Champions League: no verified upcoming fixture"
+  ],
   "model": {
     "version": "attack-defence-v3-shots",
     "shot_coverage": 0.9997950819672131,
@@ -44,11 +47,11 @@
       "dixon_coles": true,
       "shot_weight": 0.7
     },
-    "training_cutoff": "2026-12-25",
+    "training_cutoff": "2026-12-26",
     "latest_training_result": "2026-12-21",
     "training_matches": 9760,
-    "rho": -0.03487571670789789,
-    "optimizer_iterations": 121
+    "rho": -0.03487236011781027,
+    "optimizer_iterations": 120
   },
   "forecast_selection": "next_complete_rounds_with_nearby_pending",
   "round_coverage": {
@@ -62,11 +65,8 @@
     },
     "Premier League": {
       "round": 17,
-      "matches": 10,
-      "expected_matches": 10,
-      "first_kickoff": "2026-12-26T12:30:00+00:00",
-      "last_kickoff": "2026-12-27T19:00:00+00:00",
-      "unavailable_fixture_ids": []
+      "matches": 5,
+      "status": "in_progress"
     },
     "Bundesliga": {
       "round": 15,
@@ -74,7 +74,8 @@
       "expected_matches": 9,
       "first_kickoff": "2027-01-08T19:30:00+00:00",
       "last_kickoff": "2027-01-10T16:30:00+00:00",
-      "unavailable_fixture_ids": []
+      "unavailable_fixture_ids": [],
+      "status": "too_far"
     },
     "Serie A": {
       "round": 17,
@@ -98,7 +99,8 @@
       "expected_matches": 18,
       "first_kickoff": "2027-01-19T17:45:00+00:00",
       "last_kickoff": "2027-01-20T20:00:00+00:00",
-      "unavailable_fixture_ids": []
+      "unavailable_fixture_ids": [],
+      "status": "too_far"
     }
   },
   "training_boundary_note": "Exclusive result dates; same-day rows included only after independently verified FINISHED scores and past kickoffs.",

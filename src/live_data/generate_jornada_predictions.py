@@ -56,6 +56,33 @@ def next_complete_round(calendar,competition,as_of=None,forced=None):
     pending=future[(future.matchday<round_no)&(future._kickoff<chosen._kickoff.max()+pd.Timedelta(days=1))].assign(forecast_scope='pending_previous_round')
     return pd.concat([chosen,pending]).sort_values('_kickoff'),summary
 
+HORIZON_DAYS=8
+
+def shown_round(calendar,competition,as_of=None):
+    """Only one round per league: the one being played, else the next one if it is close.
+
+    A later round is not forecast until the current one is over, so that its
+    results are already part of the analysis.
+    """
+    now=pd.Timestamp(as_of) if as_of is not None else pd.Timestamp.now(tz='UTC')
+    now=now.tz_localize('UTC') if now.tzinfo is None else now.tz_convert('UTC')
+    d=calendar[calendar.competition==competition].copy()
+    d['_kickoff']=pd.to_datetime(d.date.astype(str).str[:10]+'T'+d.kickoff_time_utc.astype(str)+':00Z',utc=True,errors='coerce')
+    started=d[(d._kickoff<=now)&(d._kickoff>now-pd.Timedelta(days=4))].matchday
+    live=d[d.status.isin(['SCHEDULED','TIMED'])&d.matchday.isin(started)&(d._kickoff>now)&(d._kickoff<now+pd.Timedelta(days=4))]
+    if not live.empty:
+        live=live.sort_values('_kickoff').assign(forecast_scope='next_complete_round')
+        return live,{'round':int(live.iloc[0].matchday),'matches':len(live),'status':'in_progress'}
+    chosen,summary=next_complete_round(calendar,competition,as_of=now)
+    if not chosen.empty and chosen._kickoff.min()>now+pd.Timedelta(days=HORIZON_DAYS):
+        return chosen.iloc[:0],{**summary,'status':'too_far'}
+    return chosen,summary
+
+def shown_fixture_ids(as_of=None):
+    """Fixtures the web should be showing now."""
+    calendar=load_calendar(load_match_stats())
+    return {str(x) for league in SUPPORTED for x in shown_round(calendar,league,as_of)[0].get('match_id',[])}
+
 def verified_training_cutoff(stats,provider_calendar,as_of=None):
     """An exclusive date boundary may include today only with independent FT proof."""
     now=pd.Timestamp(as_of) if as_of is not None else pd.Timestamp.now(tz='UTC')
@@ -91,7 +118,8 @@ def main(liga_filtro=None,jornada_forzada=None,next_complete=True):
     stale=calendar[calendar.competition.isin(SUPPORTED)&(calendar.date<cut)&calendar.status.isin(['SCHEDULED','TIMED'])]
     if len(stale):warnings.append(f'{len(stale)} past scheduled fixtures excluded; refresh the calendar')
     for league in [liga_filtro] if liga_filtro else SUPPORTED:
-        if next_complete:fixtures,coverage[league]=next_complete_round(calendar,league,forced=jornada_forzada)
+        if next_complete and jornada_forzada is None:fixtures,coverage[league]=shown_round(calendar,league)
+        elif next_complete:fixtures,coverage[league]=next_complete_round(calendar,league,forced=jornada_forzada)
         else:fixtures=proxima_jornada(calendar,league,forced=jornada_forzada).assign(forecast_scope='nearest_upcoming_round')
         if fixtures.empty:
             warnings.append(f'{league}: no verified upcoming fixture');continue
