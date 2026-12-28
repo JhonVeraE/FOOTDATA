@@ -1,16 +1,16 @@
 'use strict';
-// Datos de jugadores (temporada en curso). Fuente: estadísticas públicas de SofaScore, capturadas desde la PC.
+// Datos de jugadores (temporada en curso). Fuente: datos públicos de ESPN, partido por partido (sin xG).
 let PLAYERS_PROMISE=null;
 function loadPlayers(){if(!PLAYERS_PROMISE)PLAYERS_PROMISE=fetch('data/players.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);return PLAYERS_PROMISE;}
-const PLAYER_COLS=[['goals','Goles'],['assists','Asist.'],['shots','Remates'],['sot','Tiros al arco'],['yc','Amarillas'],['rc','Rojas'],['fouls','Faltas'],['xg','xG'],['min','Minutos'],['apps','PJ']];
-const PLAYER_SORTS=[['goals','Goles'],['sot','Tiros al arco'],['shots','Remates'],['assists','Asistencias'],['cards','Tarjetas'],['cards90','Tarjetas por 90 min'],['sot90','Tiros al arco por 90 min'],['goals90','Goles por 90 min'],['fouls','Faltas'],['xg','Goles esperados (xG)'],['min','Minutos']];
+const PLAYER_COLS=[['goals','Goles'],['assists','Asist.'],['shots','Remates'],['sot','Tiros al arco'],['yc','Amarillas'],['rc','Rojas'],['fouls','Faltas'],['min','Minutos'],['apps','PJ']];
+const PLAYER_SORTS=[['goals','Goles'],['sot','Tiros al arco'],['shots','Remates'],['assists','Asistencias'],['cards','Tarjetas'],['cards90','Tarjetas por 90 min'],['sot90','Tiros al arco por 90 min'],['goals90','Goles por 90 min'],['fouls','Faltas'],['min','Minutos']];
 const playerUI={team:'',pos:'',sort:'goals',query:''};
 function playerValue(p,key){if(key==='cards90')return p.min>=270?p.p90.cards:-1;if(key==='sot90')return p.min>=270?p.p90.sot:-1;if(key==='goals90')return p.min>=270?p.p90.goals:-1;return p[key]??0;}
 function initials(n){return String(n).split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();}
 function playerAvatar(p){const a=E('span','player-avatar',initials(p.name));return a;}
 function playerIdentity(p,team){const box=E('div','player-identity');const text=E('div');text.append(E('strong',null,p.name),E('small',null,[team?name(team):null,p.pos,p.jersey?`#${p.jersey}`:null,p.age?`${p.age} años`:null].filter(Boolean).join(' · ')));box.append(playerAvatar(p),text);return box;}
 function allPlayers(comp){const out=[];for(const [team,list] of Object.entries(comp.teams))for(const p of list)out.push({...p,team});return out;}
-function playerRows(list,showTeam){return list.map(p=>[playerIdentity(p,showTeam?p.team:null),...PLAYER_COLS.map(([k])=>k==='xg'?num(p.xg,2):String(p[k]??0))]);}
+function playerRows(list,showTeam){return list.map(p=>[playerIdentity(p,showTeam?p.team:null),...PLAYER_COLS.map(([k])=>String(p[k]??0))]);}
 function playerNote(comp){return E('p','team-legend',`Temporada ${comp.season} · ${comp.players} jugadores · Datos al ${comp.observed_at?dateFmt.format(new Date(comp.observed_at)):''} Las tasas "por 90 min" solo se calculan con 270 minutos o más jugados.`);}
 function leaderCard(title,detail,list,key,fmt){const card=E('article','team-leader player-leader');card.append(E('p','eyebrow',title));const ol=E('ol','player-leader-list');
  for(const p of list.slice(0,5)){const li=E('li');li.append(playerIdentity(p,p.team),E('strong',null,fmt(p)));ol.append(li);}card.append(ol,E('small','leader-caption',detail));return card;}

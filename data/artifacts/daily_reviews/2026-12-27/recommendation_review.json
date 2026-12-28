@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-27",
+  "reviewed_at": "2026-12-28T15:44:01.423939+00:00",
+  "frozen_shortlist_sha256": "145f4e42e648cf7217333548aa54de77c99d55b6c9e5ee3983cdc81cbcc7f93c",
+  "matches": [
+    {
+      "fixture_id": "560706",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "metrics": {
+        "goals": [
+          1,
+          3
+        ],
+        "shots": [
+          11,
+          13
+        ],
+        "sot": [
+          4,
+          4
+        ],
+        "fouls": [
+          15,
+          11
+        ],
+        "corners": [
+          5,
+          1
+        ],
+        "cards": [
+          2,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city"
+    },
+    {
+      "fixture_id": "560703",
+      "home": "Man United",
+      "away": "Nott'm Forest",
+      "metrics": {
+        "goals": [
+          2,
+          0
+        ],
+        "shots": [
+          16,
+          13
+        ],
+        "sot": [
+          3,
+          4
+        ],
+        "fouls": [
+          9,
+          14
+        ],
+        "corners": [
+          7,
+          2
+        ],
+        "cards": [
+          2,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-manchester-united"
+    },
+    {
+      "fixture_id": "560704",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "metrics": {
+        "goals": [
+          1,
+          1
+        ],
+        "shots": [
+          6,
+          9
+        ],
+        "sot": [
+          1,
+          7
+        ],
+        "fouls": [
+          14,
+          13
+        ],
+        "corners": [
+          1,
+          9
+        ],
+        "cards": [
+          2,
+          3
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "560706",
+      "selection_id": "corners:home:under:6.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Córners",
+      "label": "Coventry: menos de 6,5 córners",
+      "probability": 0.8193588251035279,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 1,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "shots:total:under:31.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Remates",
+      "label": "Menos de 31,5 remates totales",
+      "probability": 0.7915777403460508,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 13,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Hándicap de goles",
+      "label": "Coventry +1,5",
+      "probability": 0.6630437466028423,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 3,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "corners:away:under:6.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Córners",
+      "label": "Nott'm Forest: menos de 6,5 córners",
+      "probability": 0.8384199170605005,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 7,
+      "actual_away": 2,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Doble oportunidad",
+      "label": "Man United o empate",
+      "probability": 0.7114305232195856,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "sot:away:under:4.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Tiros al arco",
+      "label": "Nott'm Forest: menos de 4,5 tiros al arco",
+      "probability": 0.6013920966707162,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 4,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "corners:total:under:13.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Córners",
+      "label": "Menos de 13,5 córners",
+      "probability": 0.9192081777181151,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 1,
+      "actual_away": 9,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7685688462852533,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "shots:home:over:9.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Remates",
+      "label": "Crystal Palace: más de 9,5 remates",
+      "probability": 0.5663258347739519,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 6,
+      "actual_away": 9,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "560706",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Hándicap de goles",
+      "label": "Coventry +1,5",
+      "probability": 0.6630437466028423,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.8628360313000436,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 3
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "shots:away:under:18.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Remates",
+      "label": "Chelsea: menos de 18,5 remates",
+      "probability": 0.7581047584083541,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "sot:total:under:12.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Tiros al arco",
+      "label": "Menos de 12,5 tiros al arco totales",
+      "probability": 0.8223100344492451,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 4,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "corners:home:under:5.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Córners",
+      "label": "Coventry: menos de 5,5 córners",
+      "probability": 0.7161178266980055,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "corners:home:under:6.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Córners",
+      "label": "Coventry: menos de 6,5 córners",
+      "probability": 0.8193588251035279,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 5,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560706",
+      "selection_id": "shots:total:under:31.5:",
+      "match": "Coventry – Chelsea",
+      "market": "Remates",
+      "label": "Menos de 31,5 remates totales",
+      "probability": 0.7915777403460508,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Doble oportunidad",
+      "label": "Nott'm Forest o empate",
+      "probability": 0.5385788292028296,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "handicap:total:away:1.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Hándicap de goles",
+      "label": "Nott'm Forest +1,5",
+      "probability": 0.7540367534042595,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7946475694079139,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "result_goals:total:1X:1.5:over",
+      "match": "Man United – Nott'm Forest",
+      "market": "Resultado y goles",
+      "label": "Man United o empate y más de 1,5 goles",
+      "probability": 0.5704802698953209,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "shots:away:over:11.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Remates",
+      "label": "Nott'm Forest: más de 11,5 remates",
+      "probability": 0.4930820464634997,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 16,
+      "actual_away": 13
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "sot:away:over:3.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Tiros al arco",
+      "label": "Nott'm Forest: más de 3,5 tiros al arco",
+      "probability": 0.583468050580941,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "fouls:away:over:13.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Faltas",
+      "label": "Nott'm Forest: más de 13,5 faltas",
+      "probability": 0.40157330024436577,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 9,
+      "actual_away": 14
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "corners:total:under:10.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Córners",
+      "label": "Menos de 10,5 córners",
+      "probability": 0.5966415187734229,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 7,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "corners:away:under:6.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Córners",
+      "label": "Nott'm Forest: menos de 6,5 córners",
+      "probability": 0.8384199170605005,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 7,
+      "actual_away": 2
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Doble oportunidad",
+      "label": "Man United o empate",
+      "probability": 0.7114305232195856,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 2,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560703",
+      "selection_id": "sot:away:under:4.5:",
+      "match": "Man United – Nott'm Forest",
+      "market": "Tiros al arco",
+      "label": "Nott'm Forest: menos de 4,5 tiros al arco",
+      "probability": 0.6013920966707162,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Hándicap de goles",
+      "label": "Crystal Palace +1,5",
+      "probability": 0.6486508603754013,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7685688462852533,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "result_goals:total:X2:1.5:over",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Resultado y goles",
+      "label": "Arsenal o empate y más de 1,5 goles",
+      "probability": 0.6460850010977668,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "shots:home:over:9.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Remates",
+      "label": "Crystal Palace: más de 9,5 remates",
+      "probability": 0.5663258347739519,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 6,
+      "actual_away": 9
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "sot:home:over:2.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Tiros al arco",
+      "label": "Crystal Palace: más de 2,5 tiros al arco",
+      "probability": 0.5684719558018353,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 1,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "corners:home:over:2.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Córners",
+      "label": "Crystal Palace: más de 2,5 córners",
+      "probability": 0.6554360052190905,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 1,
+      "actual_away": 9
+    },
+    {
+      "fixture_id": "560704",
+      "selection_id": "corners:total:under:13.5:",
+      "match": "Crystal Palace – Arsenal",
+      "market": "Córners",
+      "label": "Menos de 13,5 córners",
+      "probability": 0.9192081777181151,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 1,
+      "actual_away": 9
+    }
+  ],
+  "tier_summary": {
+    "selections": 9,
+    "settled": 9,
+    "won": 7,
+    "lost": 2,
+    "unverified": 0,
+    "hit_rate": 0.7777777777777778
+  },
+  "unique_summary": {
+    "selections": 25,
+    "settled": 25,
+    "won": 19,
+    "lost": 6,
+    "unverified": 0,
+    "hit_rate": 0.76
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 3,
+      "settled": 3,
+      "won": 3,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Normal": {
+      "selections": 3,
+      "settled": 3,
+      "won": 3,
+      "lost": 0,
+      "unverified": 0,
+      "hit_rate": 1.0
+    },
+    "Arriesgada": {
+      "selections": 3,
+      "settled": 3,
+      "won": 1,
+      "lost": 2,
+      "unverified": 0,
+      "hit_rate": 0.3333333333333333
+    }
+  },
+  "parlays": [
+    {
+      "size": 3,
+      "status": "won",
+      "probability_before_match": 0.6314654619451558,
+      "legs": [
+        {
+          "fixture_id": "560706",
+          "selection_id": "corners:home:under:6.5:",
+          "match": "Coventry – Chelsea",
+          "market": "Córners",
+          "label": "Coventry: menos de 6,5 córners",
+          "probability": 0.8193588251035279,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "corners",
+          "actual_home": 5,
+          "actual_away": 1
+        },
+        {
+          "fixture_id": "560703",
+          "selection_id": "corners:away:under:6.5:",
+          "match": "Man United – Nott'm Forest",
+          "market": "Córners",
+          "label": "Nott'm Forest: menos de 6,5 córners",
+          "probability": 0.8384199170605005,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "corners",
+          "actual_home": 7,
+          "actual_away": 2
+        },
+        {
+          "fixture_id": "560704",
+          "selection_id": "corners:total:under:13.5:",
+          "match": "Crystal Palace – Arsenal",
+          "market": "Córners",
+          "label": "Menos de 13,5 córners",
+          "probability": 0.9192081777181151,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "corners",
+          "actual_home": 1,
+          "actual_away": 9
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "status": "unavailable",
+      "probability_before_match": null,
+      "legs": []
+    }
+  ],
+  "analysis": [
+    "Fijas principales: 7/9. Mercados únicos: 19/25. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 3/3 acertadas.",
+    "Normal: 3/3 acertadas.",
+    "Arriesgada: 1/3 acertadas.",
+    "Falló Coventry +1,5 en Coventry – Chelsea: resultado final 1–3 (goals).",
+    "Falló Crystal Palace: más de 9,5 remates en Crystal Palace – Arsenal: resultado final 6–9 (shots).",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos.",
+    "Combinada de 3: 3/3 selecciones cumplidas."
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 751,
-  "rows": 1502,
+  "matches": 754,
+  "rows": 1508,
   "columns": [
     "match_id",
     "date",
@@ -12206,6 +12206,63 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879197",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401878735",
+      "fixture_id": "560704",
+      "espn_event_id": "401878735",
+      "date": "2026-12-27",
+      "league": "Premier League",
+      "round": 17,
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878735",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401878736",
+      "fixture_id": "560706",
+      "espn_event_id": "401878736",
+      "date": "2026-12-27",
+      "league": "Premier League",
+      "round": 17,
+      "home": "Coventry",
+      "away": "Chelsea",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878736",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879195",
+      "fixture_id": "560703",
+      "espn_event_id": "401879195",
+      "date": "2026-12-27",
+      "league": "Premier League",
+      "round": 17,
+      "home": "Man United",
+      "away": "Nott'm Forest",
+      "yellow_home": 2,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-manchester-united",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879195",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -12286,8 +12343,8 @@
     },
     {
       "league": "Premier League",
-      "matches": 167,
-      "rows": 334,
+      "matches": 170,
+      "rows": 340,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -12305,7 +12362,7 @@
         "14": 10,
         "15": 10,
         "16": 10,
-        "17": 7
+        "17": 10
       }
     },
     {
@@ -12333,7 +12390,7 @@
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-26",
+  "date_max": "2026-12-27",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,
