@@ -26,6 +26,10 @@ const timeFmt=new Intl.DateTimeFormat('es-PE',{hour:'2-digit',minute:'2-digit',h
 const dayKey=date=>new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'America/Lima'}).format(new Date(date));
 function kickoff(m){return new Date(m.kickoff_utc||`${m.fecha}T${m.hora||'00:00'}:00Z`);}
 function futureMatches(){return state.payload.matches.filter(m=>Number.isFinite(kickoff(m).getTime())&&kickoff(m)>new Date());}
+// Los administradores siguen viendo los partidos que ya empezaron.
+function adminView(){return Boolean(window.FDAuth?.isAdmin?.());}
+function started(m){return kickoff(m)<=new Date();}
+function listedMatches(){return adminView()?state.payload.matches.filter(m=>Number.isFinite(kickoff(m).getTime())):futureMatches();}
 function leagueFor(name){return LEAGUES.find(l=>l.name===name);}
 function leagueHref(l){return `#/liga/${l.slug}`;}
 function matchHref(m){return `#/partido/${encodeURIComponent(m.fixture_id)}`;}
@@ -58,14 +62,14 @@ function panel(title,description,number){const box=E('section','panel');const he
 function sectionIntro(title,description){const row=E('div','section-intro');append(row,append(E('div'),E('h2',null,title),E('p',null,description)));return row;}
 function miniMatch(m){
  const l=leagueFor(m.competition);const a=link(matchHref(m),null,'mini-match');a.style.setProperty('--league',l?.accent||'#c6f432');
- const top=append(E('div','mini-top'),E('span','mini-league',l?.display||l?.name||m.competition),E('time',null,`${dateFmt.format(kickoff(m))} · ${timeFmt.format(kickoff(m))}`));
+ const top=append(E('div','mini-top'),E('span','mini-league',l?.display||l?.name||m.competition),E('time',null,`${started(m)?'Ya empezó · ':''}${dateFmt.format(kickoff(m))} · ${timeFmt.format(kickoff(m))}`));
  const teams=E('div','mini-teams');
  for(const [team,p] of [[m.local,m.p_home],[m.visitante,m.p_away]])teams.append(append(E('div','mini-team'),crest(team,'mini-crest'),E('span',null,name(team)),E('strong',null,pct(p,0))));
  const bar=track(m);append(a,top,teams,bar,append(E('div','mini-foot'),E('span',null,`Empate ${pct(m.p_draw,0)}`),E('span',null,'Análisis ↗')));return a;
 }
 function home(){
  document.title='FOOTDATA · El partido, en datos';const page=E('section','home-screen page-enter');
- const upcoming=futureMatches().sort((a,b)=>kickoff(a)-kickoff(b));
+ const upcoming=futureMatches().sort((a,b)=>kickoff(a)-kickoff(b));const listed=listedMatches().sort((a,b)=>kickoff(a)-kickoff(b));
  const favs=new Set(window.FDAuth?.favorites?.()||[]);const logged=Boolean(window.FDAuth?.session?.());
  const hero=E('div','hero');const copy=E('div','hero-copy');
  copy.append(eyebrow(`Temporada 2026/27 · ${upcoming.length} partidos por analizar`));
@@ -88,11 +92,11 @@ function home(){
  if(favs.size){const mine=upcoming.filter(m=>favs.has(m.local)||favs.has(m.visitante)).slice(0,6);const sec=E('section','home-section');sec.append(append(E('div','home-section-head'),E('h2',null,'Tus equipos'),link('#/cuenta?tab=equipos','Editar ↗','text-link')));
   const row=E('div','mini-row');row.append(...(mine.length?mine.map(miniMatch):[E('p','muted-line','Tus equipos no tienen partidos analizados en esta ventana.')]));sec.append(row);page.append(sec);}
  const next=E('section','home-section');next.append(append(E('div','home-section-head'),E('h2',null,'Próximos partidos'),E('span','muted-line','Horarios de Lima')));
- const row=E('div','mini-row');row.append(...upcoming.slice(0,10).map(miniMatch));next.append(row);page.append(next);
+ const row=E('div','mini-row');row.append(...listed.slice(0,adminView()?20:10).map(miniMatch));next.append(row);page.append(next);
  const comp=E('section','home-section');comp.append(append(E('div','home-section-head'),E('h2',null,'Competiciones'),E('span','muted-line','Elige una liga')));
  const grid=E('div','competitions-grid');
  for(const l of LEAGUES){
-  const matches=upcoming.filter(m=>m.competition===l.name);const a=link(leagueHref(l),null,`competition-card${l.featured?' featured':''}`);a.style.setProperty('--league',l.accent);
+  const matches=listed.filter(m=>m.competition===l.name);const a=link(leagueHref(l),null,`competition-card${l.featured?' featured':''}`);a.style.setProperty('--league',l.accent);
   const top=append(E('div','competition-top'),competitionLogo(l,'competition-logo'),E('span','country-label',l.country));
   const nextCount=matches.filter(m=>m.forecast_scope==='next_complete_round').length;const pendingCount=matches.filter(m=>m.forecast_scope==='pending_previous_round').length;
   const caption=nextCount?`${nextCount} próxima jornada${pendingCount?` · ${pendingCount} ${pendingCount===1?'pendiente':'pendientes'}`:''}`:matches.length?`${matches.length} próximos partidos`:'Ver competición';
@@ -104,7 +108,7 @@ function home(){
 }
 function matchCard(m){
  const card=E('article','match-card');
- append(card,append(E('div','match-meta'),E('span',null,`${m.forecast_scope==='pending_previous_round'?'Pendiente · ':''}Jornada ${m.jornada}`),E('time',null,`${dateFmt.format(kickoff(m))} · ${timeFmt.format(kickoff(m))} Lima`)));
+ append(card,append(E('div','match-meta'),E('span',null,`${m.forecast_scope==='pending_previous_round'?'Pendiente · ':''}Jornada ${m.jornada}`),E('time',null,`${started(m)?'Ya empezó · ':''}${dateFmt.format(kickoff(m))} · ${timeFmt.format(kickoff(m))} Lima`)));
  const fixture=append(E('div','fixture-teams'),teamBlock(m.local,'home'),E('span','versus','VS'),teamBlock(m.visitante,'away'));card.append(fixture,probabilities(m));
  const [score,p]=scoreParts(m);const scoreText=append(E('span','score-preview',score),E('small',null,pct(p)));
  append(card,append(E('div','card-score'),E('span',null,'Marcador más probable'),scoreText));
@@ -113,7 +117,7 @@ function matchCard(m){
 function leaguePage(l){
  document.title=`${l.display||l.name} · FOOTDATA`;const page=E('div','league-page page-enter');
  page.append(breadcrumbs([{label:'Inicio',href:'#/'},{label:l.display||l.name}]));
- const all=futureMatches().filter(m=>m.competition===l.name).sort((a,b)=>kickoff(a)-kickoff(b));
+ const all=listedMatches().filter(m=>m.competition===l.name).sort((a,b)=>kickoff(a)-kickoff(b));
  const banner=E('section','league-banner');const desc=E('div');append(desc,eyebrow(`${l.country} · Temporada 2026/27`),E('h1',null,l.display||l.name),E('p',null,'Próxima jornada completa y partidos pendientes. Análisis antes del inicio.'));
  append(banner,competitionLogo(l,'league-logo'),desc,append(E('div','banner-stat'),E('strong',null,String(all.length).padStart(2,'0')),E('span',null,'partidos por analizar')));page.append(banner,teamLeagueNavigation(l,'matches'));
  const toolbar=E('div','listing-toolbar');const dates=E('div','date-filters');dates.setAttribute('aria-label','Filtrar por fecha');
@@ -247,7 +251,7 @@ async function start(){
   const [response,assetResponse,teamResponse,fijasResponse]=await Promise.all([fetch('data/predictions.json',{cache:'no-store'}),fetch('data/assets.json'),fetch('data/teams.json',{cache:'no-store'}).catch(()=>null),fetch('data/fijas.json',{cache:'no-store'}).catch(()=>null)]);
   if(!response.ok)throw Error('No se han podido cargar las predicciones.');
   state.payload=await response.json();if(!Array.isArray(state.payload.matches))throw Error('El archivo de predicciones no tiene el formato esperado.');
-  if(assetResponse.ok)state.assets=await assetResponse.json();if(teamResponse?.ok){try{state.teamData=await teamResponse.json();}catch{state.teamData=null;}}if(fijasResponse?.ok){try{state.fijas=await fijasResponse.json();}catch{state.fijas=null;}}window.addEventListener('hashchange',route);route();document.addEventListener('footdata:auth',()=>{if(!location.hash||location.hash==='#/'){state.lastRoute='';route();}});
+  if(assetResponse.ok)state.assets=await assetResponse.json();if(teamResponse?.ok){try{state.teamData=await teamResponse.json();}catch{state.teamData=null;}}if(fijasResponse?.ok){try{state.fijas=await fijasResponse.json();}catch{state.fijas=null;}}window.addEventListener('hashchange',route);route();document.addEventListener('footdata:auth',()=>{if(!location.hash||/^#\/($|liga|fijas|partido)/.test(location.hash)){state.lastRoute='';route();}});
   let futureIds=futureMatches().map(m=>m.fixture_id).join(',');
   window.setInterval(()=>{const ids=futureMatches().map(m=>m.fixture_id).join(',');if(ids!==futureIds){futureIds=ids;route();}},30000);
  }catch(error){main.replaceChildren(empty('No podemos cargar los partidos',error.message),E('p','explanation','Abre esta web desde su servidor local, no como un archivo HTML suelto.'));}

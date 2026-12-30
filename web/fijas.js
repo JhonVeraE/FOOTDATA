@@ -56,7 +56,8 @@ function allOdds(fixtureId){
 function matchFijas(m){
  const section=E('section','detail-section fijas-section');section.id='fijas';section.append(sectionIntro('Fijas del partido','Prioridad a ganador, doble oportunidad, hándicap y goles. Tres alternativas por riesgo.'));
  const r=fijasMatch(m);
- if(!r||kickoff(m)<=new Date()){section.append(E('div','note-box',kickoff(m)<=new Date()?'El partido ya comenzó. Las selecciones previas se conservan en el archivo.':'Las selecciones se actualizarán con la próxima generación del modelo.'));return section;}
+ if(!r||(kickoff(m)<=new Date()&&!adminView())){section.append(E('div','note-box',kickoff(m)<=new Date()?'El partido ya comenzó. Las selecciones previas se conservan en el archivo.':'Las selecciones se actualizarán con la próxima generación del modelo.'));return section;}
+ if(kickoff(m)<=new Date())section.append(E('div','note-box','Vista de administrador: el partido ya comenzó; estas son las selecciones previas.'));
  const grid=E('div','picks-grid');grid.append(...r.tiers.map(t=>pickView(t.selection,t)));section.append(grid,allOdds(m.fixture_id));
  const markets=E('details','market-details');markets.append(E('summary',null,'Explorar resultados, goles, remates, tiros al arco, faltas, córners y otros mercados'));
  for(const [title,kinds] of [['Resultado y goles',new Set(['result','double_chance','handicap','goals','btts','result_goals'])],['Mercados complementarios',new Set(['shots','sot','fouls','corners','cards'])]]){
@@ -89,10 +90,10 @@ function fijasPage(){
  
  if(!fijasReady()){page.append(empty('Selecciones pendientes de actualización','Las predicciones están disponibles; esta sección necesita una versión coincidente de las selecciones.'));main.replaceChildren(page);return;}
  const audit=state.fijas.odds_audit;if(audit){const counts=audit.counts;const summary=E('aside','odds-audit-summary');summary.append(E('strong',null,`Revisión de cuotas · ${audit.fixtures} partidos · ${audit.selections} sugerencias`),E('p',null,`${(counts.above_reference||0)+(counts.below_reference||0)} cuotas exactas encontradas: ${counts.above_reference||0} superan el umbral del modelo y ${counts.below_reference||0} quedan por debajo. ${audit.selections-(counts.above_reference||0)-(counts.below_reference||0)} sin cuota exacta validada.`),E('small',null,`Consulta del ${dateFmt.format(new Date(audit.first_observed_at))}, ${timeFmt.format(new Date(audit.first_observed_at))}–${timeFmt.format(new Date(audit.last_observed_at))} Lima. Precios capturados, sin actualización en vivo.`),link('revision_cuotas_betano.html','Ver las 532 sugerencias y filtrar por precio ↗','fijas-day-link'));page.append(summary);}
- const matches=futureMatches().map(m=>fijasMatch(m)).filter(Boolean);const days=[...new Set(matches.map(m=>m.date_lima))].sort();
+ const matches=listedMatches().map(m=>fijasMatch(m)).filter(Boolean);const days=[...new Set(matches.map(m=>m.date_lima))].sort();
  if(!days.length){page.append(empty('No hay selecciones futuras','Se actualizarán al generar los próximos partidos.'));main.replaceChildren(page);return;}
  const query=new URLSearchParams((location.hash.split('?')[1]||''));const requested=query.get('fecha');
- if(!days.includes(state.fijasDate))state.fijasDate=days.includes(requested)?requested:days[0];
+ if(!days.includes(state.fijasDate))state.fijasDate=days.includes(requested)?requested:days.find(d=>d>=dayKey(new Date()))||days[0];
  const tools=E('div','fijas-toolbar');const dates=E('div','date-filters');dates.setAttribute('aria-label','Día de las fijas');
  const sizePicker=E('div','parlay-size');sizePicker.setAttribute('aria-label','Selecciones de la combinada');
  const content=E('div');
