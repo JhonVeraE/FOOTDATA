@@ -1,9 +1,9 @@
 {
   "season": "2026/27",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-29",
   "source": "Sofascore full-match ALL statistics for original rounds; ESPN final boxscores for subsequent updates, with independently checked scores.",
-  "matches": 754,
-  "rows": 1508,
+  "matches": 757,
+  "rows": 1514,
   "columns": [
     "match_id",
     "date",
@@ -12263,6 +12263,63 @@
       "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879195",
       "score_verification": "verified",
       "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879186",
+      "fixture_id": "560719",
+      "espn_event_id": "401879186",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "round": 18,
+      "home": "Tottenham",
+      "away": "Brighton",
+      "yellow_home": 4,
+      "yellow_away": 4,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879190",
+      "fixture_id": "560716",
+      "espn_event_id": "401879190",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "round": 18,
+      "home": "Hull",
+      "away": "Leeds",
+      "yellow_home": 3,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879192",
+      "fixture_id": "560720",
+      "espn_event_id": "401879192",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "round": 18,
+      "home": "Everton",
+      "away": "Man City",
+      "yellow_home": 0,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
+      "provider": "ESPN",
+      "statistics_endpoint": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192",
+      "score_verification": "verified",
+      "imported_by": "daily_update"
     }
   ],
   "leagues": [
@@ -12343,8 +12400,8 @@
     },
     {
       "league": "Premier League",
-      "matches": 170,
-      "rows": 340,
+      "matches": 173,
+      "rows": 346,
       "round_counts": {
         "1": 10,
         "2": 10,
@@ -12362,7 +12419,8 @@
         "14": 10,
         "15": 10,
         "16": 10,
-        "17": 10
+        "17": 10,
+        "18": 3
       }
     },
     {
@@ -12390,7 +12448,7 @@
     }
   ],
   "date_min": "2026-08-15",
-  "date_max": "2026-12-27",
+  "date_max": "2026-12-29",
   "team_match_counts": {
     "Alaves": 9,
     "Angers": 7,

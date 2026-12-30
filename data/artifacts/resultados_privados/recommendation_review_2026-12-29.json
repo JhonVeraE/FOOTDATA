@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-29",
+  "reviewed_at": "2026-12-30T18:22:22.536724+00:00",
+  "frozen_shortlist_sha256": "d4b832840b8ad5f8387afa5f733fa924006ff3c75b1278902fc406cd1814251d",
+  "matches": [
+    {
+      "fixture_id": "560716",
+      "home": "Hull",
+      "away": "Leeds",
+      "metrics": {
+        "goals": [
+          0,
+          5
+        ],
+        "shots": [
+          2,
+          15
+        ],
+        "sot": [
+          2,
+          6
+        ],
+        "fouls": [
+          13,
+          4
+        ],
+        "corners": [
+          2,
+          7
+        ],
+        "cards": [
+          3,
+          0
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city"
+    },
+    {
+      "fixture_id": "560719",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "metrics": {
+        "goals": [
+          1,
+          1
+        ],
+        "shots": [
+          11,
+          15
+        ],
+        "sot": [
+          3,
+          5
+        ],
+        "fouls": [
+          8,
+          17
+        ],
+        "corners": [
+          3,
+          4
+        ],
+        "cards": [
+          4,
+          4
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur"
+    },
+    {
+      "fixture_id": "560720",
+      "home": "Everton",
+      "away": "Man City",
+      "metrics": {
+        "goals": [
+          0,
+          0
+        ],
+        "shots": [
+          11,
+          9
+        ],
+        "sot": [
+          3,
+          1
+        ],
+        "fouls": [
+          11,
+          9
+        ],
+        "corners": [
+          4,
+          4
+        ],
+        "cards": [
+          0,
+          2
+        ]
+      },
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton"
+    }
+  ],
+  "tiers": [
+    {
+      "fixture_id": "560716",
+      "selection_id": "fouls:total:under:27.5:",
+      "match": "Hull – Leeds",
+      "market": "Faltas",
+      "label": "Menos de 27,5 faltas totales",
+      "probability": 0.7614808774881361,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 13,
+      "actual_away": 4,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Hull – Leeds",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.6908043472216526,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 5,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "corners:total:over:8.5:",
+      "match": "Hull – Leeds",
+      "market": "Córners",
+      "label": "Más de 8,5 córners",
+      "probability": 0.5826058298996815,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 2,
+      "actual_away": 7,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "shots:total:under:31.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Remates",
+      "label": "Menos de 31,5 remates totales",
+      "probability": 0.7556429247579636,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 15,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "sot:total:under:10.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Tiros al arco",
+      "label": "Menos de 10,5 tiros al arco totales",
+      "probability": 0.6516577900657513,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 5,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Goles",
+      "label": "Brighton: menos de 1,5 goles",
+      "probability": 0.5547077717432267,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1,
+      "tier": "Arriesgada"
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "shots:total:over:22.5:",
+      "match": "Everton – Man City",
+      "market": "Remates",
+      "label": "Más de 22,5 remates totales",
+      "probability": 0.7736873403911898,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 9,
+      "tier": "Conservadora"
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "corners:total:over:8.5:",
+      "match": "Everton – Man City",
+      "market": "Córners",
+      "label": "Más de 8,5 córners",
+      "probability": 0.6612021077719362,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 4,
+      "tier": "Normal"
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "sot:total:over:8.5:",
+      "match": "Everton – Man City",
+      "market": "Tiros al arco",
+      "label": "Más de 8,5 tiros al arco totales",
+      "probability": 0.6137194641555718,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 1,
+      "tier": "Arriesgada"
+    }
+  ],
+  "unique_selections": [
+    {
+      "fixture_id": "560716",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Hull – Leeds",
+      "market": "Hándicap de goles",
+      "label": "Hull +1,5",
+      "probability": 0.8845886437632597,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "goals:total:under:2.5:",
+      "match": "Hull – Leeds",
+      "market": "Goles",
+      "label": "Menos de 2,5 goles",
+      "probability": 0.576250388461796,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "shots:home:over:10.5:",
+      "match": "Hull – Leeds",
+      "market": "Remates",
+      "label": "Hull: más de 10,5 remates",
+      "probability": 0.6879790478956486,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 2,
+      "actual_away": 15
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "sot:total:under:11.5:",
+      "match": "Hull – Leeds",
+      "market": "Tiros al arco",
+      "label": "Menos de 11,5 tiros al arco totales",
+      "probability": 0.7530707841911511,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 2,
+      "actual_away": 6
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "fouls:total:under:27.5:",
+      "match": "Hull – Leeds",
+      "market": "Faltas",
+      "label": "Menos de 27,5 faltas totales",
+      "probability": 0.7614808774881361,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 13,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "corners:total:over:7.5:",
+      "match": "Hull – Leeds",
+      "market": "Córners",
+      "label": "Más de 7,5 córners",
+      "probability": 0.7042433135325414,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 2,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Hull – Leeds",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.6908043472216526,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "560716",
+      "selection_id": "corners:total:over:8.5:",
+      "match": "Hull – Leeds",
+      "market": "Córners",
+      "label": "Más de 8,5 córners",
+      "probability": 0.5826058298996815,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 2,
+      "actual_away": 7
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "double_chance:total:1X:None:",
+      "match": "Tottenham – Brighton",
+      "market": "Doble oportunidad",
+      "label": "Tottenham o empate",
+      "probability": 0.5810963469548207,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Hándicap de goles",
+      "label": "Tottenham +1,5",
+      "probability": 0.7910088528469792,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "goals:away:under:1.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Goles",
+      "label": "Brighton: menos de 1,5 goles",
+      "probability": 0.5547077717432267,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 1,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "shots:total:under:30.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Remates",
+      "label": "Menos de 30,5 remates totales",
+      "probability": 0.6996072324241193,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 15
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "sot:total:under:11.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Tiros al arco",
+      "label": "Menos de 11,5 tiros al arco totales",
+      "probability": 0.7574411129765201,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "fouls:away:over:9.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Faltas",
+      "label": "Brighton: más de 9,5 faltas",
+      "probability": 0.8330450599822286,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "fouls",
+      "actual_home": 8,
+      "actual_away": 17
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "corners:home:under:8.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Córners",
+      "label": "Tottenham: menos de 8,5 córners",
+      "probability": 0.8065569875267663,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "corners",
+      "actual_home": 3,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "shots:total:under:31.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Remates",
+      "label": "Menos de 31,5 remates totales",
+      "probability": 0.7556429247579636,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 15
+    },
+    {
+      "fixture_id": "560719",
+      "selection_id": "sot:total:under:10.5:",
+      "match": "Tottenham – Brighton",
+      "market": "Tiros al arco",
+      "label": "Menos de 10,5 tiros al arco totales",
+      "probability": 0.6516577900657513,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 5
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "double_chance:total:X2:None:",
+      "match": "Everton – Man City",
+      "market": "Doble oportunidad",
+      "label": "Man City o empate",
+      "probability": 0.7852654832269477,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "handicap:total:home:1.5:",
+      "match": "Everton – Man City",
+      "market": "Hándicap de goles",
+      "label": "Everton +1,5",
+      "probability": 0.6899062069676913,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "goals:total:over:1.5:",
+      "match": "Everton – Man City",
+      "market": "Goles",
+      "label": "Más de 1,5 goles",
+      "probability": 0.7746876551708997,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "result_goals:total:X2:1.5:over",
+      "match": "Everton – Man City",
+      "market": "Resultado y goles",
+      "label": "Man City o empate y más de 1,5 goles",
+      "probability": 0.6197466292473671,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "goals",
+      "actual_home": 0,
+      "actual_away": 0
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "shots:total:over:22.5:",
+      "match": "Everton – Man City",
+      "market": "Remates",
+      "label": "Más de 22,5 remates totales",
+      "probability": 0.7736873403911898,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "shots",
+      "actual_home": 11,
+      "actual_away": 9
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "sot:away:under:7.5:",
+      "match": "Everton – Man City",
+      "market": "Tiros al arco",
+      "label": "Man City: menos de 7,5 tiros al arco",
+      "probability": 0.7535557962643018,
+      "status": "won",
+      "hit": true,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 1
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "corners:total:over:9.5:",
+      "match": "Everton – Man City",
+      "market": "Córners",
+      "label": "Más de 9,5 córners",
+      "probability": 0.5419328222119392,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "corners:total:over:8.5:",
+      "match": "Everton – Man City",
+      "market": "Córners",
+      "label": "Más de 8,5 córners",
+      "probability": 0.6612021077719362,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "corners",
+      "actual_home": 4,
+      "actual_away": 4
+    },
+    {
+      "fixture_id": "560720",
+      "selection_id": "sot:total:over:8.5:",
+      "match": "Everton – Man City",
+      "market": "Tiros al arco",
+      "label": "Más de 8,5 tiros al arco totales",
+      "probability": 0.6137194641555718,
+      "status": "lost",
+      "hit": false,
+      "actual_metric": "sot",
+      "actual_home": 3,
+      "actual_away": 1
+    }
+  ],
+  "tier_summary": {
+    "selections": 9,
+    "settled": 9,
+    "won": 6,
+    "lost": 3,
+    "unverified": 0,
+    "hit_rate": 0.6666666666666666
+  },
+  "unique_summary": {
+    "selections": 26,
+    "settled": 26,
+    "won": 17,
+    "lost": 9,
+    "unverified": 0,
+    "hit_rate": 0.6538461538461539
+  },
+  "by_tier": {
+    "Conservadora": {
+      "selections": 3,
+      "settled": 3,
+      "won": 2,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.6666666666666666
+    },
+    "Normal": {
+      "selections": 3,
+      "settled": 3,
+      "won": 2,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.6666666666666666
+    },
+    "Arriesgada": {
+      "selections": 3,
+      "settled": 3,
+      "won": 2,
+      "lost": 1,
+      "unverified": 0,
+      "hit_rate": 0.6666666666666666
+    }
+  },
+  "parlays": [
+    {
+      "size": 3,
+      "status": "lost",
+      "probability_before_match": 0.4451856046303745,
+      "legs": [
+        {
+          "fixture_id": "560716",
+          "selection_id": "fouls:total:under:27.5:",
+          "match": "Hull – Leeds",
+          "market": "Faltas",
+          "label": "Menos de 27,5 faltas totales",
+          "probability": 0.7614808774881361,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "fouls",
+          "actual_home": 13,
+          "actual_away": 4
+        },
+        {
+          "fixture_id": "560719",
+          "selection_id": "shots:total:under:31.5:",
+          "match": "Tottenham – Brighton",
+          "market": "Remates",
+          "label": "Menos de 31,5 remates totales",
+          "probability": 0.7556429247579636,
+          "status": "won",
+          "hit": true,
+          "actual_metric": "shots",
+          "actual_home": 11,
+          "actual_away": 15
+        },
+        {
+          "fixture_id": "560720",
+          "selection_id": "shots:total:over:22.5:",
+          "match": "Everton – Man City",
+          "market": "Remates",
+          "label": "Más de 22,5 remates totales",
+          "probability": 0.7736873403911898,
+          "status": "lost",
+          "hit": false,
+          "actual_metric": "shots",
+          "actual_home": 11,
+          "actual_away": 9
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "status": "unavailable",
+      "probability_before_match": null,
+      "legs": []
+    }
+  ],
+  "analysis": [
+    "Fijas principales: 6/9. Mercados únicos: 17/26. Se conservan las probabilidades previas y se registran los resultados, sin reajustar el modelo con esta jornada.",
+    "Conservadora: 2/3 acertadas.",
+    "Normal: 2/3 acertadas.",
+    "Arriesgada: 2/3 acertadas.",
+    "Falló Más de 22,5 remates totales en Everton – Man City: resultado final 11–9 (shots).",
+    "Falló Más de 8,5 córners en Everton – Man City: resultado final 4–4 (corners).",
+    "Falló Más de 8,5 tiros al arco totales en Everton – Man City: resultado final 3–1 (sot).",
+    "0 partidos no tenían fijas principales publicadas; no se cuentan como fallos ni aciertos.",
+    "Combinada de 3: 2/3 selecciones cumplidas."
+  ]
+}

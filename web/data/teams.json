@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "season": "2026/27",
-  "generated_at": "2026-12-28T15:44:52.732001+00:00",
-  "dataset_id": "cdda79f1168a542f54dcbba35061d442fea608017482abacedd7df8bc39ccd8a",
+  "generated_at": "2026-12-30T18:22:50.623735+00:00",
+  "dataset_id": "9ef59133da360feb2c951ed67c690594802e0b60a3a94f61136e594fbdfd5143",
   "competitions": {
     "La Liga": {
       "teams": [
@@ -11879,7 +11879,7 @@
       "statistics_matches": 172,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-12-28T15:44:15.951338+00:00",
+        "updated_at": "2026-12-30T18:22:29.901229+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/PD/standings",
         "tables": {
@@ -15717,9 +15717,19 @@
         },
         {
           "team": "Brighton",
-          "last_stats_date": "2026-12-26",
+          "last_stats_date": "2026-12-29",
           "matches": {
             "played": [
+              {
+                "date": "2026-12-29",
+                "home": "Tottenham",
+                "away": "Brighton",
+                "home_score": 1,
+                "away_score": 1,
+                "status": "FINISHED",
+                "fixture_id": "560719",
+                "kickoff_utc": "2026-12-29T19:30:00+00:00"
+              },
               {
                 "date": "2026-12-26",
                 "home": "Fulham",
@@ -15893,14 +15903,6 @@
             ],
             "scheduled": [
               {
-                "date": "2026-12-29",
-                "home": "Tottenham",
-                "away": "Brighton",
-                "fixture_id": "560719",
-                "status": "TIMED",
-                "kickoff_utc": "2026-12-29T19:30:00+00:00"
-              },
-              {
                 "date": "2027-01-02",
                 "home": "Brighton",
                 "away": "Man United",
@@ -16064,82 +16066,82 @@
           },
           "splits": {
             "all": {
-              "played": 17,
+              "played": 18,
               "won": 10,
-              "draw": 3,
+              "draw": 4,
               "lost": 4,
-              "points": 33,
+              "points": 34,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 36,
-                    "average": 2.1176,
-                    "observations": 17
+                    "total": 37,
+                    "average": 2.0556,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 11,
-                    "average": 0.6471,
-                    "observations": 17
+                    "total": 12,
+                    "average": 0.6667,
+                    "observations": 18
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 305,
-                    "average": 17.9412,
-                    "observations": 17
+                    "total": 320,
+                    "average": 17.7778,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 181,
-                    "average": 10.6471,
-                    "observations": 17
+                    "total": 192,
+                    "average": 10.6667,
+                    "observations": 18
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 95,
-                    "average": 5.5882,
-                    "observations": 17
+                    "total": 100,
+                    "average": 5.5556,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 56,
-                    "average": 3.2941,
-                    "observations": 17
+                    "total": 59,
+                    "average": 3.2778,
+                    "observations": 18
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 94,
-                    "average": 5.5294,
-                    "observations": 17
+                    "total": 98,
+                    "average": 5.4444,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 75,
-                    "average": 4.4118,
-                    "observations": 17
+                    "total": 78,
+                    "average": 4.3333,
+                    "observations": 18
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 41,
-                    "average": 2.4118,
-                    "observations": 17
+                    "total": 45,
+                    "average": 2.5,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 29,
-                    "average": 1.7059,
-                    "observations": 17
+                    "total": 33,
+                    "average": 1.8333,
+                    "observations": 18
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 219,
-                    "average": 12.8824,
-                    "observations": 17
+                    "total": 236,
+                    "average": 13.1111,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 164,
-                    "average": 9.6471,
-                    "observations": 17
+                    "total": 172,
+                    "average": 9.5556,
+                    "observations": 18
                   }
                 }
               }
@@ -16226,82 +16228,82 @@
               }
             },
             "away": {
-              "played": 9,
+              "played": 10,
               "won": 4,
-              "draw": 2,
+              "draw": 3,
               "lost": 3,
-              "points": 14,
+              "points": 15,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 15,
-                    "average": 1.6667,
-                    "observations": 9
+                    "total": 16,
+                    "average": 1.6,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 8,
-                    "average": 0.8889,
-                    "observations": 9
+                    "total": 9,
+                    "average": 0.9,
+                    "observations": 10
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 141,
-                    "average": 15.6667,
-                    "observations": 9
+                    "total": 156,
+                    "average": 15.6,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 119,
-                    "average": 13.2222,
-                    "observations": 9
+                    "total": 130,
+                    "average": 13.0,
+                    "observations": 10
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 41,
-                    "average": 4.5556,
-                    "observations": 9
+                    "total": 46,
+                    "average": 4.6,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 39,
-                    "average": 4.3333,
-                    "observations": 9
+                    "total": 42,
+                    "average": 4.2,
+                    "observations": 10
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 46,
-                    "average": 5.1111,
-                    "observations": 9
+                    "total": 50,
+                    "average": 5.0,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 41,
-                    "average": 4.5556,
-                    "observations": 9
+                    "total": 44,
+                    "average": 4.4,
+                    "observations": 10
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 20,
-                    "average": 2.2222,
-                    "observations": 9
+                    "total": 24,
+                    "average": 2.4,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 9,
-                    "average": 1.0,
-                    "observations": 9
+                    "total": 13,
+                    "average": 1.3,
+                    "observations": 10
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 125,
-                    "average": 13.8889,
-                    "observations": 9
+                    "total": 142,
+                    "average": 14.2,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 81,
-                    "average": 9.0,
-                    "observations": 9
+                    "total": 89,
+                    "average": 8.9,
+                    "observations": 10
                   }
                 }
               }
@@ -18089,9 +18091,19 @@
         },
         {
           "team": "Everton",
-          "last_stats_date": "2026-12-26",
+          "last_stats_date": "2026-12-29",
           "matches": {
             "played": [
+              {
+                "date": "2026-12-29",
+                "home": "Everton",
+                "away": "Man City",
+                "home_score": 0,
+                "away_score": 0,
+                "status": "FINISHED",
+                "fixture_id": "560720",
+                "kickoff_utc": "2026-12-29T20:15:00+00:00"
+              },
               {
                 "date": "2026-12-26",
                 "home": "Everton",
@@ -18265,14 +18277,6 @@
             ],
             "scheduled": [
               {
-                "date": "2026-12-29",
-                "home": "Everton",
-                "away": "Man City",
-                "fixture_id": "560720",
-                "status": "TIMED",
-                "kickoff_utc": "2026-12-29T20:15:00+00:00"
-              },
-              {
                 "date": "2027-01-01",
                 "home": "Leeds",
                 "away": "Everton",
@@ -18436,163 +18440,163 @@
           },
           "splits": {
             "all": {
-              "played": 17,
+              "played": 18,
               "won": 4,
-              "draw": 6,
+              "draw": 7,
               "lost": 7,
-              "points": 18,
+              "points": 19,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 18,
-                    "average": 1.0588,
-                    "observations": 17
+                    "average": 1.0,
+                    "observations": 18
                   },
                   "against": {
                     "total": 25,
-                    "average": 1.4706,
-                    "observations": 17
+                    "average": 1.3889,
+                    "observations": 18
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 232,
-                    "average": 13.6471,
-                    "observations": 17
+                    "total": 243,
+                    "average": 13.5,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 266,
-                    "average": 15.6471,
-                    "observations": 17
+                    "total": 275,
+                    "average": 15.2778,
+                    "observations": 18
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 73,
-                    "average": 4.2941,
-                    "observations": 17
+                    "total": 76,
+                    "average": 4.2222,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 76,
-                    "average": 4.4706,
-                    "observations": 17
+                    "total": 77,
+                    "average": 4.2778,
+                    "observations": 18
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 91,
-                    "average": 5.3529,
-                    "observations": 17
+                    "total": 95,
+                    "average": 5.2778,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 92,
-                    "average": 5.4118,
-                    "observations": 17
+                    "total": 96,
+                    "average": 5.3333,
+                    "observations": 18
                   }
                 },
                 "cards": {
                   "for": {
                     "total": 35,
-                    "average": 2.0588,
-                    "observations": 17
+                    "average": 1.9444,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 34,
+                    "total": 36,
                     "average": 2.0,
-                    "observations": 17
+                    "observations": 18
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 150,
-                    "average": 8.8235,
-                    "observations": 17
+                    "total": 161,
+                    "average": 8.9444,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 195,
-                    "average": 11.4706,
-                    "observations": 17
+                    "total": 204,
+                    "average": 11.3333,
+                    "observations": 18
                   }
                 }
               }
             },
             "home": {
-              "played": 8,
+              "played": 9,
               "won": 3,
-              "draw": 3,
+              "draw": 4,
               "lost": 2,
-              "points": 12,
+              "points": 13,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 11,
-                    "average": 1.375,
-                    "observations": 8
+                    "average": 1.2222,
+                    "observations": 9
                   },
                   "against": {
                     "total": 10,
-                    "average": 1.25,
-                    "observations": 8
+                    "average": 1.1111,
+                    "observations": 9
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 129,
-                    "average": 16.125,
-                    "observations": 8
+                    "total": 140,
+                    "average": 15.5556,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 118,
-                    "average": 14.75,
-                    "observations": 8
+                    "total": 127,
+                    "average": 14.1111,
+                    "observations": 9
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 37,
-                    "average": 4.625,
-                    "observations": 8
+                    "total": 40,
+                    "average": 4.4444,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 36,
-                    "average": 4.5,
-                    "observations": 8
+                    "total": 37,
+                    "average": 4.1111,
+                    "observations": 9
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 46,
-                    "average": 5.75,
-                    "observations": 8
+                    "total": 50,
+                    "average": 5.5556,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 34,
-                    "average": 4.25,
-                    "observations": 8
+                    "total": 38,
+                    "average": 4.2222,
+                    "observations": 9
                   }
                 },
                 "cards": {
                   "for": {
                     "total": 15,
-                    "average": 1.875,
-                    "observations": 8
+                    "average": 1.6667,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 18,
-                    "average": 2.25,
-                    "observations": 8
+                    "total": 20,
+                    "average": 2.2222,
+                    "observations": 9
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 63,
-                    "average": 7.875,
-                    "observations": 8
+                    "total": 74,
+                    "average": 8.2222,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 87,
-                    "average": 10.875,
-                    "observations": 8
+                    "total": 96,
+                    "average": 10.6667,
+                    "observations": 9
                   }
                 }
               }
@@ -19275,9 +19279,19 @@
         },
         {
           "team": "Hull",
-          "last_stats_date": "2026-12-26",
+          "last_stats_date": "2026-12-29",
           "matches": {
             "played": [
+              {
+                "date": "2026-12-29",
+                "home": "Hull",
+                "away": "Leeds",
+                "home_score": 0,
+                "away_score": 5,
+                "status": "FINISHED",
+                "fixture_id": "560716",
+                "kickoff_utc": "2026-12-29T19:30:00+00:00"
+              },
               {
                 "date": "2026-12-26",
                 "home": "Hull",
@@ -19451,14 +19465,6 @@
             ],
             "scheduled": [
               {
-                "date": "2026-12-29",
-                "home": "Hull",
-                "away": "Leeds",
-                "fixture_id": "560716",
-                "status": "TIMED",
-                "kickoff_utc": "2026-12-29T19:30:00+00:00"
-              },
-              {
                 "date": "2027-01-02",
                 "home": "Sunderland",
                 "away": "Hull",
@@ -19622,163 +19628,163 @@
           },
           "splits": {
             "all": {
-              "played": 17,
+              "played": 18,
               "won": 6,
               "draw": 7,
-              "lost": 4,
+              "lost": 5,
               "points": 25,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 23,
-                    "average": 1.3529,
-                    "observations": 17
+                    "average": 1.2778,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 17,
-                    "average": 1.0,
-                    "observations": 17
+                    "total": 22,
+                    "average": 1.2222,
+                    "observations": 18
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 176,
-                    "average": 10.3529,
-                    "observations": 17
+                    "total": 178,
+                    "average": 9.8889,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 279,
-                    "average": 16.4118,
-                    "observations": 17
+                    "total": 294,
+                    "average": 16.3333,
+                    "observations": 18
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 63,
-                    "average": 3.7059,
-                    "observations": 17
+                    "total": 65,
+                    "average": 3.6111,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 95,
-                    "average": 5.5882,
-                    "observations": 17
+                    "total": 101,
+                    "average": 5.6111,
+                    "observations": 18
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 70,
-                    "average": 4.1176,
-                    "observations": 17
+                    "total": 72,
+                    "average": 4.0,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 112,
-                    "average": 6.5882,
-                    "observations": 17
+                    "total": 119,
+                    "average": 6.6111,
+                    "observations": 18
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 52,
-                    "average": 3.0588,
-                    "observations": 17
+                    "total": 55,
+                    "average": 3.0556,
+                    "observations": 18
                   },
                   "against": {
                     "total": 22,
-                    "average": 1.2941,
-                    "observations": 17
+                    "average": 1.2222,
+                    "observations": 18
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 181,
-                    "average": 10.6471,
-                    "observations": 17
+                    "total": 194,
+                    "average": 10.7778,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 159,
-                    "average": 9.3529,
-                    "observations": 17
+                    "total": 163,
+                    "average": 9.0556,
+                    "observations": 18
                   }
                 }
               }
             },
             "home": {
-              "played": 9,
+              "played": 10,
               "won": 3,
               "draw": 6,
-              "lost": 0,
+              "lost": 1,
               "points": 15,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 13,
-                    "average": 1.4444,
-                    "observations": 9
+                    "average": 1.3,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 7,
-                    "average": 0.7778,
-                    "observations": 9
+                    "total": 12,
+                    "average": 1.2,
+                    "observations": 10
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 99,
-                    "average": 11.0,
-                    "observations": 9
+                    "total": 101,
+                    "average": 10.1,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 147,
-                    "average": 16.3333,
-                    "observations": 9
+                    "total": 162,
+                    "average": 16.2,
+                    "observations": 10
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 37,
-                    "average": 4.1111,
-                    "observations": 9
+                    "total": 39,
+                    "average": 3.9,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 47,
-                    "average": 5.2222,
-                    "observations": 9
+                    "total": 53,
+                    "average": 5.3,
+                    "observations": 10
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 40,
-                    "average": 4.4444,
-                    "observations": 9
+                    "total": 42,
+                    "average": 4.2,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 52,
-                    "average": 5.7778,
-                    "observations": 9
+                    "total": 59,
+                    "average": 5.9,
+                    "observations": 10
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 21,
-                    "average": 2.3333,
-                    "observations": 9
+                    "total": 24,
+                    "average": 2.4,
+                    "observations": 10
                   },
                   "against": {
                     "total": 13,
-                    "average": 1.4444,
-                    "observations": 9
+                    "average": 1.3,
+                    "observations": 10
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 98,
-                    "average": 10.8889,
-                    "observations": 9
+                    "total": 111,
+                    "average": 11.1,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 88,
-                    "average": 9.7778,
-                    "observations": 9
+                    "total": 92,
+                    "average": 9.2,
+                    "observations": 10
                   }
                 }
               }
@@ -20461,9 +20467,19 @@
         },
         {
           "team": "Leeds",
-          "last_stats_date": "2026-12-26",
+          "last_stats_date": "2026-12-29",
           "matches": {
             "played": [
+              {
+                "date": "2026-12-29",
+                "home": "Hull",
+                "away": "Leeds",
+                "home_score": 0,
+                "away_score": 5,
+                "status": "FINISHED",
+                "fixture_id": "560716",
+                "kickoff_utc": "2026-12-29T19:30:00+00:00"
+              },
               {
                 "date": "2026-12-26",
                 "home": "Aston Villa",
@@ -20637,14 +20653,6 @@
             ],
             "scheduled": [
               {
-                "date": "2026-12-29",
-                "home": "Hull",
-                "away": "Leeds",
-                "fixture_id": "560716",
-                "status": "TIMED",
-                "kickoff_utc": "2026-12-29T19:30:00+00:00"
-              },
-              {
                 "date": "2027-01-01",
                 "home": "Leeds",
                 "away": "Everton",
@@ -20808,82 +20816,82 @@
           },
           "splits": {
             "all": {
-              "played": 17,
-              "won": 7,
+              "played": 18,
+              "won": 8,
               "draw": 6,
               "lost": 4,
-              "points": 27,
+              "points": 30,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 22,
-                    "average": 1.2941,
-                    "observations": 17
+                    "total": 27,
+                    "average": 1.5,
+                    "observations": 18
                   },
                   "against": {
                     "total": 14,
-                    "average": 0.8235,
-                    "observations": 17
+                    "average": 0.7778,
+                    "observations": 18
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 218,
-                    "average": 12.8235,
-                    "observations": 17
+                    "total": 233,
+                    "average": 12.9444,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 213,
-                    "average": 12.5294,
-                    "observations": 17
+                    "total": 215,
+                    "average": 11.9444,
+                    "observations": 18
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 67,
-                    "average": 3.9412,
-                    "observations": 17
+                    "total": 73,
+                    "average": 4.0556,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 68,
-                    "average": 4.0,
-                    "observations": 17
+                    "total": 70,
+                    "average": 3.8889,
+                    "observations": 18
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 75,
-                    "average": 4.4118,
-                    "observations": 17
+                    "total": 82,
+                    "average": 4.5556,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 69,
-                    "average": 4.0588,
-                    "observations": 17
+                    "total": 71,
+                    "average": 3.9444,
+                    "observations": 18
                   }
                 },
                 "cards": {
                   "for": {
                     "total": 31,
-                    "average": 1.8235,
-                    "observations": 17
+                    "average": 1.7222,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 35,
-                    "average": 2.0588,
-                    "observations": 17
+                    "total": 38,
+                    "average": 2.1111,
+                    "observations": 18
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 213,
-                    "average": 12.5294,
-                    "observations": 17
+                    "total": 217,
+                    "average": 12.0556,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 195,
-                    "average": 11.4706,
-                    "observations": 17
+                    "total": 208,
+                    "average": 11.5556,
+                    "observations": 18
                   }
                 }
               }
@@ -20970,82 +20978,82 @@
               }
             },
             "away": {
-              "played": 9,
-              "won": 2,
+              "played": 10,
+              "won": 3,
               "draw": 3,
               "lost": 4,
-              "points": 9,
+              "points": 12,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 7,
-                    "average": 0.7778,
-                    "observations": 9
+                    "total": 12,
+                    "average": 1.2,
+                    "observations": 10
                   },
                   "against": {
                     "total": 10,
-                    "average": 1.1111,
-                    "observations": 9
+                    "average": 1.0,
+                    "observations": 10
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 104,
-                    "average": 11.5556,
-                    "observations": 9
+                    "total": 119,
+                    "average": 11.9,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 133,
-                    "average": 14.7778,
-                    "observations": 9
+                    "total": 135,
+                    "average": 13.5,
+                    "observations": 10
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 32,
-                    "average": 3.5556,
-                    "observations": 9
+                    "total": 38,
+                    "average": 3.8,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 41,
-                    "average": 4.5556,
-                    "observations": 9
+                    "total": 43,
+                    "average": 4.3,
+                    "observations": 10
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 36,
-                    "average": 4.0,
-                    "observations": 9
+                    "total": 43,
+                    "average": 4.3,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 42,
-                    "average": 4.6667,
-                    "observations": 9
+                    "total": 44,
+                    "average": 4.4,
+                    "observations": 10
                   }
                 },
                 "cards": {
                   "for": {
                     "total": 18,
-                    "average": 2.0,
-                    "observations": 9
+                    "average": 1.8,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 15,
-                    "average": 1.6667,
-                    "observations": 9
+                    "total": 18,
+                    "average": 1.8,
+                    "observations": 10
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 129,
-                    "average": 14.3333,
-                    "observations": 9
+                    "total": 133,
+                    "average": 13.3,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 103,
-                    "average": 11.4444,
-                    "observations": 9
+                    "total": 116,
+                    "average": 11.6,
+                    "observations": 10
                   }
                 }
               }
@@ -21647,9 +21655,19 @@
         },
         {
           "team": "Man City",
-          "last_stats_date": "2026-12-26",
+          "last_stats_date": "2026-12-29",
           "matches": {
             "played": [
+              {
+                "date": "2026-12-29",
+                "home": "Everton",
+                "away": "Man City",
+                "home_score": 0,
+                "away_score": 0,
+                "status": "FINISHED",
+                "fixture_id": "560720",
+                "kickoff_utc": "2026-12-29T20:15:00+00:00"
+              },
               {
                 "date": "2026-12-26",
                 "home": "Newcastle",
@@ -21823,14 +21841,6 @@
             ],
             "scheduled": [
               {
-                "date": "2026-12-29",
-                "home": "Everton",
-                "away": "Man City",
-                "fixture_id": "560720",
-                "status": "TIMED",
-                "kickoff_utc": "2026-12-29T20:15:00+00:00"
-              },
-              {
                 "date": "2027-01-03",
                 "home": "Man City",
                 "away": "Tottenham",
@@ -21994,82 +22004,82 @@
           },
           "splits": {
             "all": {
-              "played": 17,
+              "played": 18,
               "won": 10,
-              "draw": 4,
+              "draw": 5,
               "lost": 3,
-              "points": 34,
+              "points": 35,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 34,
-                    "average": 2.0,
-                    "observations": 17
+                    "average": 1.8889,
+                    "observations": 18
                   },
                   "against": {
                     "total": 22,
-                    "average": 1.2941,
-                    "observations": 17
+                    "average": 1.2222,
+                    "observations": 18
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 260,
-                    "average": 15.2941,
-                    "observations": 17
+                    "total": 269,
+                    "average": 14.9444,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 172,
-                    "average": 10.1176,
-                    "observations": 17
+                    "total": 183,
+                    "average": 10.1667,
+                    "observations": 18
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 89,
-                    "average": 5.2353,
-                    "observations": 17
+                    "total": 90,
+                    "average": 5.0,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 65,
-                    "average": 3.8235,
-                    "observations": 17
+                    "total": 68,
+                    "average": 3.7778,
+                    "observations": 18
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 103,
-                    "average": 6.0588,
-                    "observations": 17
+                    "total": 107,
+                    "average": 5.9444,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 77,
-                    "average": 4.5294,
-                    "observations": 17
+                    "total": 81,
+                    "average": 4.5,
+                    "observations": 18
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 24,
-                    "average": 1.4118,
-                    "observations": 17
+                    "total": 26,
+                    "average": 1.4444,
+                    "observations": 18
                   },
                   "against": {
                     "total": 41,
-                    "average": 2.4118,
-                    "observations": 17
+                    "average": 2.2778,
+                    "observations": 18
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 194,
-                    "average": 11.4118,
-                    "observations": 17
+                    "total": 203,
+                    "average": 11.2778,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 241,
-                    "average": 14.1765,
-                    "observations": 17
+                    "total": 252,
+                    "average": 14.0,
+                    "observations": 18
                   }
                 }
               }
@@ -22156,82 +22166,82 @@
               }
             },
             "away": {
-              "played": 8,
+              "played": 9,
               "won": 4,
-              "draw": 2,
+              "draw": 3,
               "lost": 2,
-              "points": 14,
+              "points": 15,
               "metrics": {
                 "goals": {
                   "for": {
                     "total": 15,
-                    "average": 1.875,
-                    "observations": 8
+                    "average": 1.6667,
+                    "observations": 9
                   },
                   "against": {
                     "total": 10,
-                    "average": 1.25,
-                    "observations": 8
+                    "average": 1.1111,
+                    "observations": 9
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 110,
-                    "average": 13.75,
-                    "observations": 8
+                    "total": 119,
+                    "average": 13.2222,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 96,
-                    "average": 12.0,
-                    "observations": 8
+                    "total": 107,
+                    "average": 11.8889,
+                    "observations": 9
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 44,
-                    "average": 5.5,
-                    "observations": 8
+                    "total": 45,
+                    "average": 5.0,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 31,
-                    "average": 3.875,
-                    "observations": 8
+                    "total": 34,
+                    "average": 3.7778,
+                    "observations": 9
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 44,
-                    "average": 5.5,
-                    "observations": 8
+                    "total": 48,
+                    "average": 5.3333,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 39,
-                    "average": 4.875,
-                    "observations": 8
+                    "total": 43,
+                    "average": 4.7778,
+                    "observations": 9
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 17,
-                    "average": 2.125,
-                    "observations": 8
+                    "total": 19,
+                    "average": 2.1111,
+                    "observations": 9
                   },
                   "against": {
                     "total": 20,
-                    "average": 2.5,
-                    "observations": 8
+                    "average": 2.2222,
+                    "observations": 9
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 103,
-                    "average": 12.875,
-                    "observations": 8
+                    "total": 112,
+                    "average": 12.4444,
+                    "observations": 9
                   },
                   "against": {
-                    "total": 129,
-                    "average": 16.125,
-                    "observations": 8
+                    "total": 140,
+                    "average": 15.5556,
+                    "observations": 9
                   }
                 }
               }
@@ -24612,9 +24622,19 @@
         },
         {
           "team": "Tottenham",
-          "last_stats_date": "2026-12-26",
+          "last_stats_date": "2026-12-29",
           "matches": {
             "played": [
+              {
+                "date": "2026-12-29",
+                "home": "Tottenham",
+                "away": "Brighton",
+                "home_score": 1,
+                "away_score": 1,
+                "status": "FINISHED",
+                "fixture_id": "560719",
+                "kickoff_utc": "2026-12-29T19:30:00+00:00"
+              },
               {
                 "date": "2026-12-26",
                 "home": "Tottenham",
@@ -24788,14 +24808,6 @@
             ],
             "scheduled": [
               {
-                "date": "2026-12-29",
-                "home": "Tottenham",
-                "away": "Brighton",
-                "fixture_id": "560719",
-                "status": "TIMED",
-                "kickoff_utc": "2026-12-29T19:30:00+00:00"
-              },
-              {
                 "date": "2027-01-03",
                 "home": "Man City",
                 "away": "Tottenham",
@@ -24959,163 +24971,163 @@
           },
           "splits": {
             "all": {
-              "played": 17,
+              "played": 18,
               "won": 6,
-              "draw": 5,
+              "draw": 6,
               "lost": 6,
-              "points": 23,
+              "points": 24,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 18,
-                    "average": 1.0588,
-                    "observations": 17
+                    "total": 19,
+                    "average": 1.0556,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 17,
+                    "total": 18,
                     "average": 1.0,
-                    "observations": 17
+                    "observations": 18
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 261,
-                    "average": 15.3529,
-                    "observations": 17
+                    "total": 272,
+                    "average": 15.1111,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 205,
-                    "average": 12.0588,
-                    "observations": 17
+                    "total": 220,
+                    "average": 12.2222,
+                    "observations": 18
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 79,
-                    "average": 4.6471,
-                    "observations": 17
+                    "total": 82,
+                    "average": 4.5556,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 62,
-                    "average": 3.6471,
-                    "observations": 17
+                    "total": 67,
+                    "average": 3.7222,
+                    "observations": 18
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 119,
-                    "average": 7.0,
-                    "observations": 17
+                    "total": 122,
+                    "average": 6.7778,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 68,
+                    "total": 72,
                     "average": 4.0,
-                    "observations": 17
+                    "observations": 18
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 34,
-                    "average": 2.0,
-                    "observations": 17
+                    "total": 38,
+                    "average": 2.1111,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 40,
-                    "average": 2.3529,
-                    "observations": 17
+                    "total": 44,
+                    "average": 2.4444,
+                    "observations": 18
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 235,
-                    "average": 13.8235,
-                    "observations": 17
+                    "total": 243,
+                    "average": 13.5,
+                    "observations": 18
                   },
                   "against": {
-                    "total": 217,
-                    "average": 12.7647,
-                    "observations": 17
+                    "total": 234,
+                    "average": 13.0,
+                    "observations": 18
                   }
                 }
               }
             },
             "home": {
-              "played": 9,
+              "played": 10,
               "won": 4,
-              "draw": 3,
+              "draw": 4,
               "lost": 2,
-              "points": 15,
+              "points": 16,
               "metrics": {
                 "goals": {
                   "for": {
-                    "total": 12,
-                    "average": 1.3333,
-                    "observations": 9
+                    "total": 13,
+                    "average": 1.3,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 8,
-                    "average": 0.8889,
-                    "observations": 9
+                    "total": 9,
+                    "average": 0.9,
+                    "observations": 10
                   }
                 },
                 "shots": {
                   "for": {
-                    "total": 158,
-                    "average": 17.5556,
-                    "observations": 9
+                    "total": 169,
+                    "average": 16.9,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 93,
-                    "average": 10.3333,
-                    "observations": 9
+                    "total": 108,
+                    "average": 10.8,
+                    "observations": 10
                   }
                 },
                 "sot": {
                   "for": {
-                    "total": 47,
-                    "average": 5.2222,
-                    "observations": 9
+                    "total": 50,
+                    "average": 5.0,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 27,
-                    "average": 3.0,
-                    "observations": 9
+                    "total": 32,
+                    "average": 3.2,
+                    "observations": 10
                   }
                 },
                 "corners": {
                   "for": {
-                    "total": 69,
-                    "average": 7.6667,
-                    "observations": 9
+                    "total": 72,
+                    "average": 7.2,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 32,
-                    "average": 3.5556,
-                    "observations": 9
+                    "total": 36,
+                    "average": 3.6,
+                    "observations": 10
                   }
                 },
                 "cards": {
                   "for": {
-                    "total": 13,
-                    "average": 1.4444,
-                    "observations": 9
+                    "total": 17,
+                    "average": 1.7,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 17,
-                    "average": 1.8889,
-                    "observations": 9
+                    "total": 21,
+                    "average": 2.1,
+                    "observations": 10
                   }
                 },
                 "fouls": {
                   "for": {
-                    "total": 127,
-                    "average": 14.1111,
-                    "observations": 9
+                    "total": 135,
+                    "average": 13.5,
+                    "observations": 10
                   },
                   "against": {
-                    "total": 103,
-                    "average": 11.4444,
-                    "observations": 9
+                    "total": 120,
+                    "average": 12.0,
+                    "observations": 10
                   }
                 }
               }
@@ -25204,11 +25216,11 @@
           }
         }
       ],
-      "statistics_through": "2026-12-27",
-      "statistics_matches": 170,
+      "statistics_through": "2026-12-29",
+      "statistics_matches": 173,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-12-28T15:44:17.611680+00:00",
+        "updated_at": "2026-12-30T18:22:31.308838+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/PL/standings",
         "tables": {
@@ -25228,11 +25240,11 @@
             {
               "team": "Man City",
               "position": 2,
-              "played": 17,
+              "played": 18,
               "won": 10,
-              "draw": 4,
+              "draw": 5,
               "lost": 3,
-              "points": 34,
+              "points": 35,
               "goals_for": 34,
               "goals_against": 22,
               "goal_difference": 12
@@ -25240,18 +25252,30 @@
             {
               "team": "Brighton",
               "position": 3,
-              "played": 17,
+              "played": 18,
               "won": 10,
-              "draw": 3,
+              "draw": 4,
               "lost": 4,
-              "points": 33,
-              "goals_for": 36,
-              "goals_against": 11,
+              "points": 34,
+              "goals_for": 37,
+              "goals_against": 12,
               "goal_difference": 25
             },
             {
-              "team": "Liverpool",
+              "team": "Leeds",
               "position": 4,
+              "played": 18,
+              "won": 8,
+              "draw": 6,
+              "lost": 4,
+              "points": 30,
+              "goals_for": 27,
+              "goals_against": 14,
+              "goal_difference": 13
+            },
+            {
+              "team": "Liverpool",
+              "position": 5,
               "played": 17,
               "won": 8,
               "draw": 6,
@@ -25263,7 +25287,7 @@
             },
             {
               "team": "Aston Villa",
-              "position": 5,
+              "position": 6,
               "played": 17,
               "won": 7,
               "draw": 7,
@@ -25271,18 +25295,6 @@
               "points": 28,
               "goals_for": 31,
               "goals_against": 23,
-              "goal_difference": 8
-            },
-            {
-              "team": "Leeds",
-              "position": 6,
-              "played": 17,
-              "won": 7,
-              "draw": 6,
-              "lost": 4,
-              "points": 27,
-              "goals_for": 22,
-              "goals_against": 14,
               "goal_difference": 8
             },
             {
@@ -25310,20 +25322,8 @@
               "goal_difference": 3
             },
             {
-              "team": "Hull",
-              "position": 9,
-              "played": 17,
-              "won": 6,
-              "draw": 7,
-              "lost": 4,
-              "points": 25,
-              "goals_for": 23,
-              "goals_against": 17,
-              "goal_difference": 6
-            },
-            {
               "team": "Newcastle",
-              "position": 10,
+              "position": 9,
               "played": 17,
               "won": 7,
               "draw": 4,
@@ -25334,15 +25334,27 @@
               "goal_difference": 3
             },
             {
+              "team": "Hull",
+              "position": 10,
+              "played": 18,
+              "won": 6,
+              "draw": 7,
+              "lost": 5,
+              "points": 25,
+              "goals_for": 23,
+              "goals_against": 22,
+              "goal_difference": 1
+            },
+            {
               "team": "Tottenham",
               "position": 11,
-              "played": 17,
+              "played": 18,
               "won": 6,
-              "draw": 5,
+              "draw": 6,
               "lost": 6,
-              "points": 23,
-              "goals_for": 18,
-              "goals_against": 17,
+              "points": 24,
+              "goals_for": 19,
+              "goals_against": 18,
               "goal_difference": 1
             },
             {
@@ -25358,8 +25370,20 @@
               "goal_difference": -1
             },
             {
-              "team": "Nott'm Forest",
+              "team": "Everton",
               "position": 13,
+              "played": 18,
+              "won": 4,
+              "draw": 7,
+              "lost": 7,
+              "points": 19,
+              "goals_for": 18,
+              "goals_against": 25,
+              "goal_difference": -7
+            },
+            {
+              "team": "Nott'm Forest",
+              "position": 14,
               "played": 17,
               "won": 4,
               "draw": 6,
@@ -25368,18 +25392,6 @@
               "goals_for": 17,
               "goals_against": 23,
               "goal_difference": -6
-            },
-            {
-              "team": "Everton",
-              "position": 14,
-              "played": 17,
-              "won": 4,
-              "draw": 6,
-              "lost": 7,
-              "points": 18,
-              "goals_for": 18,
-              "goals_against": 25,
-              "goal_difference": -7
             },
             {
               "team": "Sunderland",
@@ -25516,8 +25528,20 @@
               "goal_difference": 4
             },
             {
-              "team": "Brentford",
+              "team": "Tottenham",
               "position": 6,
+              "played": 10,
+              "won": 4,
+              "draw": 4,
+              "lost": 2,
+              "points": 16,
+              "goals_for": 13,
+              "goals_against": 9,
+              "goal_difference": 4
+            },
+            {
+              "team": "Brentford",
+              "position": 7,
               "played": 9,
               "won": 4,
               "draw": 3,
@@ -25528,19 +25552,7 @@
               "goal_difference": 8
             },
             {
-              "team": "Hull",
-              "position": 7,
-              "played": 9,
-              "won": 3,
-              "draw": 6,
-              "lost": 0,
-              "points": 15,
-              "goals_for": 13,
-              "goals_against": 7,
-              "goal_difference": 6
-            },
-            {
-              "team": "Tottenham",
+              "team": "Liverpool",
               "position": 8,
               "played": 9,
               "won": 4,
@@ -25552,16 +25564,16 @@
               "goal_difference": 4
             },
             {
-              "team": "Liverpool",
+              "team": "Hull",
               "position": 9,
-              "played": 9,
-              "won": 4,
-              "draw": 3,
-              "lost": 2,
+              "played": 10,
+              "won": 3,
+              "draw": 6,
+              "lost": 1,
               "points": 15,
-              "goals_for": 12,
-              "goals_against": 8,
-              "goal_difference": 4
+              "goals_for": 13,
+              "goals_against": 12,
+              "goal_difference": 1
             },
             {
               "team": "Bournemouth",
@@ -25590,11 +25602,11 @@
             {
               "team": "Everton",
               "position": 12,
-              "played": 8,
+              "played": 9,
               "won": 3,
-              "draw": 3,
+              "draw": 4,
               "lost": 2,
-              "points": 12,
+              "points": 13,
               "goals_for": 11,
               "goals_against": 10,
               "goal_difference": 1
@@ -25722,8 +25734,20 @@
               "goal_difference": 2
             },
             {
-              "team": "Aston Villa",
+              "team": "Brighton",
               "position": 3,
+              "played": 10,
+              "won": 4,
+              "draw": 3,
+              "lost": 3,
+              "points": 15,
+              "goals_for": 16,
+              "goals_against": 9,
+              "goal_difference": 7
+            },
+            {
+              "team": "Aston Villa",
+              "position": 4,
               "played": 8,
               "won": 4,
               "draw": 3,
@@ -25734,8 +25758,20 @@
               "goal_difference": 6
             },
             {
+              "team": "Man City",
+              "position": 5,
+              "played": 9,
+              "won": 4,
+              "draw": 3,
+              "lost": 2,
+              "points": 15,
+              "goals_for": 15,
+              "goals_against": 10,
+              "goal_difference": 5
+            },
+            {
               "team": "Liverpool",
-              "position": 4,
+              "position": 6,
               "played": 8,
               "won": 4,
               "draw": 3,
@@ -25746,32 +25782,20 @@
               "goal_difference": 3
             },
             {
-              "team": "Brighton",
-              "position": 5,
-              "played": 9,
-              "won": 4,
-              "draw": 2,
-              "lost": 3,
-              "points": 14,
-              "goals_for": 15,
-              "goals_against": 8,
-              "goal_difference": 7
-            },
-            {
-              "team": "Man City",
-              "position": 6,
-              "played": 8,
-              "won": 4,
-              "draw": 2,
-              "lost": 2,
-              "points": 14,
-              "goals_for": 15,
+              "team": "Leeds",
+              "position": 7,
+              "played": 10,
+              "won": 3,
+              "draw": 3,
+              "lost": 4,
+              "points": 12,
+              "goals_for": 12,
               "goals_against": 10,
-              "goal_difference": 5
+              "goal_difference": 2
             },
             {
               "team": "Brentford",
-              "position": 7,
+              "position": 8,
               "played": 8,
               "won": 2,
               "draw": 5,
@@ -25783,7 +25807,7 @@
             },
             {
               "team": "Hull",
-              "position": 8,
+              "position": 9,
               "played": 8,
               "won": 3,
               "draw": 1,
@@ -25795,7 +25819,7 @@
             },
             {
               "team": "Chelsea",
-              "position": 9,
+              "position": 10,
               "played": 8,
               "won": 3,
               "draw": 1,
@@ -25807,7 +25831,7 @@
             },
             {
               "team": "Bournemouth",
-              "position": 10,
+              "position": 11,
               "played": 8,
               "won": 3,
               "draw": 1,
@@ -25816,18 +25840,6 @@
               "goals_for": 12,
               "goals_against": 16,
               "goal_difference": -4
-            },
-            {
-              "team": "Leeds",
-              "position": 11,
-              "played": 9,
-              "won": 2,
-              "draw": 3,
-              "lost": 4,
-              "points": 9,
-              "goals_for": 7,
-              "goals_against": 10,
-              "goal_difference": -3
             },
             {
               "team": "Tottenham",
@@ -25957,11 +25969,11 @@
           },
           {
             "team": "Man City",
-            "played": 17,
+            "played": 18,
             "won": 10,
-            "draw": 4,
+            "draw": 5,
             "lost": 3,
-            "points": 34,
+            "points": 35,
             "goals_for": 34,
             "goals_against": 22,
             "goal_difference": 12,
@@ -25969,15 +25981,27 @@
           },
           {
             "team": "Brighton",
-            "played": 17,
+            "played": 18,
             "won": 10,
-            "draw": 3,
+            "draw": 4,
             "lost": 4,
-            "points": 33,
-            "goals_for": 36,
-            "goals_against": 11,
+            "points": 34,
+            "goals_for": 37,
+            "goals_against": 12,
             "goal_difference": 25,
             "position": 3
+          },
+          {
+            "team": "Leeds",
+            "played": 18,
+            "won": 8,
+            "draw": 6,
+            "lost": 4,
+            "points": 30,
+            "goals_for": 27,
+            "goals_against": 14,
+            "goal_difference": 13,
+            "position": 4
           },
           {
             "team": "Liverpool",
@@ -25989,7 +26013,7 @@
             "goals_for": 24,
             "goals_against": 17,
             "goal_difference": 7,
-            "position": 4
+            "position": 5
           },
           {
             "team": "Aston Villa",
@@ -26000,18 +26024,6 @@
             "points": 28,
             "goals_for": 31,
             "goals_against": 23,
-            "goal_difference": 8,
-            "position": 5
-          },
-          {
-            "team": "Leeds",
-            "played": 17,
-            "won": 7,
-            "draw": 6,
-            "lost": 4,
-            "points": 27,
-            "goals_for": 22,
-            "goals_against": 14,
             "goal_difference": 8,
             "position": 6
           },
@@ -26040,18 +26052,6 @@
             "position": 8
           },
           {
-            "team": "Hull",
-            "played": 17,
-            "won": 6,
-            "draw": 7,
-            "lost": 4,
-            "points": 25,
-            "goals_for": 23,
-            "goals_against": 17,
-            "goal_difference": 6,
-            "position": 9
-          },
-          {
             "team": "Newcastle",
             "played": 17,
             "won": 7,
@@ -26061,17 +26061,29 @@
             "goals_for": 26,
             "goals_against": 23,
             "goal_difference": 3,
+            "position": 9
+          },
+          {
+            "team": "Hull",
+            "played": 18,
+            "won": 6,
+            "draw": 7,
+            "lost": 5,
+            "points": 25,
+            "goals_for": 23,
+            "goals_against": 22,
+            "goal_difference": 1,
             "position": 10
           },
           {
             "team": "Tottenham",
-            "played": 17,
+            "played": 18,
             "won": 6,
-            "draw": 5,
+            "draw": 6,
             "lost": 6,
-            "points": 23,
-            "goals_for": 18,
-            "goals_against": 17,
+            "points": 24,
+            "goals_for": 19,
+            "goals_against": 18,
             "goal_difference": 1,
             "position": 11
           },
@@ -26088,6 +26100,18 @@
             "position": 12
           },
           {
+            "team": "Everton",
+            "played": 18,
+            "won": 4,
+            "draw": 7,
+            "lost": 7,
+            "points": 19,
+            "goals_for": 18,
+            "goals_against": 25,
+            "goal_difference": -7,
+            "position": 13
+          },
+          {
             "team": "Nott'm Forest",
             "played": 17,
             "won": 4,
@@ -26097,18 +26121,6 @@
             "goals_for": 17,
             "goals_against": 23,
             "goal_difference": -6,
-            "position": 13
-          },
-          {
-            "team": "Everton",
-            "played": 17,
-            "won": 4,
-            "draw": 6,
-            "lost": 7,
-            "points": 18,
-            "goals_for": 18,
-            "goals_against": 25,
-            "goal_difference": -7,
             "position": 14
           },
           {
@@ -26246,6 +26258,18 @@
             "position": 5
           },
           {
+            "team": "Tottenham",
+            "played": 10,
+            "won": 4,
+            "draw": 4,
+            "lost": 2,
+            "points": 16,
+            "goals_for": 13,
+            "goals_against": 9,
+            "goal_difference": 4,
+            "position": 6
+          },
+          {
             "team": "Brentford",
             "played": 9,
             "won": 4,
@@ -26255,18 +26279,6 @@
             "goals_for": 17,
             "goals_against": 9,
             "goal_difference": 8,
-            "position": 6
-          },
-          {
-            "team": "Hull",
-            "played": 9,
-            "won": 3,
-            "draw": 6,
-            "lost": 0,
-            "points": 15,
-            "goals_for": 13,
-            "goals_against": 7,
-            "goal_difference": 6,
             "position": 7
           },
           {
@@ -26282,15 +26294,15 @@
             "position": 8
           },
           {
-            "team": "Tottenham",
-            "played": 9,
-            "won": 4,
-            "draw": 3,
-            "lost": 2,
+            "team": "Hull",
+            "played": 10,
+            "won": 3,
+            "draw": 6,
+            "lost": 1,
             "points": 15,
-            "goals_for": 12,
-            "goals_against": 8,
-            "goal_difference": 4,
+            "goals_for": 13,
+            "goals_against": 12,
+            "goal_difference": 1,
             "position": 9
           },
           {
@@ -26319,11 +26331,11 @@
           },
           {
             "team": "Everton",
-            "played": 8,
+            "played": 9,
             "won": 3,
-            "draw": 3,
+            "draw": 4,
             "lost": 2,
-            "points": 12,
+            "points": 13,
             "goals_for": 11,
             "goals_against": 10,
             "goal_difference": 1,
@@ -26452,6 +26464,18 @@
             "position": 2
           },
           {
+            "team": "Brighton",
+            "played": 10,
+            "won": 4,
+            "draw": 3,
+            "lost": 3,
+            "points": 15,
+            "goals_for": 16,
+            "goals_against": 9,
+            "goal_difference": 7,
+            "position": 3
+          },
+          {
             "team": "Aston Villa",
             "played": 8,
             "won": 4,
@@ -26461,7 +26485,19 @@
             "goals_for": 18,
             "goals_against": 12,
             "goal_difference": 6,
-            "position": 3
+            "position": 4
+          },
+          {
+            "team": "Man City",
+            "played": 9,
+            "won": 4,
+            "draw": 3,
+            "lost": 2,
+            "points": 15,
+            "goals_for": 15,
+            "goals_against": 10,
+            "goal_difference": 5,
+            "position": 5
           },
           {
             "team": "Liverpool",
@@ -26473,31 +26509,19 @@
             "goals_for": 12,
             "goals_against": 9,
             "goal_difference": 3,
-            "position": 4
-          },
-          {
-            "team": "Brighton",
-            "played": 9,
-            "won": 4,
-            "draw": 2,
-            "lost": 3,
-            "points": 14,
-            "goals_for": 15,
-            "goals_against": 8,
-            "goal_difference": 7,
-            "position": 5
-          },
-          {
-            "team": "Man City",
-            "played": 8,
-            "won": 4,
-            "draw": 2,
-            "lost": 2,
-            "points": 14,
-            "goals_for": 15,
-            "goals_against": 10,
-            "goal_difference": 5,
             "position": 6
+          },
+          {
+            "team": "Leeds",
+            "played": 10,
+            "won": 3,
+            "draw": 3,
+            "lost": 4,
+            "points": 12,
+            "goals_for": 12,
+            "goals_against": 10,
+            "goal_difference": 2,
+            "position": 7
           },
           {
             "team": "Brentford",
@@ -26509,7 +26533,7 @@
             "goals_for": 12,
             "goals_against": 8,
             "goal_difference": 4,
-            "position": 7
+            "position": 8
           },
           {
             "team": "Hull",
@@ -26521,7 +26545,7 @@
             "goals_for": 10,
             "goals_against": 10,
             "goal_difference": 0,
-            "position": 8
+            "position": 9
           },
           {
             "team": "Chelsea",
@@ -26533,7 +26557,7 @@
             "goals_for": 14,
             "goals_against": 15,
             "goal_difference": -1,
-            "position": 9
+            "position": 10
           },
           {
             "team": "Bournemouth",
@@ -26545,18 +26569,6 @@
             "goals_for": 12,
             "goals_against": 16,
             "goal_difference": -4,
-            "position": 10
-          },
-          {
-            "team": "Leeds",
-            "played": 9,
-            "won": 2,
-            "draw": 3,
-            "lost": 4,
-            "points": 9,
-            "goals_for": 7,
-            "goals_against": 10,
-            "goal_difference": -3,
             "position": 11
           },
           {
@@ -36667,7 +36679,7 @@
       "statistics_matches": 126,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-12-28T15:44:19.287388+00:00",
+        "updated_at": "2026-12-30T18:22:32.779214+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/BL1/standings",
         "tables": {
@@ -49812,7 +49824,7 @@
       "statistics_matches": 160,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-12-28T15:44:21.338359+00:00",
+        "updated_at": "2026-12-30T18:22:34.251912+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/SA/standings",
         "tables": {
@@ -61271,7 +61283,7 @@
       "statistics_matches": 126,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-12-28T15:44:23.056088+00:00",
+        "updated_at": "2026-12-30T18:22:35.563622+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/FL1/standings",
         "tables": {
@@ -74512,7 +74524,7 @@
       "statistics_matches": 108,
       "standings": {
         "season": "2026/27",
-        "updated_at": "2026-12-28T15:44:24.963292+00:00",
+        "updated_at": "2026-12-30T18:22:36.840845+00:00",
         "source": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/CL/standings",
         "tables": {

@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-29",
+  "ingested_at": "2026-12-30T18:22:06.283591+00:00",
+  "provider": "ESPN final boxscores (automatic daily update); scores cross-checked with football-data.org when reachable",
+  "matches": [
+    {
+      "espn_event_id": "401879190",
+      "kickoff_utc": "2026-12-29T19:30Z",
+      "home": "Hull",
+      "away": "Leeds",
+      "metrics": {
+        "goals": [
+          0,
+          5
+        ],
+        "shots": [
+          2,
+          15
+        ],
+        "sot": [
+          2,
+          6
+        ],
+        "fouls": [
+          13,
+          4
+        ],
+        "corners": [
+          2,
+          7
+        ],
+        "cards": [
+          3,
+          0
+        ]
+      },
+      "yellow": [
+        3,
+        0
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city",
+      "match_id": "Premier League_2026/27_espn_401879190",
+      "fixture_id": "560716",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "round": 18,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "560716",
+        "date": "2026-12-29",
+        "home": "Hull",
+        "away": "Leeds",
+        "goals": [
+          0,
+          5
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/560716"
+      }
+    },
+    {
+      "espn_event_id": "401879186",
+      "kickoff_utc": "2026-12-29T19:30Z",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "metrics": {
+        "goals": [
+          1,
+          1
+        ],
+        "shots": [
+          11,
+          15
+        ],
+        "sot": [
+          3,
+          5
+        ],
+        "fouls": [
+          8,
+          17
+        ],
+        "corners": [
+          3,
+          4
+        ],
+        "cards": [
+          4,
+          4
+        ]
+      },
+      "yellow": [
+        4,
+        4
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur",
+      "match_id": "Premier League_2026/27_espn_401879186",
+      "fixture_id": "560719",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "round": 18,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "560719",
+        "date": "2026-12-29",
+        "home": "Tottenham",
+        "away": "Brighton",
+        "goals": [
+          1,
+          1
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/560719"
+      }
+    },
+    {
+      "espn_event_id": "401879192",
+      "kickoff_utc": "2026-12-29T20:15Z",
+      "home": "Everton",
+      "away": "Man City",
+      "metrics": {
+        "goals": [
+          0,
+          0
+        ],
+        "shots": [
+          11,
+          9
+        ],
+        "sot": [
+          3,
+          1
+        ],
+        "fouls": [
+          11,
+          9
+        ],
+        "corners": [
+          4,
+          4
+        ],
+        "cards": [
+          0,
+          2
+        ]
+      },
+      "yellow": [
+        0,
+        2
+      ],
+      "red": [
+        0,
+        0
+      ],
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
+      "match_id": "Premier League_2026/27_espn_401879192",
+      "fixture_id": "560720",
+      "date": "2026-12-29",
+      "league": "Premier League",
+      "round": 18,
+      "provider": "ESPN",
+      "score_verification": {
+        "fixture_id": "560720",
+        "date": "2026-12-29",
+        "home": "Everton",
+        "away": "Man City",
+        "goals": [
+          0,
+          0
+        ],
+        "status": "verified",
+        "source": "football-data.org",
+        "source_url": "https://api.football-data.org/v4/matches/560720"
+      }
+    }
+  ],
+  "deferred": [],
+  "pending": [],
+  "advanced": [],
+  "added_rows_this_run": 6,
+  "scope": [
+    "La Liga",
+    "Premier League",
+    "Bundesliga",
+    "Serie A",
+    "Ligue 1",
+    "UEFA Champions League"
+  ],
+  "automation": "daily_update"
+}
