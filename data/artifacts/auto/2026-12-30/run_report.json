@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T18:21:28.295313+00:00",
+  "run_at": "2026-12-30T23:42:36.529144+00:00",
   "dates": [
     "2026-12-27",
     "2026-12-28",
@@ -12,18 +12,14 @@
   "frozen": {
     "2026-12-27": "already_frozen",
     "2026-12-28": "no_forecasts",
-    "2026-12-29": "frozen_from:20261228T154601289741Z.json",
-    "2026-12-30": "frozen_from:20261228T154601289741Z.json"
+    "2026-12-29": "already_frozen",
+    "2026-12-30": "already_frozen"
   },
   "healthy": true,
   "events": 13,
-  "finals": 6,
-  "added_matches": [
-    "Premier League_2026/27_espn_401879186",
-    "Premier League_2026/27_espn_401879190",
-    "Premier League_2026/27_espn_401879192"
-  ],
-  "added_rows": 6,
+  "finals": 13,
+  "added_matches": [],
+  "added_rows": 0,
   "already_present": [
     {
       "match_id": "Premier League_2026/27_espn_401878735",
@@ -36,105 +32,53 @@
     {
       "match_id": "Premier League_2026/27_espn_401879195",
       "fixture_id": "560703"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879186",
+      "fixture_id": "560719"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879190",
+      "fixture_id": "560716"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879192",
+      "fixture_id": "560720"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401878730",
+      "fixture_id": "560713"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879187",
+      "fixture_id": "560715"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879188",
+      "fixture_id": "560717"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879189",
+      "fixture_id": "560718"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879191",
+      "fixture_id": "560712"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879193",
+      "fixture_id": "560721"
+    },
+    {
+      "match_id": "Premier League_2026/27_espn_401879194",
+      "fixture_id": "560714"
     }
   ],
   "source_differences": [],
-  "pending": [
-    {
-      "espn_event_id": "401878730",
-      "date": "2026-12-30",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30Z",
-      "espn_status": "STATUS_SCHEDULED",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878730/brentford-coventry-city",
-      "home": "Coventry",
-      "away": "Brentford",
-      "fixture_id": "560713",
-      "provider_status": "SCHEDULED",
-      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
-    },
-    {
-      "espn_event_id": "401879187",
-      "date": "2026-12-30",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30Z",
-      "espn_status": "STATUS_SCHEDULED",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newcastle-united",
-      "home": "Newcastle",
-      "away": "Nott'm Forest",
-      "fixture_id": "560715",
-      "provider_status": "SCHEDULED",
-      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
-    },
-    {
-      "espn_event_id": "401879188",
-      "date": "2026-12-30",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30Z",
-      "espn_status": "STATUS_SCHEDULED",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united",
-      "home": "Man United",
-      "away": "Sunderland",
-      "fixture_id": "560717",
-      "provider_status": "SCHEDULED",
-      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
-    },
-    {
-      "espn_event_id": "401879189",
-      "date": "2026-12-30",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T20:15Z",
-      "espn_status": "STATUS_SCHEDULED",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879189/chelsea-ipswich-town",
-      "home": "Ipswich",
-      "away": "Chelsea",
-      "fixture_id": "560718",
-      "provider_status": "SCHEDULED",
-      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
-    },
-    {
-      "espn_event_id": "401879191",
-      "date": "2026-12-30",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30Z",
-      "espn_status": "STATUS_SCHEDULED",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "fixture_id": "560712",
-      "provider_status": "SCHEDULED",
-      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
-    },
-    {
-      "espn_event_id": "401879193",
-      "date": "2026-12-30",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30Z",
-      "espn_status": "STATUS_SCHEDULED",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-crystal-palace",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "fixture_id": "560721",
-      "provider_status": "SCHEDULED",
-      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
-    },
-    {
-      "espn_event_id": "401879194",
-      "date": "2026-12-30",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T20:15Z",
-      "espn_status": "STATUS_SCHEDULED",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "fixture_id": "560714",
-      "provider_status": "SCHEDULED",
-      "reason": "Encuentro sin final reglamentario confirmado al corte de la consulta; no se liquida ni se añade marcador."
-    }
-  ],
+  "pending": [],
   "source_errors": [],
   "espn_only": [],
-  "calendar_changed": true,
+  "calendar_changed": false,
   "calendar_issues": [],
   "reviews": {
     "2026-12-27": {
@@ -144,34 +88,16 @@
       "ingestion": "sin pronósticos congelados"
     },
     "2026-12-29": {
-      "ingestion": "actualizado",
-      "review": {
-        "tier_summary": {
-          "selections": 9,
-          "settled": 9,
-          "won": 6,
-          "lost": 3,
-          "unverified": 0,
-          "hit_rate": 0.6666666666666666
-        },
-        "unique_summary": {
-          "selections": 26,
-          "settled": 26,
-          "won": 17,
-          "lost": 9,
-          "unverified": 0,
-          "hit_rate": 0.6538461538461539
-        }
-      }
+      "ingestion": "sin cambios"
     },
     "2026-12-30": {
-      "ingestion": "sin finales todavía"
+      "ingestion": "sin cambios"
     }
   },
   "prospective": {
-    "scored_matches": 480,
-    "accuracy": 0.5354166666666667,
-    "log_loss": 0.9814329774869842
+    "scored_matches": 487,
+    "accuracy": 0.5379876796714579,
+    "log_loss": 0.9790782595503039
   },
   "standings_refresh": [
     {

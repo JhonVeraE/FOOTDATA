@@ -393,7 +393,8 @@ def make_match(report,stats,quotes=None,as_of=None,feedback_records=None,market_
         sid=overrides.get(tier['key'])
         found=next((o for o in options if o['id']==sid),None) if sid else None
         if found:
-            tier['selection']={**found,'editorial_override':True};tier['status']='available'
+            # "kept": the model's own published pick, held so later runs do not replace it.
+            tier['selection']=dict(found) if overrides.get('kept') else {**found,'editorial_override':True};tier['status']='available'
     # Combinadas: only conservadoras whose pattern held in every recent match of both teams.
     sample=report.get('quality',{}).get('effective_sample_min',0)
     unknown=any('sin historial' in warning.lower() for warning in report.get('data_warnings',[]))
