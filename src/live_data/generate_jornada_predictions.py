@@ -56,7 +56,19 @@ def next_complete_round(calendar,competition,as_of=None,forced=None):
     pending=future[(future.matchday<round_no)&(future._kickoff<chosen._kickoff.max()+pd.Timedelta(days=1))].assign(forecast_scope='pending_previous_round')
     return pd.concat([chosen,pending]).sort_values('_kickoff'),summary
 
-HORIZON_DAYS=8
+HORIZON_DAYS=30  # the next round of every league is shown, even after a break
+
+def pending_before(calendar,chosen,now):
+    """True while a club of this round still has an earlier match to play, in any competition.
+
+    Forecasting it then would leave that result out of the analysis.
+    """
+    if 'home_team' not in calendar:return False
+    teams=set(chosen.home_team)|set(chosen.away_team)
+    other=calendar[~calendar.match_id.isin(chosen.match_id)&calendar.status.isin(['SCHEDULED','TIMED'])]
+    kickoff=pd.to_datetime(other.date.astype(str).str[:10]+'T'+other.kickoff_time_utc.astype(str)+':00Z',utc=True,errors='coerce')
+    before=other[(kickoff>now)&(kickoff<chosen._kickoff.min())]
+    return bool(teams&(set(before.home_team)|set(before.away_team)))
 
 def shown_round(calendar,competition,as_of=None):
     """Only one round per league: the one being played, else the next one if it is close.
@@ -76,6 +88,8 @@ def shown_round(calendar,competition,as_of=None):
     chosen,summary=next_complete_round(calendar,competition,as_of=now)
     if not chosen.empty and chosen._kickoff.min()>now+pd.Timedelta(days=HORIZON_DAYS):
         return chosen.iloc[:0],{**summary,'status':'too_far'}
+    if not chosen.empty and pending_before(calendar,chosen,now):
+        return chosen.iloc[:0],{**summary,'status':'waiting_for_earlier_matches'}
     return chosen,summary
 
 def shown_fixture_ids(as_of=None):

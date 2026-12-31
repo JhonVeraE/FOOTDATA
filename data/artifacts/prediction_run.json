@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:24:32.631123+00:00",
+  "generated_at": "2026-12-31T01:55:26.369048+00:00",
   "dataset_id": "a067b6df7aa5c3317a620423408728c150301d57726a5a39c75d214f1d667795",
   "matches_available": 9780,
   "rows": 19560,
@@ -35,7 +35,6 @@
     }
   ],
   "warnings": [
-    "Bundesliga: no verified upcoming fixture",
     "UEFA Champions League: no verified upcoming fixture"
   ],
   "model": {
@@ -77,8 +76,7 @@
       "expected_matches": 9,
       "first_kickoff": "2027-01-08T19:30:00+00:00",
       "last_kickoff": "2027-01-10T16:30:00+00:00",
-      "unavailable_fixture_ids": [],
-      "status": "too_far"
+      "unavailable_fixture_ids": []
     },
     "Serie A": {
       "round": 17,
@@ -103,7 +101,7 @@
       "first_kickoff": "2027-01-19T17:45:00+00:00",
       "last_kickoff": "2027-01-20T20:00:00+00:00",
       "unavailable_fixture_ids": [],
-      "status": "too_far"
+      "status": "waiting_for_earlier_matches"
     }
   },
   "training_boundary_note": "Exclusive result dates; same-day rows included only after independently verified FINISHED scores and past kickoffs.",

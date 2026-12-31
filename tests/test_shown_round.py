@@ -8,7 +8,7 @@ def calendar(*rows):
     return pd.DataFrame([dict(match_id=i,competition='Premier League',matchday=r,date=d,kickoff_time_utc='15:00',status=s) for i,(r,d,s) in enumerate(rows)])
 
 class ShownRoundTest(unittest.TestCase):
-    cal=calendar((17,'2026-12-26','TIMED'),(17,'2026-12-27','TIMED'),(18,'2026-12-29','TIMED'),(19,'2027-01-20','TIMED'))
+    cal=calendar((17,'2026-12-26','TIMED'),(17,'2026-12-27','TIMED'),(18,'2026-12-29','TIMED'),(19,'2027-03-20','TIMED'))
 
     def ids(self,as_of,cal=None):
         return list(shown_round(self.cal if cal is None else cal,'Premier League',as_of)[0].match_id)
@@ -21,6 +21,12 @@ class ShownRoundTest(unittest.TestCase):
 
     def test_following_round_appears_when_current_is_over(self):
         self.assertEqual(self.ids('2026-12-28T00:00Z'),[2])
+
+    def test_round_waits_until_its_clubs_have_no_earlier_matches(self):
+        cup=calendar((7,'2027-01-19','TIMED'),(19,'2027-01-10','TIMED')).assign(
+            competition=['UEFA Champions League','La Liga'],home_team=['Barcelona','Barcelona'],away_team=['Sporting','Sevilla'])
+        self.assertEqual(list(shown_round(cup,'UEFA Champions League','2026-12-31T00:00Z')[0].match_id),[])
+        self.assertEqual(list(shown_round(cup,'UEFA Champions League','2027-01-11T00:00Z')[0].match_id),[0])
 
     def test_distant_round_is_hidden(self):
         self.assertEqual(self.ids('2027-01-02T00:00Z'),[])

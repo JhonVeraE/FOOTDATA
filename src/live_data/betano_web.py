@@ -40,7 +40,7 @@ def web_files(capture, matches):
     index = {}
     for event in capture['events']:
         home, away = BETANO_NAMES.get(event['home']), BETANO_NAMES.get(event['away'])
-        league = BETANO_LEAGUES.get('FL' if event['lg'] == 'FL1' else event['lg'])
+        league = BETANO_LEAGUES.get({'FL1': 'FL', 'BL1': 'BL'}.get(event['lg'], event['lg']))
         if home and away and league:index[(league, canonical_team(home), canonical_team(away))] = event
     files = {}
     for match in matches:
